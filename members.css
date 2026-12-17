@@ -1,0 +1,57 @@
+#boardInfo:not(:empty){padding:10px 15px;color:#ffdc75;font-size:14px;background:#302c22}#boardInfo button{margin-left:12px;text-decoration:underline}
+.access,.formPair{display:grid;gap:15px;margin:18px 0}.formPair{grid-template-columns:1fr 1fr;margin:0}.access label{font-size:14px;color:#d2deef;display:grid;gap:7px;min-width:0}
+dialog .access :is(input,textarea,select){width:100%;min-width:0;font:inherit;font-size:16px;border:1px solid #435471;background:#14293c;color:#fff;padding:10px 12px;border-radius:7px;min-height:44px;height:auto}
+.access textarea{min-height:118px;resize:vertical}.access .gold,.access .border{min-height:44px;justify-content:center}
+.access .gold:disabled{opacity:.55}.access .notice,#proof{background:#1b3047;padding:13px;border-radius:6px;font-size:14px;line-height:1.6;color:#cadaeb;margin:0}
+.access #msg:empty{display:none}#msg{color:#ffdb65;line-height:1.55}
+.authLinks{display:flex;justify-content:space-between;gap:15px;font-size:15px;color:#f6d35b}.memberSource{font-size:13px;letter-spacing:-.3px;color:#ffda28;font-weight:750}
+#proof,.bodyText{white-space:pre-wrap}.bodyText,.mine,.story,.meta,.storyTitle,.flags,.compareGrid,.access{overflow-wrap:anywhere;word-break:normal;min-width:0}
+@media(max-width:370px){header .end .account{display:flex}header .end #savedButton{gap:0}header .brand{font-size:16px}}
+
+.origin .pub,.origin .memberSource{cursor:default;display:inline-flex;align-items:center;gap:6px;color:#e1eaf4}
+.origin .memberSource{color:#ffda28}
+.tradeTerms{margin:10px 0 20px;border-top:1px solid #385068;white-space:normal;overflow-wrap:anywhere}
+.tradeTerms>div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;border-bottom:1px solid #273a50;padding:13px 0}
+.tradeTerms dt,.tradeTerms dd{font-size:15px;line-height:1.62;margin:0;word-break:keep-all;overflow-wrap:anywhere}
+.tradeTerms dt{color:#a7bfd6;font-weight:580}
+.tradeTerms dd{color:#edf5ff;font-weight:480}
+dialog .tradeTerms dd{white-space:pre-wrap}
+.compareGrid .tradeTerms>div{grid-template-columns:1fr;gap:2px}
+.compareGrid .tradeTerms dt{font-size:13px}
+dialog .bodyText{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:530px){.tradeTerms>div{grid-template-columns:73px minmax(0,1fr);gap:9px}.tradeTerms dt{font-size:14px}}
+
+.boardSide article .when{display:grid;gap:4px;font-size:12px;color:#98aec7}
+.boardSide article .when time{font-size:14px;font-weight:620;color:#e1eaf5;font-variant-numeric:tabular-nums;white-space:nowrap;margin:0;letter-spacing:-.28px}
+.boardSide article .meta{display:flex;flex-wrap:wrap;gap:5px 8px}
+.meta .place,.meta .inlineSource,.meta .inlineSource .pub{display:inline-flex;align-items:center;gap:6px;white-space:normal}
+.meta .inlineSource .pub,.meta .inlineSource .memberSource{font-size:13px;font-weight:580;cursor:default}
+.meta .inlineSource .pub{color:#c4d7e9}
+.meta .inlineSource .pub b{width:16px;height:16px;font-size:11px}
+.meta .flagPair:empty{display:none}
+@media(min-width:741px){
+body .boardSide .columnNames,body .boardSide article{grid-template-columns:93px 75px minmax(0,1fr) 145px 84px}
+body .boardSide article .rowActions{justify-content:space-around}
+}
+@media(min-width:741px) and (max-width:1320px){
+body .boardSide .columnNames,body .boardSide article{grid-template-columns:82px 66px minmax(0,1fr) 125px 79px}
+.boardSide article .meta{gap:5px 6px}
+}
+@media(max-width:740px){
+body .boardSide article{grid-template-columns:auto 1fr auto}
+.boardSide article .when{grid-area:1/1;display:flex;align-items:center;gap:6px}
+.boardSide article .label{grid-area:1/2;justify-self:start}
+.boardSide article .when time{font-size:13px}
+.boardSide article .meta{gap:6px}
+}
+
+@media(max-width:740px){
+body .boardSide .controls .filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+body .boardSide .controls .filters select{min-width:0;width:100%;max-width:100%;font-size:13px}
+}
+@media(min-width:1001px) and (max-width:1170px){
+body .boardSide .controls{display:flex;align-items:center;justify-content:space-between}
+body .boardSide .controls .filters{padding-block:10px}
+}
+
+.when span{white-space:nowrap;font-variant-numeric:tabular-nums}.boardSide article .when{gap:3px}@media(max-width:740px){.boardSide article .when{gap:6px}}

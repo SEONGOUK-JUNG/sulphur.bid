@@ -1,0 +1,63 @@
+.langs{position:relative;background:#0c1b2b;border-bottom:1px solid #26384b;color:#d7e0ec;z-index:6}
+.langWrap,#languageList,.langToggle{display:flex;align-items:center}
+.langWrap{min-height:40px;justify-content:space-between;gap:10px}
+#languageList{flex-wrap:wrap;gap:0 clamp(13px,1.8vw,34px)}
+#languageList a,.contact,.langToggle{font-size:14px;font-weight:570;white-space:nowrap}
+#languageList a{padding:10px 0 8px;border-bottom:2px solid transparent}
+#languageList a[aria-current],#languageList a:hover{color:#ffda28;border-color:#ffda28}
+.langToggle{display:none}
+.contact{color:#ffda28}
+.langs .contact{font-size:13px}
+header .wrap{height:64px}
+header nav{gap:clamp(10px,1.6vw,28px)}
+header nav,header .end button{font-size:14px}
+.hero .copy h1{white-space:normal;text-wrap:balance;line-height:1.07}
+.hero .copy p{line-height:1.3}
+.hero .lookup input{min-width:0}
+#stats .metric{white-space:nowrap}
+body .boardSide .columnNames span,body .boardSide .columnNames span:last-child{white-space:normal}
+body .boardSide .columnNames span:last-child{text-align:center}
+.boardSide .label .tag{font-size:13px;white-space:nowrap}
+.boardSide article .volume{overflow-wrap:anywhere}
+.boardSide .when span{white-space:normal}
+@media(min-width:741px){
+body .boardSide .columnNames,body .boardSide article{grid-template-columns:96px 96px minmax(0,1fr) 175px 113px;column-gap:16px}
+body .boardSide .rowActions{justify-content:space-evenly}
+html[lang=ko] body .boardSide :is(.columnNames,article){grid-template-columns:96px 94px minmax(0,1fr) 175px 90px}
+body .boardSide .controls .filters select{max-width:120px}
+}
+@media(min-width:741px) and (max-width:1330px){
+body .boardSide .columnNames,body .boardSide article,html[lang=ko] body .boardSide :is(.columnNames,article){grid-template-columns:83px 85px minmax(0,1fr) 145px 86px;column-gap:12px;padding-inline:12px}
+body .boardSide .columnNames span,body .boardSide .columnNames span:last-child{font-size:15px}
+body .boardSide .controls .filters select{max-width:100px}
+header .end{gap:10px}
+header .brand{font-size:23px}
+}
+@media(min-width:1001px) and (max-width:1160px){
+body .boardSide .columnNames,body .boardSide article,html[lang=ko] body .boardSide :is(.columnNames,article){grid-template-columns:80px 78px minmax(0,1fr) 129px 79px;column-gap:10px}
+body .boardSide .controls{flex-wrap:wrap;gap:0 8px}
+.boardSide .label .tag{font-size:12px;padding-inline:5px}
+body .layout{grid-template-columns:minmax(0,1fr) 240px}
+}
+@media(max-width:1130px){header nav{display:none}#stats .split{display:none}}
+@media(max-width:980px){.langs .contact{display:none}.langWrap{justify-content:center}#languageList{gap:0 13px}#languageList a{font-size:13px}.hero .copy h1{font-size:30px}.hero .copy p{font-size:14px}}
+@media(max-width:740px){
+.langWrap{justify-content:space-between;min-height:36px}.langs .contact{display:inline}.langToggle{display:flex;gap:6px;font-size:14px;padding:8px 0}
+.langToggle svg{width:15px;height:15px}
+#languageList{display:none;position:absolute;top:100%;left:4%;width:min(240px,90vw);padding:6px 15px 12px;background:#101f31;border:1px solid #334961;border-radius:0 0 10px 10px;box-shadow:0 10px 32px #0006}
+.langToggle[aria-expanded=true]+#languageList{display:grid}
+#languageList a{font-size:15px;padding:10px 2px;border-bottom:1px solid #26394b}
+header .brand{font-size:18px}header .wrap{height:54px}header .end{gap:8px}header .end .account{font-size:0}header .end .postA{font-size:12px}
+.hero .copy h1{font-size:clamp(23px,6.3vw,29px)}.hero .copy p{font-size:13px}
+#stats .split{display:block}.overview #stamp{font-size:11px}.overview h2{font-size:19px}
+.controls .filters select{width:100%}
+body .boardSide .rowActions{gap:12px}.boardSide article .volume{gap:20px}
+}
+html[lang=ar] :is(.story,.copy,.heading h2,.tradeTerms,.access,.storyTitle,.columnNames span,.meta,.notice){direction:rtl;text-align:right}
+html[lang=ar] .story button{text-align:right}
+html[lang=ar] .tradeTerms dd{unicode-bidi:plaintext}
+html[lang=ar] .copy .lookup{direction:ltr}
+html[lang=ar] .copy input{text-align:right}
+@media(max-width:430px){header .end .postA svg{display:none}.overview .heading{gap:6px}#daily .pager{gap:5px}.overview .mapBtn svg{display:none}}
+@media(min-width:1331px){html:not([lang=ko]) body .boardSide .columnNames span:last-child{font-size:15px;letter-spacing:-.65px}html:not([lang=ko]) body .boardSide :is(.columnNames,article){grid-template-columns:94px 94px minmax(0,1fr) 170px 135px}}
+@media(max-width:740px){.hero .lookup input::placeholder{font-size:13px}}

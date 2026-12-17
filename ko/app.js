@@ -1,0 +1,485 @@
+const locale='ko'
+const dictionary={}
+const localized=locale!=='ko'
+const zone=localized?'America/New_York':'Asia/Seoul'
+const stampFormat=new Intl.DateTimeFormat('sv-SE',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'})
+const timeFormat=new Intl.DateTimeFormat('en-US',{timeZone:zone,hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZoneName:'short'})
+function localDay(x){return x.publishedAt?stampFormat.format(new Date(x.publishedAt)):x.date||''}
+function localClock(x){return timeFormat.format(new Date(x.publishedAt)).replace('GMT+9','KST')}
+const countryNames=new Intl.DisplayNames([locale],{type:'region'})
+const places={'오만':'OM','카타르':'QA','카자흐스탄':'KZ','조지아':'GE','튀르키예':'TR','이라크':'IQ','쿠웨이트':'KW','아랍에미리트':'AE','인도':'IN','중국':'CN','인도네시아':'ID','탄자니아':'TZ','케냐':'KE','남아프리카공화국':'ZA','영국':'GB','불가리아':'BG','페루':'PE','베네수엘라':'VE','콜롬비아':'CO'}
+const place=name=>localized&&Object.hasOwn(places,name)?countryNames.of(places[name]):name
+const words={"과립": "과립", "분말": "분말", "덩어리": "덩어리", "month": "월", "min": "최소", "item": "유황"}
+const product=name=>localized?(Object.hasOwn(words,name)?words[name]:name):name+'형'
+const originalProduct=v=>Object.keys(words).find(k=>words[k]===v)||v
+function adapt(x){
+ x.area=x.area.split(' · ').map(place).join(' · ')
+ x.kind=product(x.kind)
+ if(x.member)return x
+ const details=dictionary[x.id]
+ if(details)x.summary='EN|'+details
+ x.amount=(x.amount||'').replace('월',words.month).replace('최소',words.min)
+ x.keys=[x.keys,x.title].join(' ')
+ x.title=[x.kind,words.item,'—',x.area,x.amount?'· '+x.amount+' MT':''].join(' ')
+ return x
+}
+document.addEventListener('click',ev=>{if(!ev.target.closest('.langs'))document.querySelector('.langToggle').setAttribute('aria-expanded','false')})
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape')document.querySelector('.langToggle').setAttribute('aria-expanded','false')})
+
+;
+let currentReport=0
+const selected=new Set()
+const nation={'오만':'om','카타르':'qa','카자흐스탄':'kz','조지아':'ge','튀르키예':'tr','이라크':'iq','쿠웨이트':'kw','아랍에미리트':'ae','인도':'in','중국':'cn','인도네시아':'id','탄자니아':'tz','케냐':'ke','남아프리카공화국':'za','영국':'gb','불가리아':'bg','페루':'pe','베네수엘라':'ve','콜롬비아':'co'}
+function flags(x){
+ return '<span class="flagPair">'+x.area.split(' · ').map(a=>nation[a]?'<img src="/'+nation[a]+'.svg" alt="" title="'+esc(a)+'">':'').join('')+'</span>'
+}
+function reportCard(r,i){
+ return '<button class="reportCard" onclick="readReport('+i+')"><span>'+esc(r.feature?'Feature · Korea':r.topic)+'<time>'+esc(r.media)+' · '+fmt(r.date)+'</time></span><strong>'+esc(r.title)+'</strong></button>'
+}
+function pressList(){
+ show('Latest News','<div class="dates">Sulphur market coverage · Updated '+fmt(reports[0].date)+'</div>'+reports.map(reportCard).join(''))
+ englishDialog()
+}
+function readReport(i){
+ const r=reports[i]
+ show('Market News',photo(i,'leadImage')+'<div class="byline"><span class="tag">'+esc(r.topic)+'</span>'+esc(r.media)+' · '+fmt(r.date)+'</div><h3 class="storyTitle">'+esc(r.title)+'</h3><div class="reading">'+esc(r.body).split('\n\n').map(p=>'<p>'+p+'</p>').join('')+'</div><div class="credit">'+(r.feature?'English summary by SULPHUR.BID · Original in Korean':r.media==='Mysteel'?'English summary by SULPHUR.BID · Original in Chinese':'Summary by SULPHUR.BID')+'</div><div class="flex foot"><button class="border" onclick="pressList()">All news</button><a class="out" target="_blank" rel="noopener noreferrer" href="'+esc(r.url)+'">Read source '+icon('external-link')+'</a></div>')
+ englishDialog()
+}
+function englishDialog(){
+ modal.lang='en';modal.className='english';modal.querySelector('.top button').ariaLabel='Close'
+}
+function compareBtn(x,wide=false){
+ return '<button class="pick '+(wide?'wide':'')+'" aria-label="'+esc(x.title)+' 비교" aria-pressed="'+selected.has(x.id)+'" onclick="toggleCompare('+x.id+','+wide+')">'+icon(selected.has(x.id)?'check-square':'square')+(wide?(selected.has(x.id)?'비교 해제':'비교에 추가'):'')+'</button>'
+}
+function articleRow(x,key){
+ const day=localDay(x)
+ const clock=x.publishedAt?localClock(x):''
+ const source=x.member?'<span class="memberSource">SULPHUR.BID</span>':mark(x)
+ const stamp='<div class="when">'+(day?'<time datetime="'+esc(x.publishedAt||day)+'">'+esc(fmt(day))+'</time>'+(clock?'<span>'+clock+'</span>':''):'<span title="원문에서 게시일을 확인할 수 없습니다">게시일 미확인</span>')+'</div>'
+ return '<article>'+stamp+'<div class="label">'+badge(x)+'</div><div class="story"><button onclick="detail('+x.id+')">'+esc(x.title)+'</button><div class="meta"><span class="place">'+flags(x)+esc(x.area)+'</span><i></i><span>'+esc(x.kind)+'</span><i></i><span class="inlineSource">'+source+'</span>'+(x.member?'<span>· '+esc(x.author)+'</span>':'')+'</div></div><div class="volume">'+esc(tons(x))+'<time>'+esc(x.term||'조건 미기재')+'</time></div><div class="rowActions">'+compareBtn(x)+saveBtn(x)+'</div></article>'
+}
+function specs(x){
+ return [['제품 형태',product(x.kind)],['물량',tons(x)],['인도 조건',x.term||'미기재'],['출처',x.source],[x.member?'등록일':'원문 게시일',x.date?fmt(localDay(x))+(x.publishedAt?' '+localClock(x):''):'미확인']].map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+esc(b)+'</dd></div>').join('')
+}
+function updateBasket(){
+ const n=selected.size
+ $('compN').textContent=n
+ $('basket').hidden=!n
+ $('basket').innerHTML='<span>비교할 글 <b>'+n+' / 3</b></span><button class="resetChoice" onclick="selected.clear();draw()">비우기</button><button class="gold" onclick="compareView()">'+(n===1?'선택한 글 보기':'조건 비교')+'</button>'
+}
+function toggleCompare(id,wide){
+ if(selected.has(id))selected.delete(id)
+ else if(selected.size<3)selected.add(id)
+ else return compareView('최대 3건까지 선택할 수 있습니다. 비교에서 한 건을 빼고 다시 선택하세요.')
+ draw()
+ if(wide)detail(id)
+}
+function compareView(note=''){
+ const posts=Array.from(selected,id=>feed.find(x=>x.id===id))
+ if(!posts.length){show('거래 조건 비교','<p>게시판에서 비교할 글의 사각형을 선택하세요. 최대 3개 글의 물량, 인도 조건과 상세 거래 조건을 나란히 볼 수 있습니다.</p><div class="foot flex"><button class="gold" onclick="modal.close();go()">게시판 보기</button></div>');return}
+ show('거래 조건 비교',(note?'<p>'+note+'</p>':'')+'<div class="compareGrid" style="--n:'+posts.length+'">'+posts.map(x=>'<section><div class="flex top">'+badge(x)+'<button onclick="selected.delete('+x.id+');draw();compareView()" aria-label="비교에서 빼기">'+icon('minus-circle')+'빼기</button></div><h3>'+esc(x.title)+'</h3><div class="flags">'+flags(x)+esc(x.area)+'</div><dl class="specs">'+specs(x)+'</dl>'+tradeDetails(x)+'</section>').join('')+'</div>')
+ modal.className='comparing'
+}
+
+;
+const newsTitles=[
+ 'China’s granular sulphur prices steady as buyers bid lower',
+ 'Gulf sulphur prices fall 22–26%. What will Korean buyers save?',
+ 'China’s port sulphur stocks fall 50.6% year on year',
+ 'CME plans January launch for China sulphur futures',
+ 'Indonesia’s sulphur prices slip below January levels',
+ 'Sulphur prices fall as supply improves and buyers wait'
+]
+function photo(i,extra=''){
+ return '<div class="photo '+extra+'" role="img" aria-label="AI-generated illustration"><div style="background-position:'+((i%3)*50)+'% '+(i>2?100:0)+'%"></div></div>'
+}
+function shiftReport(step){
+ currentReport=(currentReport+step+reports.length)%reports.length
+ const i=currentReport,r=reports[i]
+ $('page').textContent=(i+1)+' / '+reports.length
+ $('ticker').innerHTML='<button class="bulletin" onclick="readReport('+i+')">'+photo(i)+'<span>'+newsTitles[i]+'</span><time>'+r.media+' · '+r.date.slice(5).replace('-','.')+'</time></button>'
+}
+function renderStats(){
+ const total=feed.length,n=feed.filter(r=>!r.type).length
+ const list=countries.map(name=>({name,count:feed.filter(r=>r.area.split(' · ').includes(name)).length})).filter(r=>r.count).sort((a,b)=>b.count-a.count)
+ $('stats').innerHTML=[['구매 요청',n,'건','shopping-cart','choose(0)'],['공급 정보',total-n,'건','package','choose(1)'],['관련 국가',list.length,'개국','globe-2','mapView()'],['수집처',names.length,'곳','layers','sources()']].map(([name,v,unit,ic,action])=>'<button class="metric" onclick="'+action+'"><span class="im">'+icon(ic)+'</span><span>'+name+'</span><b>'+v+'<em>'+unit+'</em></b></button>').join('')
+ $('rank').innerHTML=list.slice(0,6).map(({name,count})=>'<button onclick="region(this.dataset.name)" data-name="'+name+'">'+flags({area:name})+'<span>'+name+'</span><i style="--ratio:'+(100*count/list[0].count)+'%"></i><b>'+count+'</b></button>').join('')
+ $('stats').insertAdjacentHTML('afterbegin','<div class="split" aria-hidden="true"><i style="width:'+(100*n/total)+'%"></i></div>')
+ lucide.createIcons()
+}
+
+;
+let sourceFilter=''
+const $=k=>document.getElementById(k),icon=n=>'<i data-lucide="'+n+'"></i>',esc=s=>String(s).replace(/[<>&"']/g,v=>'&#'+v.charCodeAt(0)+';')
+const q=$('query'),kind=$('kind'),sort=$('sorter'),modal=$('modal')
+let saved=[],tab=-1
+try{saved=JSON.parse(localStorage.getItem('sb-reads')||'[]')}catch{}
+const names=[...new Set(feed.map(x=>x.source))].sort(),labels=['구매 요청','공급 정보','저장한 글']
+const fmt=d=>d?d.replaceAll('-','.'):'게시일 미상'
+const quantities={16:'최소 300',0:'100,000',1:'30,000',4:'최소 50,000',5:'600',6:'400',8:'월 40,000',9:'최소 1,000',10:'8,000',17:'50,000',11:'월 최소 25,000',12:'100,000',13:'10,000',14:'월 25,000',18:'50,000',19:'25,000–50,000',20:'30,000',22:'30,000',24:'100,000'}
+const tons=x=>x.amount?x.amount+' MT':quantities[x.id]?quantities[x.id]+' MT':'미기재'
+const minimum=x=>parseInt((x.amount||quantities[x.id]||'').replace(/[^0-9~–]/g,''))||0
+const mark=x=>'<span class="pub p'+names.indexOf(x.source)+'"><b>'+({LinkedIn:'in',Freshdi:'F',EximNext:'E',Tradewheel:'T',Globy:'G',go4WorldBusiness:'g4'}[x.source]||esc(x.source[0]))+'</b>'+esc(x.source)+'</span>'
+function tradeDetails(x){
+ if(x.member)return '<h4>작성 내용</h4><p class="bodyText">'+esc(x.summary)+'</p>'
+ const fields=x.summary.split(String.fromCharCode(10)).filter(v=>v.trim()).map(v=>{
+  const j=v.indexOf('|')
+  return '<div><dt>'+esc(j>0?v.slice(0,j):'거래 내용')+'</dt><dd>'+esc(j>0?v.slice(j+1):v)+'</dd></div>'
+ }).join('')
+ return '<h4>상세 거래 조건</h4><dl class="tradeTerms">'+fields+'</dl>'
+}
+const badge=x=>'<span class="tag '+(x.type?'sell':'buy')+'">'+labels[x.type]+'</span>'
+const saveBtn=x=>'<button class="save '+(saved.includes(x.url)?'saved':'')+'" aria-label="'+(saved.includes(x.url)?'저장 해제':'글 저장')+'" onclick="save('+x.id+')">'+icon('bookmark')+'</button>'
+for(let [field,items,label] of [[kind,[...new Set(feed.map(x=>x.kind))],'모든 품목']]){
+field.add(new Option(label,''));for(let item of items)field.add(new Option(item,item))
+field.onchange=draw
+}
+sort.onchange=draw
+$('terms').onchange=draw
+
+shiftReport(0)
+
+$('count').textContent='수집처 '+names.length+'곳과 표기 기준'
+$('stamp').textContent='게시일 기준 · 한국 시간'
+function go(){draw();$('board').scrollIntoView()}
+document.querySelectorAll('.quick button').forEach(b=>b.onclick=()=>{clearAll();q.value=b.textContent;go()})
+function clearAll(){tab=-1;q.value=sourceFilter=kind.value=$('terms').value=$('country').value='';sort.selectedIndex=0;draw()}
+function choose(i){clearAll();tab=i;go()}
+async function migrateBookmarks(){
+ if(!crypto.subtle)return
+ for(const key of saved.slice()){
+  if(!key.startsWith('https://'))continue
+  const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(key))
+  const hash=Array.from(new Uint8Array(digest),n=>n.toString(16).padStart(2,'0')).join('')
+  if(previousKeys[hash])saved=saved.map(v=>v===key?previousKeys[hash]:v)
+ }
+ try{localStorage.setItem('sb-reads',JSON.stringify(saved))}catch{}
+ draw()
+}
+function save(id){
+if(!feed.some(o=>o.id===id))return;
+let x=feed.find(x=>x.id===id);saved=saved.includes(x.url)?saved.filter(v=>v!==x.url):[x.url,...saved]
+try{localStorage.setItem('sb-reads',JSON.stringify(saved))}catch{alert('이 창에서만 저장됩니다.')}
+draw();if(modal.open)detail(id)
+}
+function draw(){
+let area=$('country').value,term=$('terms').value;updateBasket()
+$('savedN').textContent=saved.filter(url=>feed.some(x=>x.url===url)).length
+$('siteList').innerHTML=names.map((n,i)=>'<button onclick="filterBy('+i+')" class="sourceline">'+mark(feed.find(x=>x.source===n))+'<span>'+feed.filter(x=>x.source===n).length+'건</span></button>').join('')
+let words=q.value.trim().toLowerCase().split(/\s+/)
+let subset=feed.filter(x=>(!term||x.term.includes(term))&&(!area||x.area.split(' · ').includes(area))&&(!sourceFilter||x.source===sourceFilter)&&(!kind.value||x.kind===kind.value)&&words.every(w=>[x.author||'',x.title,tons(x),String(minimum(x)),x.summary,x.term,x.area,x.source,x.keys,x.kind,'유황 sulphur sulfur',({'과립':'granular','분말':'powder','덩어리':'lump'})[x.kind]||''].join(' ').toLowerCase().includes(w)))
+let match=(x,i)=>i===-1||x.type===i||i===2&&saved.includes(x.url)
+$('tabs').innerHTML=['전체',...labels.slice(0,2)].map((a,i)=>'<button aria-pressed="'+(tab===i-1)+'" onclick="tab='+(i-1)+';draw()">'+a+' <b>'+subset.filter(x=>match(x,i-1)).length+'</b></button>').join('')
+let rows=subset.filter(x=>match(x,tab))
+const latest=(a,b)=>localDay(b).localeCompare(localDay(a))||((Date.parse(b.publishedAt)||0)-(Date.parse(a.publishedAt)||0))||a.id-b.id
+rows.sort((a,b)=>(sort.selectedIndex===1?minimum(b)-minimum(a):0)||latest(a,b))
+$('active').innerHTML=q.value||sourceFilter||kind.value||area||term||tab===2||sort.selectedIndex===1?'<div class="criteria">'+esc([tab===2?'저장한 글':'',area,q.value,sourceFilter,kind.value,term,sort.selectedIndex===1?'표시 물량 기준 · 범위는 하한, 월 물량은 한 달 기준':''].filter(Boolean).join(' · '))+'　'+rows.length+'건 <button onclick="clearAll()">초기화 '+icon('x')+'</button></div>':''
+$('results').innerHTML=rows.map(x=>articleRow(x)).join('')||'<div class="empty">'+(tab===2?'조건에 맞는 저장 글이 없습니다. 책갈피를 누르면 이 브라우저에 저장됩니다.':'검색 결과가 없습니다.')+'<br><br><button class="border" onclick="clearAll()">전체 보기</button></div>'
+lucide.createIcons()
+}
+function show(title,content){
+modal.lang='ko';modal.className=title==='거래 정보'?'drawer':'';modal.innerHTML='<div class="flex top"><h2>'+title+'</h2><button onclick="modal.close()" aria-label="닫기">'+icon('x')+'</button></div>'+content
+if(!modal.open)modal.showModal()
+modal.scrollTop=0;lucide.createIcons()
+}
+modal.onclick=e=>{let r=modal.getBoundingClientRect();if(e.target===modal&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))modal.close()}
+function detail(id){
+ if(id<0)return memberView(id)
+ const x=feed.find(o=>o.id===id)
+ show('거래 정보', '<div class="byline">'+badge(x)+mark(x)+saveBtn(x)+'</div><h3 class="storyTitle">'+esc(x.title)+'</h3><div class="flags">'+flags(x)+esc(x.area)+'</div><dl class="specs">'+specs(x)+'</dl>'+tradeDetails(x)+'<div class="flex foot">'+compareBtn(x,true)+'</div>')
+}
+function filterBy(s){clearAll();sourceFilter=names[s];modal.close();go()}
+function sources(){
+show('수집처와 표기 기준','<p>거래 글에는 출처명과 게시자가 제시한 상세 조건을 표시합니다. 출처를 선택하면 해당 글만 볼 수 있습니다.</p>'+names.map((name,i)=>{let posts=feed.filter(x=>x.source===name);return '<button class="sourceline" onclick="filterBy('+i+')">'+mark(posts[0])+'<span>'+posts.length+'건 '+icon('chevron-right')+'</span></button>'}).join('')+'<h3>게시 시점과 출처</h3><p>원문 게시일이 확인된 글을 최신순으로 표시합니다. 시각이 확인된 글은 한국 시간으로 환산합니다. 같은 날짜에 시각이 없는 글은 시각이 확인된 글 다음에 표시합니다. 게시일이 확인되지 않은 글은 최신순 목록 끝에 표시합니다.</p><p>개별 게시글과 상품 페이지를 구분합니다. 같은 글은 한 번만 싣고, 제목과 본문의 수치가 다르면 모두 표시합니다. 상품 소개의 등록일과 실제 재고는 다를 수 있습니다.</p><p>사이트는 거래에 관여하지 않으며 게시자와 물량을 평가하지 않습니다.</p>')
+}
+draw()
+
+
+
+migrateBookmarks()
+;
+const coords={'오만':[21,57],'카타르':[25,51],'카자흐스탄':[48,67],'조지아':[42,43],'튀르키예':[39,34],'이라크':[33,44],'쿠웨이트':[29,48],'아랍에미리트':[24,54],'인도':[21,78],'중국':[34,106],'인도네시아':[-4,117],'탄자니아':[-7,35],'케냐':[0,38],'남아프리카공화국':[-29,25],'영국':[54,-3],'불가리아':[43,25],'페루':[-10,-76],'베네수엘라':[7,-66],'콜롬비아':[4,-74]}
+const countries=Object.keys(coords).sort((a,b)=>a.localeCompare(b,'ko'))
+const country=$('country'),canvas=$('globe'),radian=Math.PI/180
+let lon=70,lat=22,auto=!matchMedia('(prefers-reduced-motion: reduce)').matches,drag=null,inside=false,mapLabels=[],points=[],dirty=true
+function spinUI(){$('spin').innerHTML=icon(auto?'pause':'play');$('spin').ariaLabel=auto?'회전 멈추기':'회전 재생';lucide.createIcons()}
+function toggleSpin(){auto=!auto;spinUI()}
+function manual(){if(auto)toggleSpin();dirty=true}
+function mapView(){$('map').scrollIntoView({block:'center'});canvas.focus({preventScroll:true})}
+function region(name){
+ country.value=name;manual()
+ if(name){[lat,lon]=coords[name]}else{lat=22;lon=70}
+ go()
+}
+country.onchange=()=>region(country.value)
+function rebuildMap(){
+ const prev=country.value
+ mapLabels=[];country.length=1;$('pins').replaceChildren()
+ for(const name of countries){
+ const count=feed.filter(x=>x.area.split(' · ').includes(name)).length
+ if(!count)continue
+ country.add(new Option(name+'  ·  '+count+'건',name))
+ let button=document.createElement('button')
+ button.title=name+' '+count+'건';button.ariaLabel=button.title;button.onclick=()=>region(name)
+ $('pins').appendChild(button)
+ mapLabels.push({name,button,count,pos:cart(...coords[name])})
+}
+ country.value=prev;dirty=true
+}
+rebuildMap()
+function cart(a,b){a*=radian;b*=radian;return [Math.cos(a)*Math.sin(b),Math.sin(a),Math.cos(a)*Math.cos(b)]}
+let render
+async function init(){
+ await atlas.decode()
+ const tmp=document.createElement('canvas').getContext('2d');tmp.drawImage(atlas,0,0)
+ const land=tmp.getImageData(0,0,256,128).data
+ for(let a=-75;a<85;a+=1.38)for(let b=-180;b<180;b+=1.38/Math.cos(a*radian)){
+ if(land[4*(Math.floor((90-a)*128/180)*256+Math.floor((180+b)*256/360))]>120)points.push(cart(a,b))
+ }
+ const gl=canvas.getContext('webgl2',{alpha:true,antialias:true})
+ if(gl&&window.THREE){
+ const renderer=new THREE.WebGLRenderer({canvas,context:gl,alpha:true,antialias:true})
+ const scene=new THREE.Scene(),cam=new THREE.OrthographicCamera(-1.25,1.25,1.102,-1.102,.1,15);cam.position.z=4
+ const sphere=new THREE.Mesh(new THREE.SphereGeometry(.998,96,64),new THREE.MeshPhongMaterial({color:0x124476,shininess:18,specular:0x173764}))
+ const light=new THREE.DirectionalLight(0xbceaff,2.4);light.position.set(-2,3,4)
+ const group=new THREE.Group()
+ const dots=new THREE.Points(new THREE.BufferGeometry().setFromPoints(points.map(p=>new THREE.Vector3(...p))),new THREE.PointsMaterial({color:0x76bbeb,size:3.3,sizeAttenuation:false}))
+ group.add(sphere,dots);scene.add(group,light,new THREE.AmbientLight(0x7da3ff,1.1))
+ render=()=>{group.rotation.set(lat*radian,-lon*radian,0,'XYZ');renderer.render(scene,cam)}
+ }else{
+ let c=canvas.getContext('2d')
+ render=proj=>{
+ c.clearRect(0,0,640,564)
+ let g=c.createRadialGradient(220,135,0,320,282,256);g.addColorStop(0,'#255889');g.addColorStop(1,'#06162f')
+ c.fillStyle=g;c.beginPath();c.arc(320,282,256,0,7);c.fill()
+ c.fillStyle='#78bced';c.beginPath()
+ for(let p of points){let [x,y,z]=proj(p);if(z>0)c.rect(x-1.65,y-1.65,3.3,3.3)}c.fill()
+ }
+ }
+ spinUI();requestAnimationFrame(tick)
+}
+let last=0
+function tick(t){
+ requestAnimationFrame(tick)
+ if(t-last<40)return
+ const dt=Math.min(100,t-last);last=t
+ const rect=canvas.getBoundingClientRect()
+ if(rect.bottom<0||rect.top>innerHeight)return
+ if(auto&&!drag&&!inside&&!modal.open){lon+=dt*.0028;dirty=true}
+ if(!dirty)return
+ dirty=false
+ const v=lon*radian,h=lat*radian,cv=Math.cos(v),sv=Math.sin(v),ch=Math.cos(h),sh=Math.sin(h)
+ function proj([x,y,z]){let Z=sv*x+cv*z;return [320+256*(cv*x-sv*z),282-256*(ch*y-sh*Z),sh*y+ch*Z]}
+ render(proj)
+ const placed=[]
+ for(let m of mapLabels.slice().sort((a,b)=>Number(b.name===country.value)-Number(a.name===country.value)||b.count-a.count)){
+ let [x,y,z]=proj(m.pos),b=m.button
+ b.hidden=z<.13||placed.some(p=>Math.hypot(p.x-x,p.y-y)<33)
+ if(b.hidden)continue
+ b.style.left=x/6.4+'%';b.style.top=y/5.64+'%'
+ let tag=placed.filter(p=>p.tag).length<3&&x>104&&x<530&&y>75&&!placed.some(p=>Math.abs(x-p.x)<205&&Math.abs(y-p.y)<93)
+ b.className=(tag?'tagged ':'')+(country.value===m.name?'chosen':'')
+ b.dataset.title=m.name+' '+m.count;placed.push({x,y,tag})
+ }
+}
+$('space').onmouseenter=()=>inside=true
+$('space').onmouseleave=()=>inside=false
+canvas.onpointerdown=e=>{manual();drag=[e.clientX,e.clientY,lon,lat];canvas.setPointerCapture(e.pointerId)}
+canvas.onpointermove=e=>{if(!drag)return;lon=drag[2]-(e.clientX-drag[0])*.48;lat=Math.min(76,Math.max(-76,drag[3]+(e.clientY-drag[1])*.48));dirty=true}
+canvas.onlostpointercapture=()=>drag=null
+canvas.onkeydown=e=>{if(!e.key.startsWith('Arrow'))return;e.preventDefault();manual();lon+=e.key==='ArrowRight'?12:e.key==='ArrowLeft'?-12:0;lat=Math.min(76,Math.max(-76,lat+(e.key==='ArrowUp'?10:e.key==='ArrowDown'?-10:0)))}
+init()
+
+
+;
+(()=>{
+ const tip=document.getElementById('actionHint')
+ let active
+ function hide(){
+  if(active)active.removeAttribute('aria-describedby')
+  active=null;tip.hidden=true
+ }
+ function showHint(e){
+  if(e.pointerType==='touch')return
+  const btn=e.target.closest('.rowActions button.pick,.rowActions button.save')
+  if(!btn||active===btn)return
+  hide()
+  active=btn
+  const pick=btn.classList.contains('pick'),on=pick?btn.getAttribute('aria-pressed')==='true':btn.classList.contains('saved')
+  const title=pick?(on?'비교에서 빼기':'비교에 추가'):(on?'저장 해제':'글 저장')
+  const body=pick?'거래 글을 최대 3개까지 선택해 조건을 비교할 수 있습니다.':(on?'이 글을 저장 목록에서 삭제합니다.':'이 브라우저에 저장한 뒤 상단 책갈피에서 다시 볼 수 있습니다.')
+  tip.innerHTML='<strong>'+title+'</strong>'+body
+  btn.setAttribute('aria-describedby',tip.id)
+  tip.hidden=false
+  const r=btn.getBoundingClientRect(),cx=r.left+r.width/2
+  const left=Math.max(10,Math.min(cx-tip.offsetWidth/2,document.documentElement.clientWidth-tip.offsetWidth-10))
+  const below=r.top<tip.offsetHeight+14
+  tip.classList.toggle('below',below)
+  tip.style.left=left+'px';tip.style.top=(below?r.bottom+10:r.top-tip.offsetHeight-10)+'px'
+  tip.style.setProperty('--arrow',cx-left+'px')
+ }
+ for(const type of ['pointerover','focusin'])document.addEventListener(type,showHint)
+ for(const type of ['pointerout','focusout'])document.addEventListener(type,e=>{if(active&&active.contains(e.target)&&!active.contains(e.relatedTarget))hide()})
+ document.addEventListener('click',hide,true)
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()})
+ window.addEventListener('scroll',hide,true)
+ window.addEventListener('resize',hide)
+})()
+
+;
+const sb=window.supabase.createClient('https://gntpwfspmsjmumhnsvms.supabase.co','sb_publishable_TWDejos8l-CZIQ2pytMrqQ_RJdPGa31',{auth:{flowType:'pkce'}})
+const localURL='http://127.0.0.1:8144/C.html'
+const redirect=location.protocol==='https:'?'https://sulphur.bid/':localURL
+const memberLabel='SULPHUR.BID'
+let me=null, pendingWrite=false
+function setUser(user){
+ me=user
+ const b=document.querySelector('header .account')
+ b.ariaLabel=user?'내 계정':'로그인'
+ b.innerHTML=icon('circle-user-round')+b.ariaLabel
+ lucide.createIcons()
+}
+function message(msg){if($('msg'))$('msg').textContent=msg}
+function explain(e){
+ const m=e.message||''
+ if(/invalid login/i.test(m))return '이메일 또는 비밀번호를 확인하세요.'
+ if(/not confirmed/i.test(m))return '이메일 인증을 마친 후 로그인하세요.'
+ if(/rate limit/i.test(m))return '요청 한도에 도달했습니다. 잠시 후 다시 시도하세요.'
+ if(/email.*(authorized|send|sending)|sending.*email/i.test(m))return '인증 메일을 보낼 수 없습니다. 외부 회원용 메일 발송 서비스 설정이 필요합니다.'
+ if(/invalid.*email|email.*invalid/i.test(m))return '이메일 주소를 확인하세요.'
+ if(/password/i.test(m))return '비밀번호 조건을 확인하세요.'
+ if(/already registered/i.test(m))return '이미 가입된 이메일입니다. 로그인하세요.'
+ if(/jwt|session|policy/i.test(m))return '다시 로그인해 주세요.'
+ return '요청을 처리하지 못했습니다. 연결을 확인한 뒤 다시 시도하세요.'
+}
+const statusBox='<div role="status" id="msg"></div>'
+function account(mode='login'){
+ if(me&&mode!=='reset'){
+  const mine=feed.filter(x=>x.member&&x.owner===me.id)
+  show('내 계정','<div class="access"><p>'+esc(me.email||'')+'</p><button class="gold" onclick="compose()">새 거래 글 작성</button><h3>내 게시글 · '+mine.length+'</h3>'+(mine.map(x=>'<button class="border mine" onclick="detail('+x.id+')">'+esc(x.title)+'</button>').join('')||'<p>등록한 글이 없습니다.</p>')+statusBox+'<button onclick="logout()">로그아웃</button></div>')
+  return
+ }
+ const title={login:'로그인',join:'회원가입',forgot:'비밀번호 찾기',reset:'비밀번호 변경'}[mode]
+ show(title,'<form id="authForm" class="access">'+(pendingWrite?'<p>로그인 후 거래 글을 작성할 수 있습니다.</p>':'')+
+ (mode==='reset'?'':'<label>이메일<input required type="email" name="email" autocomplete="email" placeholder="name@company.com"></label>')+
+ (mode==='forgot'?'':'<label>비밀번호<input type="password" name="pass" required '+(mode==='login'?'autocomplete="current-password"':'autocomplete="new-password" minlength="10" placeholder="10자 이상"')+'></label>')+
+ (['join','reset'].includes(mode)?'<label>비밀번호 확인<input type="password" name="repeat" autocomplete="new-password" required></label>':'')+
+ (['join','forgot'].includes(mode)?'<p class="notice">시험 운영 중에는 Supabase 프로젝트 팀 이메일로만 인증 메일을 받을 수 있습니다. 인증 링크는 같은 브라우저에서 열어주세요.</p>':'')+
+ statusBox+'<button class="gold">'+(mode==='forgot'?'재설정 메일 보내기':title)+'</button></form><div class="authLinks">'+(mode==='login'?'<button onclick="account(&quot;join&quot;)">회원가입</button><button onclick="account(&quot;forgot&quot;)">비밀번호 찾기</button>':'<button onclick="account()">로그인으로 돌아가기</button>')+'</div>')
+ $('authForm').onsubmit=async ev=>{
+  ev.preventDefault()
+  const form=ev.currentTarget,v=Object.fromEntries(new FormData(form)),btn=form.querySelector('button')
+  if(v.repeat!==undefined&&v.pass!==v.repeat)return message('비밀번호가 일치하지 않습니다.')
+  if(location.protocol==='file:')return message('회원 기능은 로컬 웹 미리보기 주소에서 사용해 주세요.')
+  btn.disabled=true;message('처리 중입니다…')
+  try{
+   const {data,error}=await (mode==='login'?sb.auth.signInWithPassword({email:v.email,password:v.pass}):mode==='join'?sb.auth.signUp({email:v.email,password:v.pass,options:{emailRedirectTo:redirect}}):mode==='reset'?sb.auth.updateUser({password:v.pass}):sb.auth.resetPasswordForEmail(v.email,{redirectTo:redirect}))
+   if(error)throw error
+   if(!form.isConnected)return
+   if(mode==='forgot'||(mode==='join'&&!data.session)){form.reset();message('메일함에서 인증 링크를 확인하세요. 메일이 오지 않으면 스팸함과 기존 가입 여부를 확인하세요.');return}
+   const resumeWrite=pendingWrite;setUser(data.user);modal.close()
+   await refreshBoard()
+   if(resumeWrite)compose();else account()
+  }catch(e){message(explain(e))}finally{btn.disabled=false}
+ }
+}
+async function logout(){
+ const {error}=await sb.auth.signOut({scope:'local'})
+ if(error)return message(explain(error))
+ pendingWrite=false;setUser(null);modal.close()
+}
+function compose(id){
+ if(!me){pendingWrite=true;account();return}
+ pendingWrite=false
+ const x=id?feed.find(o=>o.id===id&&o.owner===me.id):null
+ if(id&&!x)return
+ const options=items=>items.map((t,i)=>'<option value="'+esc(t)+'">'+esc(t)+'</option>').join('')
+ show(x?'거래 글 수정':'거래 글쓰기','<form id="memberForm" class="access"><p class="notice">작성자명과 글 내용은 누구나 볼 수 있습니다. 공개할 수 있는 업무 정보만 입력하세요. 가입 이메일은 자동으로 공개되지 않습니다.</p><label>작성자 또는 회사명<input name="author_name" maxlength="60" required></label><label>제목<input name="title" maxlength="120" required></label><div class="formPair"><label>거래 유형<select name="side"><option value="0">구매 요청</option><option value="1">공급 정보</option></select></label><label>품목<select name="kind">'+options(['과립','분말','덩어리'])+'</select></label><label>물량 (MT)<input type="number" min="1" max="999999999" required name="qty"></label><label>인도 조건<select name="term">'+options(['FOB','CIF','CFR','FCA','EXW'])+'</select></label></div><label>국가<input required name="area" maxlength="80" placeholder="예시 · 오만" list="locations"></label><datalist id="locations">'+options(countries)+'</datalist><label>상세 조건<textarea name="body" required maxlength="3000" placeholder="항구, 순도, 선적 일정, 문의 방법 등"></textarea></label>'+statusBox+'<button type="button" class="border" id="pre">미리보기</button><section hidden id="proof"></section><button class="gold">'+(x?'수정 저장':'게시판에 공개 등록')+'</button></form>')
+ const f=$('memberForm')
+ if(x)for(const [k,v] of Object.entries(x.raw))if(f.elements.namedItem(k))f.elements.namedItem(k).value=v
+ f.oninput=()=>{$('proof').hidden=true}
+ const values=()=>Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,v.trim()]))
+ $('pre').onclick=()=>{if(!f.reportValidity())return;const v=values();$('proof').textContent=[v.title,v.author_name,labels[+v.side]+' · '+v.kind+' · '+v.area+' · '+v.qty+' MT · '+v.term,v.body].join('\n');$('proof').hidden=false}
+ f.onsubmit=async e=>{
+  e.preventDefault();const v=values()
+  if(Object.values(v).some(t=>!t))return message('빈칸을 채워주세요.')
+  v.side=Number(v.side);v.qty=Number(v.qty)
+  const b=f.querySelector('.gold');b.disabled=true
+  try{
+   const query=sb.from('member_posts')
+   const {data,error}=await (x?query.update(v).eq('id',-id):query.insert(v)).select('id').single()
+   if(error)throw error
+   modal.close();clearAll();await refreshBoard(true);go()
+   if(feed.some(o=>o.id===-data.id))memberView(-data.id)
+  }catch(e){message(explain(e))}finally{b.disabled=false}
+ }
+}
+function memberView(id){
+ const x=feed.find(o=>o.id===id)
+ if(!x)return
+ const own=x.owner===me?.id
+ show('거래 정보','<div class="byline">'+badge(x)+'<span class="memberSource">SULPHUR.BID · 회원 작성</span>'+saveBtn(x)+'</div><h3 class="storyTitle">'+esc(x.title)+'</h3><div class="flags">'+esc(x.author)+' · '+esc(x.area)+'</div><dl class="specs">'+specs(x).replace('수집일','등록일')+'</dl><p class="bodyText">'+esc(x.summary)+'</p><div class="flex foot">'+compareBtn(x,true)+(own?'<button class="border" onclick="compose('+id+')">수정</button><button class="border" onclick="confirmRemoval('+id+')">삭제</button>':'')+'</div>')
+}
+function confirmRemoval(id){
+ const x=feed.find(o=>o.id===id&&o.owner===me?.id)
+ if(!x)return
+ show('내 게시글 삭제','<p>'+esc(x.title)+'</p><p>삭제한 글은 복구할 수 없습니다.</p>'+statusBox+'<div class="flex foot"><button class="border" onclick="detail('+id+')">취소</button><button class="gold" id="removePost">삭제하기</button></div>')
+ $('removePost').onclick=async e=>{
+  const b=e.currentTarget;b.disabled=true
+  const {error}=await sb.from('member_posts').delete().eq('id',-id).select('id').single()
+  if(error){b.disabled=false;return message(explain(error))}
+  modal.close();await refreshBoard(true)
+ }
+}
+function fromMember(r){
+ const day=new Date(Date.parse(r.created_at)+32400000).toISOString().slice(0,10)
+ return {id:-r.id,member:true,owner:r.author_id,author:r.author_name,raw:r,source:memberLabel,amount:r.qty.toLocaleString('en-US'),type:r.side,area:r.area,title:r.title,term:r.term,kind:r.kind,summary:r.body,keys:'회원 작성',date:day,publishedAt:r.created_at,collected:day,url:'#member-'+r.id}
+}
+function fromSource(r){
+ return {id:r.id,type:r.side,publishedAt:r.published_at,date:r.posted_on||'',relative:r.relative_label?esc(r.relative_label):'',collected:r.collected,title:r.title,summary:r.summary,area:r.area,keys:r.keywords,term:r.term,kind:r.kind,url:'#post-'+r.id,source:r.source,amount:r.quantity}
+}
+async function fetchAll(table){
+ const rows=[]
+ for(let offset=0;;offset+=500){
+  const {data,error}=await sb.from(table).select(table==='collected_posts'?'id,side,kind,area,source,quantity,title,term,keywords,posted_on,published_at,relative_label,collected,summary':'*').order('id',{ascending:false}).range(offset,offset+499)
+  if(error)throw error
+  rows.push(...data)
+  if(data.length<500)return rows
+ }
+}
+function resetChoices(field,list,label){
+ const prev=field.value;field.replaceChildren(new Option(label,''))
+ for(const item of list)field.add(new Option(item,item))
+ if(list.includes(prev))field.value=prev
+}
+let loading
+async function refreshBoard(force=false){
+ if(loading){await loading;if(!force)return}
+ loading=(async()=>{
+ const status=$('boardInfo')
+ const [ex,us]=await Promise.allSettled([fetchAll('collected_posts'),fetchAll('member_posts')])
+ const ext=ex.status==='fulfilled'?ex.value.map(fromSource):feed.filter(x=>!x.member)
+ const personal=us.status==='fulfilled'?us.value.map(fromMember):feed.filter(x=>x.member)
+ feed.splice(0,feed.length,...personal,...ext)
+ for(let id of selected)if(!feed.some(x=>x.id===id))selected.delete(id)
+ names.splice(0,names.length,...[...new Set(ext.map(x=>x.source))].sort())
+ if(!names.includes(sourceFilter))sourceFilter=''
+ resetChoices(kind,[...new Set(feed.map(x=>x.kind))],'모든 품목')
+ $('count').textContent='수집처 '+names.length+'곳과 표기 기준'
+ $('stamp').textContent='게시일 기준 · 한국 시간'
+ rebuildMap();draw();renderStats()
+ status.textContent=[ex.status==='rejected'?'수집 자료 연결 실패 · 이전 목록 표시 중':'',us.status==='rejected'?'회원 글 연결 실패':''].filter(Boolean).join(' / ')
+ if(status.textContent){const retry=document.createElement('button');retry.textContent='다시 시도';retry.onclick=()=>refreshBoard();status.append(retry)}
+ })().catch(()=>{$('boardInfo').textContent='게시판을 갱신하지 못했습니다. 새로고침해 주세요.'})
+ try{await loading}finally{loading=null}
+}
+sb.auth.onAuthStateChange((event,session)=>{
+ setUser(session?.user||null)
+ if(event==='PASSWORD_RECOVERY')account('reset')
+ if(event==='SIGNED_OUT'&&modal.open)modal.close()
+})
+modal.addEventListener('close',()=>{pendingWrite=false})
+refreshBoard()
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!modal.open)refreshBoard()})
+setInterval(()=>{if(!document.hidden&&!modal.open)refreshBoard()},300000)
+;renderStats();
