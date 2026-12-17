@@ -56,7 +56,7 @@ function afterOAuth(session){
 }
 
 const locale='zh'
-const dictionary={"0": "Peruvian importer • Bright yellow granules, 99.95% purity, 0.05% ash. Moisture is listed as 0.5% with an unreadable comparison sign. The detailed request specifies CIF China, while the listing header mentions Peru. Port unspecified. Payment negotiable. Quote FOB or CIF, minimum lot, capacity and shipping terms.", "1": "Indonesian importer • Fertilizer production. CIF Indonesia, port unspecified. Buyer requests 100% LC. The platform describes it as irrevocable. Quote FOB or CIF, minimum lot, capacity and shipment terms.", "4": "Abylaikhan, Kazakhstan • Urgent delivery to Poti, Georgia or Mersin, Türkiye. The heading lists 100,000 MT and the buyer requests at least 50,000 MT. Direct sellers or owners with physical stock only. No brokers, agents, mandates or commissions. Provide available quantity, specs, purity, best price per MT, FOB/CIF basis, loading port, delivery capacity, proof of stock, company registration and seller details.", "5": "Yueqing YIN, China • Agricultural and chemical production. Clean, bright yellow, free-flowing granules in 50 kg woven bags or jumbo bags. Direct producers with immediate loading slots should provide a purity report and CIF port quote.", "6": "David Jason, UK • Soil amendments and acid production. The heading specifies 99.5% purity. Low dust and moisture, uniform hardness, 2–4 mm. Woven 50 kg PP bags or 1 MT jumbo bags. Direct producers or exporters should send purity and sieve analyses, SDS, CIF port quote and shipping schedule.", "7": "Leon Goburdhan, South Africa • Seeking stock availability and price for agricultural and industrial use. Minimum purity of 99.5% in heading. Quantity, port, payment and delivery terms not specified.", "8": "Yuriy Dudchenko, Bulgaria • 40,000 MT monthly for 12 months, total 480,000 MT. State full or partial monthly capacity. Purity 99.5–99.9%, lowest available ash. Recent COA with maximum ash, moisture, acidity, carbon and particle size. Specify FIBC size and capacity, manufacturer, loading and Indian discharge ports, earliest shipment, schedule and transit time. Quote fixed or index-linked USD/MT covering bags, loading, freight and insurance. Independent pre-shipment inspection. Irrevocable documentary LC at sight, no advance.", "9": "Lucy Shio • TOP METALS TANZANIA LIMITED, December 2026. USD 950/MT, minimum 1,000 MT. Monthly contract, 25–30 days wait. Listed as CIF to a designated warehouse in Dar es Salaam. Buyer submits ICPO stating quantity and acceptance. Seller issues SPA for review, negotiation and signature. Both parties open an agreed escrow account, complete paperwork and buyer deposits funds. Once conditions are met, seller loads, shares shipping documents and updates buyer during transit. Agreed clearance and inland transport to warehouse. Escrow releases payment after delivery and independent verification of weight and quality under the SPA. info@topmetals.co.tz", "10": "Gateway Services International • Kazakhstan origin. USD 610/MT, EXW Pavlodar Oil Chemistry Refinery (PNHZ). Buyer collects directly and arranges transport and logistics. Buyers or authorized trading companies. Availability and commercial terms subject to confirmation. office@gatewaysvs.com", "11": "Neeraj Tomar • CIS origin including Turkmenistan and Kazakhstan. Purity 99.5% minimum. Monthly minimum 25,000 MT. FOB Poti, Georgia or CIF. Market-linked discount subject to confirmation. SBLC or DLC subject to mutual agreement and supplier procedure. Send LOI with quantity, destination port, preferred terms and company profile.", "12": "Hüseyin KESKİN • Grade 1, 99.95% minimum. CIF Poti. The buyer clarified that the material must be in stock at Poti port or a local warehouse. Short video for the holding company required. Physical inspection follows signed contract and pro forma invoice. Payment by MT103 after inspection. No alternative procedure requested.", "13": "Future Exports FZ-LLC, UAE • Direct seller according to the post. Kazakhstan technical gas sulphur, 99.95% minimum, GOST 127.1-93. Prompt bulk lot ±3%, FOB Poti, Georgia, Incoterms 2020. Seller pays SGS inspection at loading. USD 760/MT with 2% advance and 98% irrevocable sight LC (MT700, UCP 600) after rail waybills show dispatch to port. Alternative USD 750/MT, 100% advance. Seller’s UAE account only, no third parties or soft clauses. ICPO and company profile required for SCO and procedure. Trial followed by a proposed annual contract of 10,000 MT monthly. WhatsApp +971 58 832 0949.", "14": "Sakthivel M, Zemiro Exim • Open origin, 99.5% minimum. 25,000 MT monthly for 12 months FOB Sohar. Supplier or authorized representative with physical access only. Before price, procedure or ICPO, video must show date, weekday, handwritten buyer-selected code, actual cargo, facilities and surroundings demonstrating control. Confirm stock, monthly capacity and loading capability. Final site visit by mutual agreement. Provide profile, specs, origin, available quantity and FOB offer.", "15": "Sun Resource Pte Ltd, Singapore • SUNSULPHUR from Iraq. Minimum 99.8%. FOB Umm Qasr preferred. 1 MT jumbo bags or bulk. Vessel capacity 25,000–30,000 MT, two ships can load simultaneously. Vessel size is not the offered quantity. Price on request, LC payment. Product listing.", "16": "Marvel Bioscience FZE, UAE • Russian origin. Minimum purity 99.9%, mesh sizes 200, 300 or 325. Medical, agricultural and industrial applications. 300 MT minimum, 1 MT jumbo bags. Product information last updated 14 January 2023. Current inventory unspecified.", "17": "Ashraf Saleh, Kuwait • Target USD 600/MT. Destination Tianjin / Xingang, China (TXG). FOB loading port not specified. T/T payment, 5-day lead time.", "18": "Samina, Indonesia • Target USD 400/MT. CIF Indonesia, port not specified. Payment by LC. Provide best offer, lead time and available certificates.", "19": "Consultoría SYO COL SAS • December 2026. Intermediary only. Buyer and seller contract directly. Origin Qatar or Oman. Ras Laffan and Sohar listed. USD 780/MT CIF ASWP. Minimum 25,000 MT, maximum 50,000 MT. At destination, SBLC MT760 or DLC MT700, transferable or non-transferable. 50 kg woven PP bags or jumbo bags. Open to importers, fertilizer manufacturers, chemical and industrial buyers and qualified intermediaries. info@consultoriasyocolsas.com • WhatsApp +57 314 336 3442", "20": "Mukesh Yadav, Jay Enterprises • Kazakhstan origin. 99.5–99.8%. Spot or long-term. LOI or purchase order with required specifications. Previously collected listing, no longer available for confirmation at the original address.", "21": "Syed Fakhruddin • Bulk requirement for copper anode processing and manufacturing. Refinery by-product mentioned. Destination Mombasa or Dar es Salaam. Target USD 650/MT. COA required. Buyer would not accept the stated 50/50 advance arrangement. Alternative terms unspecified.", "22": "Chandrasekaran N, RSY Import and Exports • Oman origin. USD 745/MT FOB Sohar, jumbo bags. Advertiser says independent inspection is arranged after receiving ICPO, buyer passport copy and company registration certificate.", "23": "Serge Choubiyi, LAKSARA LTD • Venezuela or Colombia origin. 90-day usance LC. sales@laksaraltd.uk • WhatsApp +44 7476 968703", "24": "Sheida Rastegari • Kazakhstan origin, available in Jakarta, Indonesia. Price entered as 640 USDD, currency and unit unconfirmed. Shipping schedule and terms unspecified."}
+const dictionary={"0":{"title":"颗粒硫磺 · 秘鲁 · 中国 · 100,000 MT · CIF","area":"秘鲁 · 中国","summary":"秘鲁进口商 • 亮黄色颗粒，纯度99.95%，灰分0.05%。水分被列为0.5%，带有不可读的比较符号。详细请求指定了CIF中国，而列表标题则提到了秘鲁。端口未指定。付款面议。报价FOB或CIF，最小批量，容量和运输条款。该平台没有设置供应国限制。"},"1":{"title":"颗粒硫磺 · 印度尼西亚 · 30,000 MT · CIF","area":"印度尼西亚","summary":"印度尼西亚进口商 • 化肥生产。 CIF 印度尼西亚，港口未指定。买家要求100%LC。该平台将其描述为不可撤销。报价FOB或CIF、最小批量、容量和装运条款。该平台没有设置供应国限制。"},"4":{"title":"颗粒硫磺 · 格鲁吉亚 · 土耳其 · 最低 50,000 MT · FOB / CIF","area":"格鲁吉亚 · 土耳其","summary":"Abylaikhan, Kazakhstan (#1038733) • 紧急运送至格鲁吉亚波季或土耳其梅尔辛。标题列出了100,000MT，买家要求至少50,000MT。仅拥有实物库存的直销商或业主。没有经纪人、代理人、委托或佣金。提供可用数量、规格、纯度、基于 MT、FOB/CIF 的最佳价格、装货港、交货时间表、库存证明、公司注册和卖家详细信息。"},"5":{"title":"颗粒硫磺 · 中国 · 600 MT · CIF","area":"中国","summary":"Yueqing YIN, China (#792600) • 农业和化工生产。干净、亮黄色、自由流动的肥料和工业级颗粒，装在 50 公斤编织袋或吨袋中。具有立即装货位的直接生产商应提供纯度报告和CIF港口报价。"},"6":{"title":"颗粒硫磺 · 英国 · 400 MT · CIF","area":"英国","summary":"David Jason, UK (#733266) • 土壤改良剂、撒布剂和酸生产。标题指定 99.5% 纯度。低尘、低湿气，硬度均匀，2–4毫米。编织50公斤PP袋或1MT巨型袋。直接生产商或出口商应发送纯度和筛分分析、SDS、CIF 港口报价和装运时间表。"},"7":{"title":"颗粒硫磺 · 南非","area":"南非","summary":"Leon Goburdhan, South Africa (#1037358) • 寻求农业和工业用途的库存供应和价格。标题中的最低纯度为99.5%。未指定数量、港口、付款和交货条件。"},"8":{"title":"颗粒硫磺 · 保加利亚 · 印度 · 每月 40,000 MT · CIF","area":"保加利亚 · 印度","summary":"Yuriy Dudchenko, Bulgaria (#1024002) • 40,000 MT 每月 12 个月，总计 480,000 MT。说明全部或部分每月容量。纯度99.5–99.9%，可用灰分最低。最近的 COA 具有最大灰分、水分、酸度、碳和颗粒尺寸。指定FIBC尺寸和容量、制造商、装货港和印度卸货港、最早装运、时间表和运输时间。报价固定或与指数挂钩USD/MT，涵盖行李、装载、运费和保险。独立的装运前检验。不可撤销的跟单LC即期，无需预付款。"},"9":{"title":"颗粒硫磺 · 坦桑尼亚 · 最低 1,000 MT · CIF","area":"坦桑尼亚","summary":"Lucy Shio • TOP METALS TANZANIA LIMITED，十二月2026。 USD950/MT，最小1,000MT。包月合约，25–30天等待。列为CIF至达累斯萨拉姆指定仓库。买方提交 ICPO 说明数量和接受情况。卖方发出 SPA 供审核、协商和签名。双方开设商定的托管账户，完成文书工作，买方存入资金。一旦满足条件，卖方就会装载、共享运输单据并在运输过程中向买方更新信息。商定的清关和内陆运输至仓库。交付后，Escrow 会根据SPA 进行重量和质量的独立验证并发放付款。 info@topmetals.co.tz"},"10":{"title":"颗粒硫磺 · 哈萨克斯坦 · 8,000 MT · EXW","area":"哈萨克斯坦","summary":"Gateway Services International (GATEWAY SERVICES LTD.) • 原产哈萨克斯坦。 USD610/MT、EXW巴甫洛达尔石油化学炼油厂（PNHZ）。买家直接提货并安排运输和物流。买家或授权贸易公司。可用性和商业条款有待确认。 office@gatewaysvs.com"},"11":{"title":"颗粒硫磺 · 格鲁吉亚 · 每月 最低 25,000 MT · FOB / CIF","area":"格鲁吉亚","summary":"Neeraj Tomar • CIS 原产地包括土库曼斯坦和哈萨克斯坦。纯度99.5%最低。每月最低25,000MT。 FOB 格鲁吉亚波季或 CIF。与市场挂钩的折扣有待确认。 SBLC 或 DLC 须遵守双方协议和供应商程序。发送 LOI 并附上数量、目的港、首选条款和公司简介。"},"12":{"title":"颗粒硫磺 · 格鲁吉亚 · 100,000 MT · CIF","area":"格鲁吉亚","summary":"Hüseyin KESKİN • 等级 1，最低99.95%。 CIF 波蒂。买方澄清，该材料必须在波季港或当地仓库有库存。需要控股公司的短视频。实物检验遵循签署的合同和形式发票。验货后MT103付款。没有要求替代程序。"},"13":{"title":"颗粒硫磺 · 格鲁吉亚 · 哈萨克斯坦 · 10,000 MT · FOB","area":"格鲁吉亚 · 哈萨克斯坦","summary":"Future Exports FZ-LLC, UAE • 直接卖家根据帖子。哈萨克斯坦工业天然气硫，99.95%最低，GOST 127.1-93。即时批量 ±3%、FOB 格鲁吉亚波蒂、国际贸易术语解释通则 2020。卖方在装货时支付SGS检验费用。 USD 760/MT，在铁路运单显示发往港口后，2%预付款和98%不可撤销的见票LC（MT700、UCP 600）。替代USD750/MT、100%提前。仅卖家的UAE帐户，无第三方或软条款。 ICPO和SCO所需的公司简介和程序。试用后提出每月 10,000 MT 的年度合同。 WhatsApp +971 58 832 0949。"},"14":{"title":"颗粒硫磺 · 阿曼 · 每月 25,000 MT · FOB","area":"阿曼","summary":"Sakthivel M, Zemiro Exim • 开放原点，最小99.50%。 25,000 MT 每月 12 个月 FOB 阿曼苏哈尔。供应商或授权代表只能进行实际访问。在价格、程序或ICPO之前，视频必须显示日期、工作日、手写买家选择的代码、实际货物、证明控制的设施和环境。确认库存、每月产能和装载能力。经双方同意，最终进行实地考察。提供简介、规格、产地、可用数量和FOB报价。"},"15":{"title":"颗粒硫磺 · 伊拉克 · FOB","area":"伊拉克","summary":"Sun Resource Pte Ltd, Singapore • SUNSULPHUR 来自伊拉克。最少99.8%。 FOB 乌姆卡斯尔首选。 1 MT 巨型袋或散装。船舶容量25,000–30,000MT，两船可同时装载。船舶尺寸不是提供的数量。价格请咨询，LC付款。产品列表。"},"16":{"title":"硫磺粉 · 阿拉伯联合酋长国 · 最低 300 MT","area":"阿拉伯联合酋长国","summary":"Marvel Bioscience FZE, UAE • 俄罗斯血统。最低纯度99.9%，目数200、300或325。医疗、农业和工业应用。最少 300 MT，1 MT 巨型袋子。产品信息最后更新于14一月2023。当前库存未指定。"},"17":{"title":"颗粒硫磺 · 科威特 · 中国 · 50,000 MT · FOB","area":"科威特 · 中国","summary":"Ashraf Saleh, Kuwait • 目标USD600/MT。目的地天津/新港，中国 (TXG)。 FOB 未指定装货港。 T/T付款，5天交货时间。"},"18":{"title":"颗粒硫磺 · 印度尼西亚 · 50,000 MT · CIF","area":"印度尼西亚","summary":"Samina, Indonesia • 目标USD400/MT。 CIF 印度尼西亚，未指定港口。 LC付款。提供最佳报价、交货时间和可用证书。"},"19":{"title":"颗粒硫磺 · 卡塔尔 · 阿曼 · 25,000–50,000 MT · CIF ASWP","area":"卡塔尔 · 阿曼","summary":"Consultoría SYO COL SAS • 十二月2026。仅限中介。买方和卖方直接签订合同。原产地卡塔尔或阿曼。拉斯拉凡和苏哈尔已列入名单。 USD780/MTCIFASWP。最小25,000MT，最大50,000MT。在目的地，SBLCMT760或DLCMT700，可转让或不可转让。 50公斤编织PP袋或集装袋。向进口商、肥料制造商、化学品和工业买家以及合格的中间商开放。 info@consultoriasyocolsas.com • WhatsApp +57 314 336 3442"},"20":{"title":"颗粒硫磺 · 哈萨克斯坦 · 30,000 MT · FOB / CIF","area":"哈萨克斯坦","summary":"Mukesh Yadav, Jay Enterprises • 原产哈萨克斯坦。 99.5–99.8%。现货或长期。 LOI 或具有所需规格的采购订单。以前收集的列表，不再可在原始地址进行确认。"},"21":{"title":"颗粒硫磺 · 肯尼亚 · 坦桑尼亚","area":"肯尼亚 · 坦桑尼亚","summary":"Syed Fakhruddin • 用于铜阳极加工和制造的散装颗粒硫磺，吨位未指定。提到了炼油厂副产品。目的地肯尼亚蒙巴萨或坦桑尼亚达累斯萨拉姆。目标USD650/MT。需要COA。买方不接受所述的50/50提前安排。未指定替代术语。"},"22":{"title":"颗粒硫磺 · 阿曼 · 30,000 MT · FOB","area":"阿曼","summary":"Chandrasekaran N, RSY Import and Exports • 原产地阿曼。 USD 745/MT FOB 苏哈尔，巨型袋子。广告商称收到ICPO、买家护照复印件和公司注册证明后会安排独立检查。"},"23":{"title":"颗粒硫磺 · 委内瑞拉 · 哥伦比亚","area":"委内瑞拉 · 哥伦比亚","summary":"Serge Choubiyi, LAKSARA LTD • 原产地为委内瑞拉或哥伦比亚。 90日使用LC。 sales@laksaraltd.uk • WhatsApp +44 7476 968703"},"24":{"title":"颗粒硫磺 · 印度尼西亚 · 哈萨克斯坦 · 100,000 MT","area":"印度尼西亚 · 哈萨克斯坦","summary":"Sheida Rastegari • 原产哈萨克斯坦，产于印度尼西亚雅加达。输入的价格为 640 USDD，如所写，单位未指定，不转换为 USD/MT。未指定运输时间表和条款。"}}
 const localized=locale!=='ko'
 const zone=localized?'America/New_York':'Asia/Seoul'
 const stampFormat=new Intl.DateTimeFormat('sv-SE',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'})
@@ -70,11 +70,12 @@ const words={"과립": "颗粒", "분말": "粉末", "덩어리": "块状", "mon
 const product=name=>localized?(Object.hasOwn(words,name)?words[name]:name):name+'형'
 const originalProduct=v=>Object.keys(words).find(k=>words[k]===v)||v
 function adapt(x){
+ if(!x.member){x.storedText=x.summary;x.storedTitle=x.title;x.storedArea=x.area}
  x.area=x.area.split(' · ').map(place).join(' · ')
  x.kind=product(x.kind)
  if(x.member)return x
- const details=dictionary[x.id]
- if(details)x.summary='EN|'+details
+ const details=x.edition||dictionary[x.id]
+ if(details){x.amount=(x.amount||'').replace('월',words.month).replace('최소',words.min);x.summary=details.summary;x.title=details.title;x.area=details.area;x.prepared=true;return x}
  x.amount=(x.amount||'').replace('월',words.month).replace('최소',words.min)
  x.keys=[x.keys,x.title].join(' ')
  x.title=[x.kind,words.item,'—',x.area,x.amount?'· '+x.amount+' MT':''].join(' ')
@@ -88,6 +89,154 @@ document.querySelector('.langWrap').append(mobileBar)
 const barQuery=matchMedia('(max-width:740px)')
 const headerEnd=document.querySelector('header .end')
 const headerTools=[...headerEnd.querySelectorAll('.comparison,#savedButton,.postA')]
+const txLabels={
+ ko:['자동 번역','원문 보기','번역 보기','번역 중…','번역할 수 없어 원문을 표시합니다.','다시 시도','수집본 보기','공개한 지역과 본문은 Google 번역으로 자동 번역될 수 있습니다.'],
+ en:['Auto-translated','Show original','Show translation','Translating…','Translation unavailable. Showing original.','Retry','Show collected text','Public locations and text may be translated using Google Translate.'],
+ es:['Traducción automática','Ver original','Ver traducción','Traduciendo…','Traducción no disponible. Se muestra el original.','Reintentar','Ver texto recopilado','Google Translate puede traducir la ubicación y el texto públicos.'],
+ fr:['Traduction automatique','Voir l’original','Voir la traduction','Traduction…','Traduction indisponible. Original affiché.','Réessayer','Voir le texte recueilli','Google Traduction peut traduire le lieu et le texte publics.'],
+ de:['Automatisch übersetzt','Original anzeigen','Übersetzung anzeigen','Wird übersetzt…','Übersetzung nicht verfügbar. Original wird angezeigt.','Erneut versuchen','Erfassten Text anzeigen','Öffentliche Orte und Texte können mit Google Übersetzer übersetzt werden.'],
+ zh:['自动翻译','查看原文','查看翻译','正在翻译…','无法翻译，已显示原文。','重试','查看收录内容','公开的地点和正文可能会使用 Google 翻译进行翻译。'],
+ ja:['自動翻訳','原文を表示','翻訳を表示','翻訳中…','翻訳できないため原文を表示しています。','再試行','収録内容を表示','公開される地域と本文は Google 翻訳で翻訳されることがあります。'],
+ hi:['स्वचालित अनुवाद','मूल देखें','अनुवाद देखें','अनुवाद जारी है…','अनुवाद उपलब्ध नहीं है। मूल पाठ दिखाया गया है।','फिर प्रयास करें','संग्रहित पाठ देखें','सार्वजनिक स्थान और विवरण का अनुवाद Google Translate से हो सकता है।'],
+ ar:['ترجمة آلية','عرض الأصل','عرض الترجمة','جارٍ الترجمة…','الترجمة غير متاحة. يتم عرض الأصل.','إعادة المحاولة','عرض النص المجمّع','قد تتم ترجمة الموقع والنص المنشورين باستخدام ترجمة Google.']
+}[locale]
+const txPending=new Map(), txQueue=[]
+let txBusy=0
+function txRun(){
+ while(txBusy<3 && txQueue.length){
+  txBusy++
+  txQueue.shift()().finally(()=>{txBusy--;txRun()})
+ }
+}
+const txKeep=/https?:\/\/[^\s<>]+|[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:[+＋$€£¥₹₩±<>≤≥~-]\s*)?\p{N}+(?:[.,:/–-]\p{N}+)*(?:\s*[%％°])?|(?<![a-z])(?:FOB|CIF|CFR|FCA|EXW|CPT|CIP|DAP|DDP|DPU|FAS|LC|L\/C|SBLC|DLC|USD|EUR|SGS|MT|LOI|ICPO|TT|T\/T|SPA|COA|RFQ|MOQ|B\/L|ASWP|NCNDA|IMFPA)(?![a-z])|⟦|⟧/giu
+async function txRequest(input){
+ const protectedParts=[]
+ const encoded=input.replace(txKeep,v=>'⟦'+(protectedParts.push(v)-1)+'⟧')
+ if(!/\p{L}/u.test(encoded))return input
+ const params=new URLSearchParams({client:'gtx',sl:'auto',tl:locale==='zh'?'zh-CN':locale,dt:'t',q:encoded})
+ const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),10000)
+ try{
+  const response=await fetch('https://translate.googleapis.com/translate_a/single?'+params,{credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',signal:ctrl.signal})
+  if(!response.ok)throw Error('Translation unavailable')
+  const data=await response.json()
+  if(data[2]?.split('-')[0]===locale)return input
+  const result=data[0].map(z=>z[0]).join('').trim()
+  const seen=new Set()
+  const restored=result.replace(/⟦\s*([0-9]+)\s*⟧/g,(_,ix)=>{
+   if(!protectedParts[+ix]||seen.has(+ix))throw Error('Invalid marker')
+   seen.add(+ix)
+   return protectedParts[+ix]
+  })
+  if(!restored||seen.size!==protectedParts.length||/\p{N}/u.test(result.replace(/⟦\s*[0-9]+\s*⟧/g,'')))throw Error('Check figures')
+  return restored
+ }finally{clearTimeout(timer)}
+}
+function txOne(input){
+ if(!input.trim())return Promise.resolve(input)
+ if(txPending.has(input))return txPending.get(input)
+ const result=new Promise((resolve,reject)=>{
+  txQueue.push(async()=>{try{resolve(await txRequest(input))}catch(err){txPending.delete(input);reject(err)}})
+  txRun()
+ })
+ txPending.set(input,result)
+ if(txPending.size>350)txPending.delete(txPending.keys().next().value)
+ return result
+}
+async function txText(input){
+ const pieces=[]
+ let buf=''
+ for(const part of input.split(/(\n+)/)){
+  if(!part)continue
+  if(buf.length+part.length>560){pieces.push(buf);buf=''}
+  buf+=part
+  while(buf.length>560){
+   let pos=Math.max(buf.lastIndexOf(' ',550),buf.lastIndexOf('。',550)+1)
+   if(pos<200)pos=Array.from(buf.slice(0,530)).slice(0,-1).join('').length
+   pieces.push(buf.slice(0,pos));buf=buf.slice(pos)
+  }
+ }
+ pieces.push(buf)
+ return (await Promise.all(pieces.map(async p=>p.trim()?p.match(/^\s*/)[0]+await txOne(p.trim())+p.match(/\s*$/)[0]:p))).join('')
+}
+const txPlaces=new Map()
+for(const lang of ['ko','en','es','fr','de','zh','ja','hi','ar']){
+ const regions=new Intl.DisplayNames([lang],{type:'region'})
+ for(const [k,code] of Object.entries(places)){
+  txPlaces.set(regions.of(code).toLowerCase(),place(k))
+  txPlaces.set(k,place(k))
+ }
+}
+function txTitle(x){
+ const names={en:['Granular sulphur','Sulphur powder','Lump sulphur'],es:['Azufre granulado','Azufre en polvo','Azufre en terrones'],fr:['Soufre granulé','Soufre en poudre','Soufre en morceaux'],de:['Schwefelgranulat','Schwefelpulver','Stückschwefel'],zh:['颗粒硫磺','硫磺粉','块状硫磺'],ja:['粒状硫黄','粉末硫黄','塊状硫黄'],ar:['كبريت حبيبي','مسحوق الكبريت','كبريت مقطوع']}
+ const material=names[locale]?.[['과립','분말','덩어리'].indexOf(x.raw.kind)]||x.kind+' '+words.item
+ return [material,x.area,x.amount+' MT',x.term].filter(Boolean).join(' · ')
+}
+function txPrepare(x){
+ if(!x.member)return x
+ x.area=txPlaces.get(x.raw.area.toLowerCase())||x.raw.area
+ x.title=txTitle(x)
+ return x
+}
+async function txLocation(x){
+ if(!x.member||txPlaces.has(x.raw.area.toLowerCase())||x.txArea)return
+ const value=await txOne(x.raw.area)
+ x.txArea=true
+ if(value===x.area)return
+ x.area=value;x.title=txTitle(x)
+ if(feed.includes(x)){rebuildMap();draw();renderStats()}
+}
+const txObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{
+ for(const e of entries)if(e.isIntersecting){
+  txObserver.unobserve(e.target)
+  const x=feed.find(v=>v.id===+e.target.dataset.regionId)
+  if(x)txLocation(x).catch(()=>{})
+ }
+}):null
+function txRows(){
+ txObserver?.disconnect()
+ for(const el of $('results').querySelectorAll('[data-region-id]')){
+  if(txObserver)txObserver.observe(el)
+  else {const x=feed.find(v=>v.id===+el.dataset.regionId);if(x)txLocation(x).catch(()=>{})}
+ }
+}
+function txSlot(x){return '<div class="txBox" data-tx="'+x.id+'"></div>'}
+function txMount(){
+ for(const box of modal.querySelectorAll('[data-tx]')){
+  const x=feed.find(v=>v.id===+box.dataset.tx)
+  if(!x)continue
+  const root=box.closest('section')||modal
+  const title=root.querySelector('.storyTitle,h3'),area=root.querySelector('.flags')
+  const orig=x.member?x.raw:{title:x.storedTitle||x.title,area:x.storedArea||x.area,body:x.storedText||x.summary}
+  const body=orig.body||''
+  let original=false,working=true,failed=false,translated='',editorial=false
+  function paint(){
+   if(!box.isConnected)return
+   const raw=original||failed||working
+   title.textContent=raw?orig.title:x.title
+   title.dir='auto'
+   area.innerHTML=(x.member?esc(x.author)+' · ':raw?'':flags(x))+'<bdi>'+esc(raw?orig.area:x.area)+'</bdi>'
+   const toggle=original?txLabels[2]:x.member?txLabels[1]:txLabels[6]
+   const status=failed?txLabels[4]:working?txLabels[3]:original||editorial||translated===body?'':txLabels[0]+' · Google Translate'
+   const controls=working||failed||original||translated!==body||orig.title!==x.title||orig.area!==x.area
+   box.innerHTML=(controls?'<div class="txBar"><span role="status">'+esc(status)+'</span>'+(!working?'<button type="button">'+esc(failed?txLabels[5]:toggle)+'</button>':'')+'</div>':'')+
+    (x.member?'<p dir="auto" class="bodyText"></p>':formatTerms({...x,summary:raw?body:translated}))
+   if(x.member)box.querySelector('p').textContent=raw?body:translated
+   const b=box.querySelector('button')
+   if(b)b.onclick=()=>{if(failed){run();return}original=!original;paint();box.querySelector('button')?.focus({preventScroll:true})}
+  }
+  async function run(){
+   working=true;failed=false;paint()
+   try{
+    editorial=!x.member
+    const values=await Promise.all([txLocation(x),editorial?x.summary:txText(body)])
+    translated=values[1]
+   }catch{failed=true}
+   working=false;paint()
+  }
+  run()
+ }
+}
+
 function placeActions(){
  if(barQuery.matches)mobileBar.append(...headerTools)
  else{headerEnd.prepend(headerTools[0],headerTools[1]);headerEnd.append(headerTools[2])}
@@ -128,7 +277,7 @@ function articleRow(x,key){
  const clock=x.publishedAt?localClock(x):''
  const source=x.member?'<span class="memberSource">SULPHUR.BID</span>':mark(x)
  const stamp='<div class="when">'+(day?'<time datetime="'+esc(x.publishedAt||day)+'">'+esc(fmt(day))+'</time>'+(clock?'<span>'+clock+'</span>':''):'<span title="No publication date available">日期待确认</span>')+'</div>'
- return '<article>'+stamp+'<div class="label">'+badge(x)+'</div><div class="story"><button onclick="detail('+x.id+')">'+esc(x.title)+'</button><div class="meta"><span class="place">'+flags(x)+esc(x.area)+'</span><i></i><span>'+esc(x.kind)+'</span>'+(x.member?'<span>· '+esc(x.author)+'</span>':'')+'</div></div><div class="volume">'+esc(tons(x))+'<time>'+esc(x.term||'未注明')+'</time></div><div class="rowActions">'+compareBtn(x)+saveBtn(x)+'</div></article>'
+ return '<article'+(x.member?' data-region-id="'+x.id+'"':'')+'>'+stamp+'<div class="label">'+badge(x)+'</div><div class="story"><button onclick="detail('+x.id+')">'+esc(x.title)+'</button><div class="meta"><span class="place">'+flags(x)+esc(x.area)+'</span><i></i><span>'+esc(x.kind)+'</span>'+(x.member?'<span>· '+esc(x.author)+'</span>':'')+'</div></div><div class="volume">'+esc(tons(x))+'<time>'+esc(x.term||'未注明')+'</time></div><div class="rowActions">'+compareBtn(x)+saveBtn(x)+'</div></article>'
 }
 function specs(x){
  return [['形态',product(x.kind)],['数量',tons(x)],['交货条款',x.term||'未注明'],['来源',x.source],[x.member?'Posted':'原始发布日期',x.date?fmt(localDay(x))+(x.publishedAt?' '+localClock(x):''):'未确认']].map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+esc(b)+'</dd></div>').join('')
@@ -192,8 +341,9 @@ const quantities={16:'最低 300',0:'100,000',1:'30,000',4:'最低 50,000',5:'60
 const tons=x=>x.amount?x.amount+' MT':quantities[x.id]?quantities[x.id]+' MT':'未注明'
 const minimum=x=>parseInt((x.amount||quantities[x.id]||'').replace(/[^0-9~–]/g,''))||0
 const mark=x=>'<span class="pub p'+names.indexOf(x.source)+'"><b>'+({LinkedIn:'in',Freshdi:'F',EximNext:'E',Tradewheel:'T',Globy:'G',go4WorldBusiness:'g4'}[x.source]||esc(x.source[0]))+'</b>'+esc(x.source)+'</span>'
-function tradeDetails(x){
- if(x.member&&!x.summary)return '';if(x.member)return '<h4>Listing text</h4><p class="bodyText">'+esc(x.summary)+'</p>'
+function tradeDetails(x){return txSlot(x)}
+function formatTerms(x){
+ if(!x.member&&!x.summary.includes('|'))return '<p class="bodyText" dir="auto">'+esc(x.summary)+'</p>';if(x.member&&!x.summary)return '';if(x.member)return '<h4>Listing text</h4><p class="bodyText">'+esc(x.summary)+'</p>'
  const fields=x.summary.split(String.fromCharCode(10)).filter(v=>v.trim()).map(v=>{
   const j=v.indexOf('|')
   return '<div><dt>'+esc(j>0?v.slice(0,j):'Details')+'</dt><dd>'+esc(j>0?v.slice(j+1):v)+'</dd></div>'
@@ -239,7 +389,7 @@ let area=$('country').value,term=$('terms').value;updateBasket()
 $('savedN').textContent=saved.filter(url=>feed.some(x=>x.url===url)).length
 $('siteList').innerHTML=names.map((n,i)=>'<button onclick="filterBy('+i+')" class="sourceline">'+mark(feed.find(x=>x.source===n))+'<span>'+feed.filter(x=>x.source===n).length+'</span></button>').join('')
 let words=q.value.trim().toLowerCase().split(/\s+/)
-let subset=feed.filter(x=>(!term||x.term.includes(term))&&(!area||x.area.split(' · ').includes(area))&&(!sourceFilter||x.source===sourceFilter)&&(!kind.value||x.kind===kind.value)&&words.every(w=>[x.author||'',x.title,tons(x),String(minimum(x)),x.summary,x.term,x.area,x.source,x.keys,x.kind,'硫磺 sulphur sulfur',({'颗粒':'granular','粉末':'powder','块状':'lump'})[x.kind]||''].join(' ').toLowerCase().includes(w)))
+let subset=feed.filter(x=>(!term||x.term.includes(term))&&(!area||x.area.split(' · ').includes(area))&&(!sourceFilter||x.source===sourceFilter)&&(!kind.value||x.kind===kind.value)&&words.every(w=>[x.author||'',x.raw?.title,x.raw?.area,x.title,tons(x),String(minimum(x)),x.summary,x.term,x.area,x.source,x.keys,x.kind,'硫磺 sulphur sulfur',({'颗粒':'granular','粉末':'powder','块状':'lump'})[x.kind]||''].join(' ').toLowerCase().includes(w)))
 let match=(x,i)=>i===-1||x.type===i||i===2&&saved.includes(x.url)
 $('tabs').innerHTML=['全部',...labels.slice(0,2)].map((a,i)=>'<button aria-pressed="'+(tab===i-1)+'" onclick="tab='+(i-1)+';draw()">'+a+' <b>'+subset.filter(x=>match(x,i-1)).length+'</b></button>').join('')
 let rows=subset.filter(x=>match(x,tab))
@@ -247,12 +397,12 @@ const latest=(a,b)=>localDay(b).localeCompare(localDay(a))||((Date.parse(b.publi
 rows.sort((a,b)=>(sort.selectedIndex===1?minimum(b)-minimum(a):0)||latest(a,b))
 $('active').innerHTML=q.value||sourceFilter||kind.value||area||term||tab===2||sort.selectedIndex===1?'<div class="criteria">'+esc([tab===2?'收藏夹':'',area,q.value,sourceFilter,kind.value,term,sort.selectedIndex===1?'Ranges use the lower figure. Monthly volumes cover one month.':''].filter(Boolean).join(' · '))+'　'+rows.length+' <button onclick="clearAll()">重置 '+icon('x')+'</button></div>':''
 $('results').innerHTML=rows.map(x=>articleRow(x)).join('')||'<div class="empty">'+(tab===2?'No saved listings. Select the bookmark icon to save a listing in this browser.':'没有结果。')+'<br><br><button class="border" onclick="clearAll()">查看全部</button></div>'
-lucide.createIcons()
+lucide.createIcons();txRows()
 }
 function show(title,content){
 modal.lang='zh';modal.className=title==='交易详情'?'drawer':'';modal.innerHTML='<div class="flex top"><h2>'+title+'</h2><button onclick="modal.close()" aria-label="关闭">'+icon('x')+'</button></div>'+content
 if(!modal.open)modal.showModal()
-modal.scrollTop=0;lucide.createIcons()
+modal.scrollTop=0;lucide.createIcons();txMount()
 }
 modal.onclick=e=>{let r=modal.getBoundingClientRect();if(e.target===modal&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))modal.close()}
 function detail(id){
@@ -527,8 +677,9 @@ function compose(id){
  const options=items=>items.map((t,i)=>'<option value="'+esc(t)+'">'+esc(t)+'</option>').join('')
  show(x?'Edit listing':'发布信息','<form id="memberForm" class="access"><p class="notice">Your name and listing will be public. Share only business details you want published. Your login email stays private.</p><label>姓名或公司<input name="author_name" maxlength="60" required></label><label>标题<input name="title" maxlength="120" required></label><div class="formPair"><label>类型<select name="side"><option value="0">求购</option><option value="1">供应</option></select></label><label>产品<select name="kind">'+options(['颗粒','粉末','块状'])+'</select></label><label>数量 (MT)<input type="number" min="1" max="999999999" required name="qty"></label><label>交货条款<select name="term">'+options(['FOB','CIF','CFR','FCA','EXW'])+'</select></label></div><label>国家<input required name="area" maxlength="80" placeholder="Oman" list="locations"></label><datalist id="locations">'+options(countries)+'</datalist><label>详细条件<textarea name="body" required maxlength="3000" placeholder="Port, purity, loading window and business contact"></textarea></label>'+statusBox+'<button type="button" class="border" id="pre">预览</button><section hidden id="proof"></section><button class="gold">'+(x?'Save changes':'公开发布')+'</button></form>')
  const f=$('memberForm')
- if(x)for(const [k,v] of Object.entries(x.raw))if(f.elements.namedItem(k))f.elements.namedItem(k).value=k==='kind'?product(v):v
+ if(x)for(const [k,v] of Object.entries(x.raw))if(f.elements.namedItem(k))f.elements.namedItem(k).value=k==='kind'&&localized?product(v):v
  mountWriter(f,x)
+ f.querySelector('.notice').append(' '+txLabels[7])
  const values=()=>{const v=Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,k==='body'?v:v.trim()]));v.author_name=v.author_name||writerLabels[10];return v}
  $('pre').onclick=()=>{if(!f.reportValidity())return;const v=values();$('proof').textContent=[v.title,v.author_name,labels[+v.side]+' · '+v.kind+' · '+v.area+' · '+v.qty+' MT'+(v.term?' · '+v.term:''),v.body].join('\n');$('proof').hidden=false}
  f.onsubmit=async e=>{
@@ -549,7 +700,7 @@ function memberView(id){
  const x=feed.find(o=>o.id===id)
  if(!x)return
  const own=x.owner===me?.id
- show('交易详情','<div class="byline">'+badge(x)+'<span class="memberSource">SULPHUR.BID · 会员</span>'+saveBtn(x)+'</div><h3 class="storyTitle">'+esc(x.title)+'</h3><div class="flags">'+esc(x.author)+' · '+esc(x.area)+'</div><dl class="specs">'+specs(x).replace('Collection date','Posted')+'</dl><p class="bodyText">'+esc(x.summary)+'</p><div class="flex foot">'+compareBtn(x,true)+(own?'<button class="border" onclick="compose('+id+')">编辑</button><button class="border" onclick="confirmRemoval('+id+')">删除</button>':'')+'</div>')
+ show('交易详情','<div class="byline">'+badge(x)+'<span class="memberSource">SULPHUR.BID · 会员</span>'+saveBtn(x)+'</div><h3 class="storyTitle">'+esc(x.title)+'</h3><div class="flags">'+esc(x.author)+' · '+esc(x.area)+'</div><dl class="specs">'+specs(x).replace('Collection date','Posted')+'</dl>'+txSlot(x)+'<div class="flex foot">'+compareBtn(x,true)+(own?'<button class="border" onclick="compose('+id+')">编辑</button><button class="border" onclick="confirmRemoval('+id+')">删除</button>':'')+'</div>')
 }
 function confirmRemoval(id){
  const x=feed.find(o=>o.id===id&&o.owner===me?.id)
@@ -567,12 +718,12 @@ function fromMember(r){
  return {id:-r.id,member:true,owner:r.author_id,author:r.author_name,raw:r,source:memberLabel,amount:r.qty.toLocaleString('en-US'),type:r.side,area:r.area,title:r.title,term:r.term,kind:r.kind,summary:r.body,keys:'会员',date:day,publishedAt:r.created_at,collected:day,url:'#member-'+r.id}
 }
 function fromSource(r){
- return {id:r.id,type:r.side,publishedAt:r.published_at,date:r.posted_on||'',relative:r.relative_label?esc(r.relative_label):'',collected:r.collected,title:r.title,summary:r.summary,area:r.area,keys:r.keywords,term:r.term,kind:r.kind,url:'#post-'+r.id,source:r.source,amount:r.quantity}
+ return {edition:r.translations?.[locale],id:r.id,type:r.side,publishedAt:r.published_at,date:r.posted_on||'',relative:r.relative_label?esc(r.relative_label):'',collected:r.collected,title:r.title,summary:r.summary,area:r.area,keys:r.keywords,term:r.term,kind:r.kind,url:'#post-'+r.id,source:r.source,amount:r.quantity}
 }
 async function fetchAll(table){
  const rows=[]
  for(let offset=0;;offset+=500){
-  const {data,error}=await sb.from(table).select(table==='collected_posts'?'id,side,kind,area,source,quantity,title,term,keywords,posted_on,published_at,relative_label,collected,summary':'*').order('id',{ascending:false}).range(offset,offset+499)
+  const {data,error}=await sb.from(table).select(table==='collected_posts'?'id,side,kind,area,source,quantity,title,term,keywords,posted_on,published_at,relative_label,collected,summary,translations':'*').order('id',{ascending:false}).range(offset,offset+499)
   if(error)throw error
   rows.push(...data)
   if(data.length<500)return rows
@@ -591,7 +742,7 @@ async function refreshBoard(force=false){
  const [ex,us]=await Promise.allSettled([fetchAll('collected_posts'),fetchAll('member_posts')])
  const ext=ex.status==='fulfilled'?ex.value.map(fromSource).map(adapt):feed.filter(x=>!x.member)
  const personal=us.status==='fulfilled'?us.value.map(fromMember).map(adapt):feed.filter(x=>x.member)
- feed.splice(0,feed.length,...personal,...ext)
+ feed.splice(0,feed.length,...personal.map(txPrepare),...ext)
  for(let id of selected)if(!feed.some(x=>x.id===id))selected.delete(id)
  names.splice(0,names.length,...[...new Set(ext.map(x=>x.source))].sort())
  if(!names.includes(sourceFilter))sourceFilter=''

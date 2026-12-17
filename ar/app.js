@@ -56,7 +56,7 @@ function afterOAuth(session){
 }
 
 const locale='ar'
-const dictionary={"0": "Peruvian importer • Bright yellow granules, 99.95% purity, 0.05% ash. Moisture is listed as 0.5% with an unreadable comparison sign. The detailed request specifies CIF China, while the listing header mentions Peru. Port unspecified. Payment negotiable. Quote FOB or CIF, minimum lot, capacity and shipping terms.", "1": "Indonesian importer • Fertilizer production. CIF Indonesia, port unspecified. Buyer requests 100% LC. The platform describes it as irrevocable. Quote FOB or CIF, minimum lot, capacity and shipment terms.", "4": "Abylaikhan, Kazakhstan • Urgent delivery to Poti, Georgia or Mersin, Türkiye. The heading lists 100,000 MT and the buyer requests at least 50,000 MT. Direct sellers or owners with physical stock only. No brokers, agents, mandates or commissions. Provide available quantity, specs, purity, best price per MT, FOB/CIF basis, loading port, delivery capacity, proof of stock, company registration and seller details.", "5": "Yueqing YIN, China • Agricultural and chemical production. Clean, bright yellow, free-flowing granules in 50 kg woven bags or jumbo bags. Direct producers with immediate loading slots should provide a purity report and CIF port quote.", "6": "David Jason, UK • Soil amendments and acid production. The heading specifies 99.5% purity. Low dust and moisture, uniform hardness, 2–4 mm. Woven 50 kg PP bags or 1 MT jumbo bags. Direct producers or exporters should send purity and sieve analyses, SDS, CIF port quote and shipping schedule.", "7": "Leon Goburdhan, South Africa • Seeking stock availability and price for agricultural and industrial use. Minimum purity of 99.5% in heading. Quantity, port, payment and delivery terms not specified.", "8": "Yuriy Dudchenko, Bulgaria • 40,000 MT monthly for 12 months, total 480,000 MT. State full or partial monthly capacity. Purity 99.5–99.9%, lowest available ash. Recent COA with maximum ash, moisture, acidity, carbon and particle size. Specify FIBC size and capacity, manufacturer, loading and Indian discharge ports, earliest shipment, schedule and transit time. Quote fixed or index-linked USD/MT covering bags, loading, freight and insurance. Independent pre-shipment inspection. Irrevocable documentary LC at sight, no advance.", "9": "Lucy Shio • TOP METALS TANZANIA LIMITED, December 2026. USD 950/MT, minimum 1,000 MT. Monthly contract, 25–30 days wait. Listed as CIF to a designated warehouse in Dar es Salaam. Buyer submits ICPO stating quantity and acceptance. Seller issues SPA for review, negotiation and signature. Both parties open an agreed escrow account, complete paperwork and buyer deposits funds. Once conditions are met, seller loads, shares shipping documents and updates buyer during transit. Agreed clearance and inland transport to warehouse. Escrow releases payment after delivery and independent verification of weight and quality under the SPA. info@topmetals.co.tz", "10": "Gateway Services International • Kazakhstan origin. USD 610/MT, EXW Pavlodar Oil Chemistry Refinery (PNHZ). Buyer collects directly and arranges transport and logistics. Buyers or authorized trading companies. Availability and commercial terms subject to confirmation. office@gatewaysvs.com", "11": "Neeraj Tomar • CIS origin including Turkmenistan and Kazakhstan. Purity 99.5% minimum. Monthly minimum 25,000 MT. FOB Poti, Georgia or CIF. Market-linked discount subject to confirmation. SBLC or DLC subject to mutual agreement and supplier procedure. Send LOI with quantity, destination port, preferred terms and company profile.", "12": "Hüseyin KESKİN • Grade 1, 99.95% minimum. CIF Poti. The buyer clarified that the material must be in stock at Poti port or a local warehouse. Short video for the holding company required. Physical inspection follows signed contract and pro forma invoice. Payment by MT103 after inspection. No alternative procedure requested.", "13": "Future Exports FZ-LLC, UAE • Direct seller according to the post. Kazakhstan technical gas sulphur, 99.95% minimum, GOST 127.1-93. Prompt bulk lot ±3%, FOB Poti, Georgia, Incoterms 2020. Seller pays SGS inspection at loading. USD 760/MT with 2% advance and 98% irrevocable sight LC (MT700, UCP 600) after rail waybills show dispatch to port. Alternative USD 750/MT, 100% advance. Seller’s UAE account only, no third parties or soft clauses. ICPO and company profile required for SCO and procedure. Trial followed by a proposed annual contract of 10,000 MT monthly. WhatsApp +971 58 832 0949.", "14": "Sakthivel M, Zemiro Exim • Open origin, 99.5% minimum. 25,000 MT monthly for 12 months FOB Sohar. Supplier or authorized representative with physical access only. Before price, procedure or ICPO, video must show date, weekday, handwritten buyer-selected code, actual cargo, facilities and surroundings demonstrating control. Confirm stock, monthly capacity and loading capability. Final site visit by mutual agreement. Provide profile, specs, origin, available quantity and FOB offer.", "15": "Sun Resource Pte Ltd, Singapore • SUNSULPHUR from Iraq. Minimum 99.8%. FOB Umm Qasr preferred. 1 MT jumbo bags or bulk. Vessel capacity 25,000–30,000 MT, two ships can load simultaneously. Vessel size is not the offered quantity. Price on request, LC payment. Product listing.", "16": "Marvel Bioscience FZE, UAE • Russian origin. Minimum purity 99.9%, mesh sizes 200, 300 or 325. Medical, agricultural and industrial applications. 300 MT minimum, 1 MT jumbo bags. Product information last updated 14 January 2023. Current inventory unspecified.", "17": "Ashraf Saleh, Kuwait • Target USD 600/MT. Destination Tianjin / Xingang, China (TXG). FOB loading port not specified. T/T payment, 5-day lead time.", "18": "Samina, Indonesia • Target USD 400/MT. CIF Indonesia, port not specified. Payment by LC. Provide best offer, lead time and available certificates.", "19": "Consultoría SYO COL SAS • December 2026. Intermediary only. Buyer and seller contract directly. Origin Qatar or Oman. Ras Laffan and Sohar listed. USD 780/MT CIF ASWP. Minimum 25,000 MT, maximum 50,000 MT. At destination, SBLC MT760 or DLC MT700, transferable or non-transferable. 50 kg woven PP bags or jumbo bags. Open to importers, fertilizer manufacturers, chemical and industrial buyers and qualified intermediaries. info@consultoriasyocolsas.com • WhatsApp +57 314 336 3442", "20": "Mukesh Yadav, Jay Enterprises • Kazakhstan origin. 99.5–99.8%. Spot or long-term. LOI or purchase order with required specifications. Previously collected listing, no longer available for confirmation at the original address.", "21": "Syed Fakhruddin • Bulk requirement for copper anode processing and manufacturing. Refinery by-product mentioned. Destination Mombasa or Dar es Salaam. Target USD 650/MT. COA required. Buyer would not accept the stated 50/50 advance arrangement. Alternative terms unspecified.", "22": "Chandrasekaran N, RSY Import and Exports • Oman origin. USD 745/MT FOB Sohar, jumbo bags. Advertiser says independent inspection is arranged after receiving ICPO, buyer passport copy and company registration certificate.", "23": "Serge Choubiyi, LAKSARA LTD • Venezuela or Colombia origin. 90-day usance LC. sales@laksaraltd.uk • WhatsApp +44 7476 968703", "24": "Sheida Rastegari • Kazakhstan origin, available in Jakarta, Indonesia. Price entered as 640 USDD, currency and unit unconfirmed. Shipping schedule and terms unspecified."}
+const dictionary={"0":{"title":"كبريت حبيبي · بيرو · الصين · 100,000 MT · CIF","area":"بيرو · الصين","summary":"مستورد من بيرو • حبيبات صفراء زاهية، 99.95% نقاء، 0.05% رماد. يتم إدراج الرطوبة كـ 0.5% مع علامة مقارنة غير قابلة للقراءة. يحدد الطلب التفصيلي CIF الصين، بينما يذكر رأس القائمة بيرو. المنفذ غير محدد. الدفع قابل للتفاوض. اقتباس FOB أو CIF، الحد الأدنى للكمية والسعة وشروط الشحن. لا تضع المنصة أي قيود على بلد التوريد."},"1":{"title":"كبريت حبيبي · إندونيسيا · 30,000 MT · CIF","area":"إندونيسيا","summary":"مستورد من إندونيسيا • إنتاج الأسمدة. CIF إندونيسيا، الميناء غير محدد. طلبات المشتري 100% LC. تصفها المنصة بأنها غير قابلة للإلغاء. اقتباس FOB أو CIF، الحد الأدنى للدفعة والقدرة وشروط الشحن. لا تضع المنصة أي قيود على بلد التوريد."},"4":{"title":"كبريت حبيبي · جورجيا · تركيا · أدنى 50,000 MT · FOB / CIF","area":"جورجيا · تركيا","summary":"Abylaikhan, Kazakhstan (#1038733) • التسليم العاجل إلى بوتي، جورجيا أو مرسين، تركيا. قوائم العناوين 100,000 MT ويطلب المشتري على الأقل 50,000 MT. البائعون المباشرون أو المالكون الذين لديهم مخزون مادي فقط. لا يوجد وسطاء أو وكلاء أو ولايات أو عمولات. قم بتقديم الكمية المتاحة والمواصفات والنقاء وأفضل سعر لكل أساس MT وFOB/CIF وميناء التحميل وجدول التسليم وإثبات المخزون وتسجيل الشركة وتفاصيل البائع."},"5":{"title":"كبريت حبيبي · الصين · 600 MT · CIF","area":"الصين","summary":"Yueqing YIN, China (#792600) • الإنتاج الزراعي والكيميائي. سماد نظيف، أصفر ساطع، حر التدفق، وحبيبات صناعية في أكياس منسوجة أو أكياس كبيرة الحجم بوزن 50. يجب على المنتجين المباشرين الذين لديهم فتحات تحميل فورية تقديم تقرير النقاء وعرض أسعار المنفذ CIF."},"6":{"title":"كبريت حبيبي · المملكة المتحدة · 400 MT · CIF","area":"المملكة المتحدة","summary":"David Jason, UK (#733266) • تعديلات التربة والمرشات وإنتاج الأحماض. يحدد العنوان 99.5% النقاء. منخفض الغبار والرطوبة، صلابة موحدة، 2–4 مم. أكياس منسوجة 50 كجم PP أو 1 MT أكياس جامبو. يجب على المنتجين أو المصدرين المباشرين إرسال تحليلات النقاء والغربلة، SDS، CIF عرض أسعار الميناء وجدول الشحن."},"7":{"title":"كبريت حبيبي · جنوب أفريقيا","area":"جنوب أفريقيا","summary":"Leon Goburdhan, South Africa (#1037358) • البحث عن توافر المخزون والأسعار للاستخدام الزراعي والصناعي. الحد الأدنى من النقاوة 99.5% في العنوان. لم يتم تحديد الكمية والميناء وشروط الدفع والتسليم."},"8":{"title":"كبريت حبيبي · بلغاريا · الهند · شهري 40,000 MT · CIF","area":"بلغاريا · الهند","summary":"Yuriy Dudchenko, Bulgaria (#1024002) • 40,000 MT شهريًا لمدة 12 أشهر بإجمالي 480,000 MT. اذكر القدرة الشهرية الكاملة أو الجزئية. النقاء 99.5–99.9%، أقل رماد متاح. أحدث COA بأقصى قدر من الرماد والرطوبة والحموضة والكربون وحجم الجسيمات. حدد FIBC الحجم والسعة والشركة المصنعة ومنافذ التحميل والتفريغ الهندية وأقرب شحنة والجدول الزمني ووقت العبور. اقتباس ثابت أو مرتبط بمؤشر USD/MT يغطي الحقائب والتحميل والشحن والتأمين. التفتيش المستقل قبل الشحن. وثائقي لا رجعة فيه LC في الأفق، لا يوجد تقدم."},"9":{"title":"كبريت حبيبي · تنزانيا · أدنى 1,000 MT · CIF","area":"تنزانيا","summary":"Lucy Shio • TOP METALS TANZANIA LIMITED، ديسمبر 2026. USD 950/MT، الحد الأدنى 1,000 MT. عقد شهري، 25–30 أيام انتظار. مُدرج كـ CIF في مستودع مخصص في دار السلام. يقدم المشتري ICPO يوضح الكمية والقبول. يصدر البائع SPA للمراجعة والتفاوض والتوقيع. يقوم كلا الطرفين بفتح حساب ضمان متفق عليه، واستكمال الأوراق وإيداع أموال المشتري. بمجرد استيفاء الشروط، يقوم البائع بتحميل مستندات الشحن ومشاركتها وتحديث المشتري أثناء النقل. تمت الموافقة على التخليص والنقل الداخلي إلى المستودع. يقوم الضمان بتحرير الدفع بعد التسليم والتحقق المستقل من الوزن والجودة بموجب SPA. info@topmetals.co.tz"},"10":{"title":"كبريت حبيبي · كازاخستان · 8,000 MT · EXW","area":"كازاخستان","summary":"Gateway Services International (GATEWAY SERVICES LTD.) • أصل كازاخستان. USD 610/MT, EXW مصفاة بافلودار لكيمياء النفط (PNHZ). يجمع المشتري مباشرة ويرتب النقل والخدمات اللوجستية. المشترين أو الشركات التجارية المعتمدة. يخضع التوافر والشروط التجارية للتأكيد. office@gatewaysvs.com"},"11":{"title":"كبريت حبيبي · جورجيا · شهري أدنى 25,000 MT · FOB / CIF","area":"جورجيا","summary":"Neeraj Tomar • CIS الأصل يشمل تركمانستان وكازاخستان. الطهارة 99.5% الحد الأدنى. الحد الأدنى الشهري 25,000 MT. FOB بوتي، جورجيا أو CIF. الخصم المرتبط بالسوق يخضع للتأكيد. SBLC أو DLC تخضع للاتفاق المتبادل وإجراءات المورد. أرسل LOI مع الكمية وميناء الوجهة والشروط المفضلة وملف الشركة."},"12":{"title":"كبريت حبيبي · جورجيا · 100,000 MT · CIF","area":"جورجيا","summary":"Hüseyin KESKİN • الدرجة 1، 99.95% الحد الأدنى. CIF بوتي. وأوضح المشتري أن المادة يجب أن تكون موجودة في المخزون في ميناء بوتي أو في مستودع محلي. مطلوب فيديو قصير للشركة القابضة. يتبع الفحص المادي العقد الموقع والفاتورة المبدئية. الدفع بـ MT103 بعد المعاينة. لا يوجد إجراء بديل مطلوب."},"13":{"title":"كبريت حبيبي · جورجيا · كازاخستان · 10,000 MT · FOB","area":"جورجيا · كازاخستان","summary":"Future Exports FZ-LLC, UAE • البائع المباشر حسب المنشور. كبريت الغاز التقني الكازاخستاني، 99.95% الحد الأدنى، GOST 127.1-93. دفعة بالجملة سريعة ±3%، FOB بوتي، جورجيا، مصطلحات التجارة الدولية 2020. يدفع البائع SGS التفتيش عند التحميل. USD 760/MT مع 2% تقدم و98% رؤية لا رجعة فيها LC (MT700، UCP 600) بعد أن تظهر فواتير الشحن بالسكك الحديدية الإرسال إلى الميناء. البديل USD 750/MT، 100% مقدم. حساب البائع UAE فقط، لا يوجد أطراف ثالثة أو شروط ميسرة. ICPO وملف تعريف الشركة مطلوب لـ SCO والإجراء. محاكمة تليها عقد سنوي مقترح بقيمة 10,000 MT شهريًا. واتساب +971 58 832 0949."},"14":{"title":"كبريت حبيبي · عُمان · شهري 25,000 MT · FOB","area":"عُمان","summary":"Sakthivel M, Zemiro Exim • أصل مفتوح، 99.50% الحد الأدنى. 25,000 MT شهريًا لمدة 12 أشهر FOB صحار، عمان. المورد أو الممثل المعتمد الذي يتمتع بإمكانية الوصول الفعلي فقط. قبل السعر أو الإجراء أو ICPO، يجب أن يُظهر الفيديو التاريخ ويوم الأسبوع والرمز المكتوب بخط اليد الذي اختاره المشتري والبضائع الفعلية والمرافق والمناطق المحيطة التي توضح السيطرة. تأكيد المخزون والقدرة الشهرية وقدرة التحميل. الزيارة النهائية للموقع بالاتفاق المتبادل. تقديم الملف الشخصي والمواصفات والأصل والكمية المتاحة وعرض FOB."},"15":{"title":"كبريت حبيبي · العراق · FOB","area":"العراق","summary":"Sun Resource Pte Ltd, Singapore • SUNSULPHUR من العراق. الحد الأدنى 99.8%. FOB فضل أم قصر. 1 MTأكياس جامبو أو بالجملة. سعة السفينة 25,000–30,000 MT، يمكن تحميل سفينتين في وقت واحد. حجم السفينة ليس الكمية المعروضة. السعر عند الطلب الدفع LC. قائمة المنتجات."},"16":{"title":"مسحوق الكبريت · الإمارات العربية المتحدة · أدنى 300 MT","area":"الإمارات العربية المتحدة","summary":"Marvel Bioscience FZE, UAE • أصل روسي. الحد الأدنى من النقاء 99.9%، مقاسات الشبك 200، 300 أو 325. التطبيقات الطبية والزراعية والصناعية. 300 MT الحد الأدنى، 1 MT أكياس جامبو. تم آخر تحديث لمعلومات المنتج 14 يناير 2023. المخزون الحالي غير محدد."},"17":{"title":"كبريت حبيبي · الكويت · الصين · 50,000 MT · FOB","area":"الكويت · الصين","summary":"Ashraf Saleh, Kuwait • الهدف USD 600/MT. الوجهة تيانجين / شينغانغ، الصين (TXG). FOB منفذ التحميل غير محدد. T/T الدفع، 5 مهلة يوم."},"18":{"title":"كبريت حبيبي · إندونيسيا · 50,000 MT · CIF","area":"إندونيسيا","summary":"Samina, Indonesia • الهدف USD 400/MT. CIF إندونيسيا، الميناء غير محدد. الدفع عن طريق LC. تقديم أفضل عرض والمهلة الزمنية والشهادات المتاحة."},"19":{"title":"كبريت حبيبي · قطر · عُمان · 25,000–50,000 MT · CIF ASWP","area":"قطر · عُمان","summary":"Consultoría SYO COL SAS • ديسمبر 2026. وسيط فقط. عقد المشتري والبائع مباشرة. المنشأ قطر أو عمان. مدرجة رأس لفان وصحار. USD 780/MT CIF ASWP. الحد الأدنى 25,000 MT والحد الأقصى 50,000 MT. في الوجهة، SBLC MT760 أو DLC MT700، قابلة للتحويل أو غير قابلة للتحويل. 50 كجم منسوج PP أكياس أو أكياس جامبو. مفتوح للمستوردين ومصنعي الأسمدة ومشتري المواد الكيميائية والصناعية والوسطاء المؤهلين. info@consultoriasyocolsas.com • واتساب +57 314 336 3442"},"20":{"title":"كبريت حبيبي · كازاخستان · 30,000 MT · FOB / CIF","area":"كازاخستان","summary":"Mukesh Yadav, Jay Enterprises • أصل كازاخستان. 99.5–99.8%. بقعة أو طويلة الأجل. LOI أو طلب شراء بالمواصفات المطلوبة. القائمة التي تم جمعها مسبقًا، لم تعد متاحة للتأكيد على العنوان الأصلي."},"21":{"title":"كبريت حبيبي · كينيا · تنزانيا","area":"كينيا · تنزانيا","summary":"Syed Fakhruddin • مطلوب كبريت حبيبي بكميات كبيرة، الحمولة غير محددة، لمعالجة وتصنيع أنود النحاس. تم ذكر منتج ثانوي للمصفاة. الوجهة مومباسا، كينيا أو دار السلام، تنزانيا. الهدف USD 650/MT. COA مطلوب. لن يقبل المشتري الترتيب المسبق 50/50 المذكور. المصطلحات البديلة غير محددة."},"22":{"title":"كبريت حبيبي · عُمان · 30,000 MT · FOB","area":"عُمان","summary":"Chandrasekaran N, RSY Import and Exports • عمان الأصل. USD 745/MT FOB صحار أكياس جامبو. يقول المعلن إنه يتم ترتيب فحص مستقل بعد استلام ICPO ونسخة من جواز سفر المشتري وشهادة تسجيل الشركة."},"23":{"title":"كبريت حبيبي · فنزويلا · كولومبيا","area":"فنزويلا · كولومبيا","summary":"Serge Choubiyi, LAKSARA LTD • فنزويلا أو كولومبيا الأصل. 90استخدام لمدة يوم LC. sales@laksaraltd.uk • واتساب +44 7476 968703"},"24":{"title":"كبريت حبيبي · إندونيسيا · كازاخستان · 100,000 MT","area":"إندونيسيا · كازاخستان","summary":"Sheida Rastegari • منشأ كازاخستاني، متوفر في جاكرتا، إندونيسيا. تم إدخال السعر كـ 640 USDD، كما هو مكتوب، الوحدة غير محددة، لا يوجد تحويل إلى USD/MT. جدول الشحن وشروطه غير محددة."}}
 const localized=locale!=='ko'
 const zone=localized?'America/New_York':'Asia/Seoul'
 const stampFormat=new Intl.DateTimeFormat('sv-SE',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'})
@@ -70,11 +70,12 @@ const words={"과립": "حبيبات", "분말": "مسحوق", "덩어리": "ك�
 const product=name=>localized?(Object.hasOwn(words,name)?words[name]:name):name+'형'
 const originalProduct=v=>Object.keys(words).find(k=>words[k]===v)||v
 function adapt(x){
+ if(!x.member){x.storedText=x.summary;x.storedTitle=x.title;x.storedArea=x.area}
  x.area=x.area.split(' · ').map(place).join(' · ')
  x.kind=product(x.kind)
  if(x.member)return x
- const details=dictionary[x.id]
- if(details)x.summary='EN|'+details
+ const details=x.edition||dictionary[x.id]
+ if(details){x.amount=(x.amount||'').replace('월',words.month).replace('최소',words.min);x.summary=details.summary;x.title=details.title;x.area=details.area;x.prepared=true;return x}
  x.amount=(x.amount||'').replace('월',words.month).replace('최소',words.min)
  x.keys=[x.keys,x.title].join(' ')
  x.title=[x.kind,words.item,'—',x.area,x.amount?'· '+x.amount+' MT':''].join(' ')
@@ -88,6 +89,154 @@ document.querySelector('.langWrap').append(mobileBar)
 const barQuery=matchMedia('(max-width:740px)')
 const headerEnd=document.querySelector('header .end')
 const headerTools=[...headerEnd.querySelectorAll('.comparison,#savedButton,.postA')]
+const txLabels={
+ ko:['자동 번역','원문 보기','번역 보기','번역 중…','번역할 수 없어 원문을 표시합니다.','다시 시도','수집본 보기','공개한 지역과 본문은 Google 번역으로 자동 번역될 수 있습니다.'],
+ en:['Auto-translated','Show original','Show translation','Translating…','Translation unavailable. Showing original.','Retry','Show collected text','Public locations and text may be translated using Google Translate.'],
+ es:['Traducción automática','Ver original','Ver traducción','Traduciendo…','Traducción no disponible. Se muestra el original.','Reintentar','Ver texto recopilado','Google Translate puede traducir la ubicación y el texto públicos.'],
+ fr:['Traduction automatique','Voir l’original','Voir la traduction','Traduction…','Traduction indisponible. Original affiché.','Réessayer','Voir le texte recueilli','Google Traduction peut traduire le lieu et le texte publics.'],
+ de:['Automatisch übersetzt','Original anzeigen','Übersetzung anzeigen','Wird übersetzt…','Übersetzung nicht verfügbar. Original wird angezeigt.','Erneut versuchen','Erfassten Text anzeigen','Öffentliche Orte und Texte können mit Google Übersetzer übersetzt werden.'],
+ zh:['自动翻译','查看原文','查看翻译','正在翻译…','无法翻译，已显示原文。','重试','查看收录内容','公开的地点和正文可能会使用 Google 翻译进行翻译。'],
+ ja:['自動翻訳','原文を表示','翻訳を表示','翻訳中…','翻訳できないため原文を表示しています。','再試行','収録内容を表示','公開される地域と本文は Google 翻訳で翻訳されることがあります。'],
+ hi:['स्वचालित अनुवाद','मूल देखें','अनुवाद देखें','अनुवाद जारी है…','अनुवाद उपलब्ध नहीं है। मूल पाठ दिखाया गया है।','फिर प्रयास करें','संग्रहित पाठ देखें','सार्वजनिक स्थान और विवरण का अनुवाद Google Translate से हो सकता है।'],
+ ar:['ترجمة آلية','عرض الأصل','عرض الترجمة','جارٍ الترجمة…','الترجمة غير متاحة. يتم عرض الأصل.','إعادة المحاولة','عرض النص المجمّع','قد تتم ترجمة الموقع والنص المنشورين باستخدام ترجمة Google.']
+}[locale]
+const txPending=new Map(), txQueue=[]
+let txBusy=0
+function txRun(){
+ while(txBusy<3 && txQueue.length){
+  txBusy++
+  txQueue.shift()().finally(()=>{txBusy--;txRun()})
+ }
+}
+const txKeep=/https?:\/\/[^\s<>]+|[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:[+＋$€£¥₹₩±<>≤≥~-]\s*)?\p{N}+(?:[.,:/–-]\p{N}+)*(?:\s*[%％°])?|(?<![a-z])(?:FOB|CIF|CFR|FCA|EXW|CPT|CIP|DAP|DDP|DPU|FAS|LC|L\/C|SBLC|DLC|USD|EUR|SGS|MT|LOI|ICPO|TT|T\/T|SPA|COA|RFQ|MOQ|B\/L|ASWP|NCNDA|IMFPA)(?![a-z])|⟦|⟧/giu
+async function txRequest(input){
+ const protectedParts=[]
+ const encoded=input.replace(txKeep,v=>'⟦'+(protectedParts.push(v)-1)+'⟧')
+ if(!/\p{L}/u.test(encoded))return input
+ const params=new URLSearchParams({client:'gtx',sl:'auto',tl:locale==='zh'?'zh-CN':locale,dt:'t',q:encoded})
+ const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),10000)
+ try{
+  const response=await fetch('https://translate.googleapis.com/translate_a/single?'+params,{credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',signal:ctrl.signal})
+  if(!response.ok)throw Error('Translation unavailable')
+  const data=await response.json()
+  if(data[2]?.split('-')[0]===locale)return input
+  const result=data[0].map(z=>z[0]).join('').trim()
+  const seen=new Set()
+  const restored=result.replace(/⟦\s*([0-9]+)\s*⟧/g,(_,ix)=>{
+   if(!protectedParts[+ix]||seen.has(+ix))throw Error('Invalid marker')
+   seen.add(+ix)
+   return protectedParts[+ix]
+  })
+  if(!restored||seen.size!==protectedParts.length||/\p{N}/u.test(result.replace(/⟦\s*[0-9]+\s*⟧/g,'')))throw Error('Check figures')
+  return restored
+ }finally{clearTimeout(timer)}
+}
+function txOne(input){
+ if(!input.trim())return Promise.resolve(input)
+ if(txPending.has(input))return txPending.get(input)
+ const result=new Promise((resolve,reject)=>{
+  txQueue.push(async()=>{try{resolve(await txRequest(input))}catch(err){txPending.delete(input);reject(err)}})
+  txRun()
+ })
+ txPending.set(input,result)
+ if(txPending.size>350)txPending.delete(txPending.keys().next().value)
+ return result
+}
+async function txText(input){
+ const pieces=[]
+ let buf=''
+ for(const part of input.split(/(\n+)/)){
+  if(!part)continue
+  if(buf.length+part.length>560){pieces.push(buf);buf=''}
+  buf+=part
+  while(buf.length>560){
+   let pos=Math.max(buf.lastIndexOf(' ',550),buf.lastIndexOf('。',550)+1)
+   if(pos<200)pos=Array.from(buf.slice(0,530)).slice(0,-1).join('').length
+   pieces.push(buf.slice(0,pos));buf=buf.slice(pos)
+  }
+ }
+ pieces.push(buf)
+ return (await Promise.all(pieces.map(async p=>p.trim()?p.match(/^\s*/)[0]+await txOne(p.trim())+p.match(/\s*$/)[0]:p))).join('')
+}
+const txPlaces=new Map()
+for(const lang of ['ko','en','es','fr','de','zh','ja','hi','ar']){
+ const regions=new Intl.DisplayNames([lang],{type:'region'})
+ for(const [k,code] of Object.entries(places)){
+  txPlaces.set(regions.of(code).toLowerCase(),place(k))
+  txPlaces.set(k,place(k))
+ }
+}
+function txTitle(x){
+ const names={en:['Granular sulphur','Sulphur powder','Lump sulphur'],es:['Azufre granulado','Azufre en polvo','Azufre en terrones'],fr:['Soufre granulé','Soufre en poudre','Soufre en morceaux'],de:['Schwefelgranulat','Schwefelpulver','Stückschwefel'],zh:['颗粒硫磺','硫磺粉','块状硫磺'],ja:['粒状硫黄','粉末硫黄','塊状硫黄'],ar:['كبريت حبيبي','مسحوق الكبريت','كبريت مقطوع']}
+ const material=names[locale]?.[['과립','분말','덩어리'].indexOf(x.raw.kind)]||x.kind+' '+words.item
+ return [material,x.area,x.amount+' MT',x.term].filter(Boolean).join(' · ')
+}
+function txPrepare(x){
+ if(!x.member)return x
+ x.area=txPlaces.get(x.raw.area.toLowerCase())||x.raw.area
+ x.title=txTitle(x)
+ return x
+}
+async function txLocation(x){
+ if(!x.member||txPlaces.has(x.raw.area.toLowerCase())||x.txArea)return
+ const value=await txOne(x.raw.area)
+ x.txArea=true
+ if(value===x.area)return
+ x.area=value;x.title=txTitle(x)
+ if(feed.includes(x)){rebuildMap();draw();renderStats()}
+}
+const txObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{
+ for(const e of entries)if(e.isIntersecting){
+  txObserver.unobserve(e.target)
+  const x=feed.find(v=>v.id===+e.target.dataset.regionId)
+  if(x)txLocation(x).catch(()=>{})
+ }
+}):null
+function txRows(){
+ txObserver?.disconnect()
+ for(const el of $('results').querySelectorAll('[data-region-id]')){
+  if(txObserver)txObserver.observe(el)
+  else {const x=feed.find(v=>v.id===+el.dataset.regionId);if(x)txLocation(x).catch(()=>{})}
+ }
+}
+function txSlot(x){return '<div class="txBox" data-tx="'+x.id+'"></div>'}
+function txMount(){
+ for(const box of modal.querySelectorAll('[data-tx]')){
+  const x=feed.find(v=>v.id===+box.dataset.tx)
+  if(!x)continue
+  const root=box.closest('section')||modal
+  const title=root.querySelector('.storyTitle,h3'),area=root.querySelector('.flags')
+  const orig=x.member?x.raw:{title:x.storedTitle||x.title,area:x.storedArea||x.area,body:x.storedText||x.summary}
+  const body=orig.body||''
+  let original=false,working=true,failed=false,translated='',editorial=false
+  function paint(){
+   if(!box.isConnected)return
+   const raw=original||failed||working
+   title.textContent=raw?orig.title:x.title
+   title.dir='auto'
+   area.innerHTML=(x.member?esc(x.author)+' · ':raw?'':flags(x))+'<bdi>'+esc(raw?orig.area:x.area)+'</bdi>'
+   const toggle=original?txLabels[2]:x.member?txLabels[1]:txLabels[6]
+   const status=failed?txLabels[4]:working?txLabels[3]:original||editorial||translated===body?'':txLabels[0]+' · Google Translate'
+   const controls=working||failed||original||translated!==body||orig.title!==x.title||orig.area!==x.area
+   box.innerHTML=(controls?'<div class="txBar"><span role="status">'+esc(status)+'</span>'+(!working?'<button type="button">'+esc(failed?txLabels[5]:toggle)+'</button>':'')+'</div>':'')+
+    (x.member?'<p dir="auto" class="bodyText"></p>':formatTerms({...x,summary:raw?body:translated}))
+   if(x.member)box.querySelector('p').textContent=raw?body:translated
+   const b=box.querySelector('button')
+   if(b)b.onclick=()=>{if(failed){run();return}original=!original;paint();box.querySelector('button')?.focus({preventScroll:true})}
+  }
+  async function run(){
+   working=true;failed=false;paint()
+   try{
+    editorial=!x.member
+    const values=await Promise.all([txLocation(x),editorial?x.summary:txText(body)])
+    translated=values[1]
+   }catch{failed=true}
+   working=false;paint()
+  }
+  run()
+ }
+}
+
 function placeActions(){
  if(barQuery.matches)mobileBar.append(...headerTools)
  else{headerEnd.prepend(headerTools[0],headerTools[1]);headerEnd.append(headerTools[2])}
@@ -128,7 +277,7 @@ function articleRow(x,key){
  const clock=x.publishedAt?localClock(x):''
  const source=x.member?'<span class="memberSource">SULPHUR.BID</span>':mark(x)
  const stamp='<div class="when">'+(day?'<time datetime="'+esc(x.publishedAt||day)+'">'+esc(fmt(day))+'</time>'+(clock?'<span>'+clock+'</span>':''):'<span title="No publication date available">بلا تاريخ</span>')+'</div>'
- return '<article>'+stamp+'<div class="label">'+badge(x)+'</div><div class="story"><button onclick="detail('+x.id+')">'+esc(x.title)+'</button><div class="meta"><span class="place">'+flags(x)+esc(x.area)+'</span><i></i><span>'+esc(x.kind)+'</span>'+(x.member?'<span>· '+esc(x.author)+'</span>':'')+'</div></div><div class="volume">'+esc(tons(x))+'<time>'+esc(x.term||'غير محدد')+'</time></div><div class="rowActions">'+compareBtn(x)+saveBtn(x)+'</div></article>'
+ return '<article'+(x.member?' data-region-id="'+x.id+'"':'')+'>'+stamp+'<div class="label">'+badge(x)+'</div><div class="story"><button onclick="detail('+x.id+')">'+esc(x.title)+'</button><div class="meta"><span class="place">'+flags(x)+esc(x.area)+'</span><i></i><span>'+esc(x.kind)+'</span>'+(x.member?'<span>· '+esc(x.author)+'</span>':'')+'</div></div><div class="volume">'+esc(tons(x))+'<time>'+esc(x.term||'غير محدد')+'</time></div><div class="rowActions">'+compareBtn(x)+saveBtn(x)+'</div></article>'
 }
 function specs(x){
  return [['الشكل',product(x.kind)],['الكمية',tons(x)],['التسليم',x.term||'غير محدد'],['المصدر',x.source],[x.member?'Posted':'تاريخ النشر',x.date?fmt(localDay(x))+(x.publishedAt?' '+localClock(x):''):'غير معروف']].map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+esc(b)+'</dd></div>').join('')
@@ -192,8 +341,9 @@ const quantities={16:'أدنى 300',0:'100,000',1:'30,000',4:'أدنى 50,000',5
 const tons=x=>x.amount?x.amount+' MT':quantities[x.id]?quantities[x.id]+' MT':'غير محدد'
 const minimum=x=>parseInt((x.amount||quantities[x.id]||'').replace(/[^0-9~–]/g,''))||0
 const mark=x=>'<span class="pub p'+names.indexOf(x.source)+'"><b>'+({LinkedIn:'in',Freshdi:'F',EximNext:'E',Tradewheel:'T',Globy:'G',go4WorldBusiness:'g4'}[x.source]||esc(x.source[0]))+'</b>'+esc(x.source)+'</span>'
-function tradeDetails(x){
- if(x.member&&!x.summary)return '';if(x.member)return '<h4>Listing text</h4><p class="bodyText">'+esc(x.summary)+'</p>'
+function tradeDetails(x){return txSlot(x)}
+function formatTerms(x){
+ if(!x.member&&!x.summary.includes('|'))return '<p class="bodyText" dir="auto">'+esc(x.summary)+'</p>';if(x.member&&!x.summary)return '';if(x.member)return '<h4>Listing text</h4><p class="bodyText">'+esc(x.summary)+'</p>'
  const fields=x.summary.split(String.fromCharCode(10)).filter(v=>v.trim()).map(v=>{
   const j=v.indexOf('|')
   return '<div><dt>'+esc(j>0?v.slice(0,j):'Details')+'</dt><dd>'+esc(j>0?v.slice(j+1):v)+'</dd></div>'
@@ -239,7 +389,7 @@ let area=$('country').value,term=$('terms').value;updateBasket()
 $('savedN').textContent=saved.filter(url=>feed.some(x=>x.url===url)).length
 $('siteList').innerHTML=names.map((n,i)=>'<button onclick="filterBy('+i+')" class="sourceline">'+mark(feed.find(x=>x.source===n))+'<span>'+feed.filter(x=>x.source===n).length+'</span></button>').join('')
 let words=q.value.trim().toLowerCase().split(/\s+/)
-let subset=feed.filter(x=>(!term||x.term.includes(term))&&(!area||x.area.split(' · ').includes(area))&&(!sourceFilter||x.source===sourceFilter)&&(!kind.value||x.kind===kind.value)&&words.every(w=>[x.author||'',x.title,tons(x),String(minimum(x)),x.summary,x.term,x.area,x.source,x.keys,x.kind,'الكبريت sulphur sulfur',({'حبيبات':'granular','مسحوق':'powder','كتل':'lump'})[x.kind]||''].join(' ').toLowerCase().includes(w)))
+let subset=feed.filter(x=>(!term||x.term.includes(term))&&(!area||x.area.split(' · ').includes(area))&&(!sourceFilter||x.source===sourceFilter)&&(!kind.value||x.kind===kind.value)&&words.every(w=>[x.author||'',x.raw?.title,x.raw?.area,x.title,tons(x),String(minimum(x)),x.summary,x.term,x.area,x.source,x.keys,x.kind,'الكبريت sulphur sulfur',({'حبيبات':'granular','مسحوق':'powder','كتل':'lump'})[x.kind]||''].join(' ').toLowerCase().includes(w)))
 let match=(x,i)=>i===-1||x.type===i||i===2&&saved.includes(x.url)
 $('tabs').innerHTML=['الكل',...labels.slice(0,2)].map((a,i)=>'<button aria-pressed="'+(tab===i-1)+'" onclick="tab='+(i-1)+';draw()">'+a+' <b>'+subset.filter(x=>match(x,i-1)).length+'</b></button>').join('')
 let rows=subset.filter(x=>match(x,tab))
@@ -247,12 +397,12 @@ const latest=(a,b)=>localDay(b).localeCompare(localDay(a))||((Date.parse(b.publi
 rows.sort((a,b)=>(sort.selectedIndex===1?minimum(b)-minimum(a):0)||latest(a,b))
 $('active').innerHTML=q.value||sourceFilter||kind.value||area||term||tab===2||sort.selectedIndex===1?'<div class="criteria">'+esc([tab===2?'المحفوظات':'',area,q.value,sourceFilter,kind.value,term,sort.selectedIndex===1?'Ranges use the lower figure. Monthly volumes cover one month.':''].filter(Boolean).join(' · '))+'　'+rows.length+' <button onclick="clearAll()">إعادة ضبط '+icon('x')+'</button></div>':''
 $('results').innerHTML=rows.map(x=>articleRow(x)).join('')||'<div class="empty">'+(tab===2?'No saved listings. Select the bookmark icon to save a listing in this browser.':'لا توجد نتائج.')+'<br><br><button class="border" onclick="clearAll()">عرض الكل</button></div>'
-lucide.createIcons()
+lucide.createIcons();txRows()
 }
 function show(title,content){
 modal.lang='ar';modal.className=title==='تفاصيل العرض'?'drawer':'';modal.innerHTML='<div class="flex top"><h2>'+title+'</h2><button onclick="modal.close()" aria-label="إغلاق">'+icon('x')+'</button></div>'+content
 if(!modal.open)modal.showModal()
-modal.scrollTop=0;lucide.createIcons()
+modal.scrollTop=0;lucide.createIcons();txMount()
 }
 modal.onclick=e=>{let r=modal.getBoundingClientRect();if(e.target===modal&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))modal.close()}
 function detail(id){
@@ -527,8 +677,9 @@ function compose(id){
  const options=items=>items.map((t,i)=>'<option value="'+esc(t)+'">'+esc(t)+'</option>').join('')
  show(x?'Edit listing':'منشور جديد','<form id="memberForm" class="access"><p class="notice">Your name and listing will be public. Share only business details you want published. Your login email stays private.</p><label>الاسم أو الشركة<input name="author_name" maxlength="60" required></label><label>العنوان<input name="title" maxlength="120" required></label><div class="formPair"><label>النوع<select name="side"><option value="0">شراء</option><option value="1">بيع</option></select></label><label>المنتج<select name="kind">'+options(['حبيبات','مسحوق','كتل'])+'</select></label><label>الكمية (MT)<input type="number" min="1" max="999999999" required name="qty"></label><label>التسليم<select name="term">'+options(['FOB','CIF','CFR','FCA','EXW'])+'</select></label></div><label>الدولة<input required name="area" maxlength="80" placeholder="Oman" list="locations"></label><datalist id="locations">'+options(countries)+'</datalist><label>التفاصيل<textarea name="body" required maxlength="3000" placeholder="Port, purity, loading window and business contact"></textarea></label>'+statusBox+'<button type="button" class="border" id="pre">معاينة</button><section hidden id="proof"></section><button class="gold">'+(x?'Save changes':'نشر')+'</button></form>')
  const f=$('memberForm')
- if(x)for(const [k,v] of Object.entries(x.raw))if(f.elements.namedItem(k))f.elements.namedItem(k).value=k==='kind'?product(v):v
+ if(x)for(const [k,v] of Object.entries(x.raw))if(f.elements.namedItem(k))f.elements.namedItem(k).value=k==='kind'&&localized?product(v):v
  mountWriter(f,x)
+ f.querySelector('.notice').append(' '+txLabels[7])
  const values=()=>{const v=Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,k==='body'?v:v.trim()]));v.author_name=v.author_name||writerLabels[10];return v}
  $('pre').onclick=()=>{if(!f.reportValidity())return;const v=values();$('proof').textContent=[v.title,v.author_name,labels[+v.side]+' · '+v.kind+' · '+v.area+' · '+v.qty+' MT'+(v.term?' · '+v.term:''),v.body].join('\n');$('proof').hidden=false}
  f.onsubmit=async e=>{
@@ -549,7 +700,7 @@ function memberView(id){
  const x=feed.find(o=>o.id===id)
  if(!x)return
  const own=x.owner===me?.id
- show('تفاصيل العرض','<div class="byline">'+badge(x)+'<span class="memberSource">SULPHUR.BID · عضو</span>'+saveBtn(x)+'</div><h3 class="storyTitle">'+esc(x.title)+'</h3><div class="flags">'+esc(x.author)+' · '+esc(x.area)+'</div><dl class="specs">'+specs(x).replace('Collection date','Posted')+'</dl><p class="bodyText">'+esc(x.summary)+'</p><div class="flex foot">'+compareBtn(x,true)+(own?'<button class="border" onclick="compose('+id+')">تعديل</button><button class="border" onclick="confirmRemoval('+id+')">حذف</button>':'')+'</div>')
+ show('تفاصيل العرض','<div class="byline">'+badge(x)+'<span class="memberSource">SULPHUR.BID · عضو</span>'+saveBtn(x)+'</div><h3 class="storyTitle">'+esc(x.title)+'</h3><div class="flags">'+esc(x.author)+' · '+esc(x.area)+'</div><dl class="specs">'+specs(x).replace('Collection date','Posted')+'</dl>'+txSlot(x)+'<div class="flex foot">'+compareBtn(x,true)+(own?'<button class="border" onclick="compose('+id+')">تعديل</button><button class="border" onclick="confirmRemoval('+id+')">حذف</button>':'')+'</div>')
 }
 function confirmRemoval(id){
  const x=feed.find(o=>o.id===id&&o.owner===me?.id)
@@ -567,12 +718,12 @@ function fromMember(r){
  return {id:-r.id,member:true,owner:r.author_id,author:r.author_name,raw:r,source:memberLabel,amount:r.qty.toLocaleString('en-US'),type:r.side,area:r.area,title:r.title,term:r.term,kind:r.kind,summary:r.body,keys:'عضو',date:day,publishedAt:r.created_at,collected:day,url:'#member-'+r.id}
 }
 function fromSource(r){
- return {id:r.id,type:r.side,publishedAt:r.published_at,date:r.posted_on||'',relative:r.relative_label?esc(r.relative_label):'',collected:r.collected,title:r.title,summary:r.summary,area:r.area,keys:r.keywords,term:r.term,kind:r.kind,url:'#post-'+r.id,source:r.source,amount:r.quantity}
+ return {edition:r.translations?.[locale],id:r.id,type:r.side,publishedAt:r.published_at,date:r.posted_on||'',relative:r.relative_label?esc(r.relative_label):'',collected:r.collected,title:r.title,summary:r.summary,area:r.area,keys:r.keywords,term:r.term,kind:r.kind,url:'#post-'+r.id,source:r.source,amount:r.quantity}
 }
 async function fetchAll(table){
  const rows=[]
  for(let offset=0;;offset+=500){
-  const {data,error}=await sb.from(table).select(table==='collected_posts'?'id,side,kind,area,source,quantity,title,term,keywords,posted_on,published_at,relative_label,collected,summary':'*').order('id',{ascending:false}).range(offset,offset+499)
+  const {data,error}=await sb.from(table).select(table==='collected_posts'?'id,side,kind,area,source,quantity,title,term,keywords,posted_on,published_at,relative_label,collected,summary,translations':'*').order('id',{ascending:false}).range(offset,offset+499)
   if(error)throw error
   rows.push(...data)
   if(data.length<500)return rows
@@ -591,7 +742,7 @@ async function refreshBoard(force=false){
  const [ex,us]=await Promise.allSettled([fetchAll('collected_posts'),fetchAll('member_posts')])
  const ext=ex.status==='fulfilled'?ex.value.map(fromSource).map(adapt):feed.filter(x=>!x.member)
  const personal=us.status==='fulfilled'?us.value.map(fromMember).map(adapt):feed.filter(x=>x.member)
- feed.splice(0,feed.length,...personal,...ext)
+ feed.splice(0,feed.length,...personal.map(txPrepare),...ext)
  for(let id of selected)if(!feed.some(x=>x.id===id))selected.delete(id)
  names.splice(0,names.length,...[...new Set(ext.map(x=>x.source))].sort())
  if(!names.includes(sourceFilter))sourceFilter=''

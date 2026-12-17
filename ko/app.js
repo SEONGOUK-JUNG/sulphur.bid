@@ -56,7 +56,7 @@ function afterOAuth(session){
 }
 
 const locale='ko'
-const dictionary={}
+const dictionary={"0":{"title":"중국향 과립 유황 10만 톤 구매 요청","area":"페루 · 중국","summary":"구매자|페루 소재 수입업체\n제품 사양|밝은 황색 과립. 순도 99.95%, 회분 0.05%. 수분 수치는 0.5%이나 원문에 비교 기호가 깨져 있어 상한 여부는 불명확합니다.\n도착지|구매 상세에는 중국 CIF, 상단 배송 안내에는 페루로 표시됩니다. 도착항은 명시되지 않았습니다.\n결제|공급자와 협의\n견적 항목|플랫폼은 공급국 제한 없이 FOB 또는 CIF 가격, 최소 주문량, 생산능력, 선적 조건을 포함한 견적을 안내합니다."},"1":{"title":"인도네시아 비료용 과립 유황 3만 톤","area":"인도네시아","summary":"구매자|인도네시아 수입업체\n용도|비료 제조용 과립 유황\n도착지|인도네시아 CIF. 세부 항구는 미기재\n결제|구매자 기재 조건은 대금의 100% 신용장 결제입니다. 플랫폼 상세 설명에는 취소 불능 신용장으로 표시됩니다.\n견적 항목|플랫폼은 공급국 제한 없이 FOB 또는 CIF 가격, 최소 주문량, 생산능력, 선적 조건을 포함한 견적을 안내합니다."},"4":{"title":"포티·메르신향 과립 유황 최소 5만 톤","area":"조지아 · 튀르키예","summary":"게시자|Abylaikhan · 카자흐스탄 · 요청 번호 1038733\n수량|상단에는 100,000 MT, 본문에는 최소 50,000 MT이며 더 큰 물량도 가능하다고 기재했습니다.\n목적항|조지아 포티 또는 튀르키예 메르신. 긴급 인도 요청\n거래 대상|즉시 매각할 실물 재고가 있는 직접 판매자 또는 소유자로 한정합니다. 중개인·대리인·다단계 위임 및 수수료 조건은 받지 않습니다.\n견적 항목|실제 가용량, 전체 사양과 순도, 톤당 최저 제시가, FOB 또는 CIF 구분, 선적항, 납품 가능 일정\n증빙|재고 보유 증명, 회사 등록 서류, 판매자 정보"},"5":{"title":"중국 구매자, 과립 유황 600톤 견적 요청","area":"중국","summary":"구매자|Yueqing YIN · 중국 · 요청 번호 792600\n용도|농업용 및 화학제품 생산 라인\n제품 사양|밝은 황색의 비료·산업용 과립. 깨끗하고 뭉치지 않아 잘 흘러야 합니다.\n포장|50kg 직조 포대 또는 점보백\n판매자 조건|즉시 선적 일정을 확보할 수 있는 직접 생산자\n제출 요청|순도 시험 자료와 도착항 기준 CIF 견적"},"6":{"title":"영국 구매자, 입경 2~4mm 과립 유황 400톤","area":"영국","summary":"구매자|David Jason · 영국 · 요청 번호 733266\n용도|토양 개량제 혼합, 살포기 사용 및 화학 공장의 산 생산\n제품 사양|제목에 순도 99.5%로 표시. 입경 2~4mm, 분진 억제, 낮은 수분, 균일한 경도 요구\n포장|50kg PP 직조 포대 또는 1톤 점보백\n판매자 조건|직접 생산자 또는 원자재 수출업체\n제출 요청|순도 및 체 분석 성적서, 안전보건자료(SDS), 항구 기준 CIF 가격, 선적 일정"},"7":{"title":"남아프리카공화국 구매자, 과립 유황 재고 문의","area":"남아프리카공화국","summary":"구매자|Leon Goburdhan · 남아프리카공화국 · 요청 번호 1037358\n제품 사양|제목에 순도 99.5% 이상인 농업·산업용 과립 유황으로 표시\n문의 사항|현재 재고 유무와 가격 요청. 본문에 희망 물량, 도착항, 결제 및 인도 방식은 기재되지 않았습니다."},"8":{"title":"인도향 과립 유황 월 4만 톤, 12개월 계약 문의","area":"불가리아 · 인도","summary":"구매자|Yuriy Dudchenko · 불가리아 · 요청 번호 1024002\n계약|매월 40,000 MT씩 12개월, 총 480,000 MT. 전량 공급 가능 여부 또는 매월 가능한 수량 회신 요청\n제품 사양|순도 99.5~99.9%, 가능한 한 낮은 회분\n품질 자료|전체 규격과 최근 COA에 회분·수분·산도·탄소·입도 최대치 명시\n포장|FIBC 점보백. 포대 크기와 용량 명시\n운송|인도 도착항을 지정해 CIF 제시. 제조사, 선적항, 최초 공급 가능일, 선적 일정 및 운송 기간 요청\n가격|포대·선적·운임·보험료를 포함한 USD/MT 기준. 고정가 또는 지수 연동 조건 제시\n검사|선적 전 독립 검사 계획 요청\n결제|선금 없이 취소 불능 일람불 화환신용장"},"9":{"title":"다르에스살람 과립 유황 월 공급 조건 안내","area":"탄자니아","summary":"게시자|Lucy Shio · TOP METALS TANZANIA LIMITED · 2026년 12월 공급 안내\n공급가|USD 950/MT\n계약|월 단위 공급 계약. 최소 예약 1,000 MT, 대기 기간 25~30일\n인도지|탄자니아 다르에스살람 지정 창고. 게시자가 CIF와 창고 인도를 함께 표기했습니다.\n계약 절차|구매자가 수량과 조건 수락을 기재한 ICPO 제출 → 판매자가 매매계약서(SPA) 발행 → 양측 검토·협상·서명\n대금 예치|양측이 합의한 에스크로 업체를 통해 계좌를 개설하고 서류를 작성합니다. 구매자가 SPA 및 에스크로 약정에 따른 구매 대금을 예치합니다.\n운송·서류|예치 및 약정 이행 확인 후 판매자가 화물을 준비하고 선적합니다. 선적 개시부터 운송·선적 서류를 공유하며 운송 중 상황을 갱신합니다.\n검사·정산|항구 도착 후 약정한 통관과 내륙 운송을 거쳐 지정 창고로 인도합니다. 독립 검사를 통해 수량과 품질이 SPA 사양에 부합해야 에스크로 업체가 판매자에게 지급합니다.\n회사 문의|info@topmetals.co.tz"},"10":{"title":"카자흐스탄 파블로다르 과립 유황 8천 톤","area":"카자흐스탄","summary":"게시자|Gateway Services International · 서명 GATEWAY SERVICES LTD.\n원산지|카자흐스탄\n공급가|USD 610/MT\n인수 장소|파블로다르 석유화학 정유소(PNHZ)\n운송|구매자가 정유소에서 직접 인수하고 운송과 물류를 준비하는 EXW 조건\n거래 대상|구매자 또는 권한이 있는 무역회사. 재고 유무와 최종 상업 조건은 별도 확인\n회사 문의|office@gatewaysvs.com"},"11":{"title":"조지아 포티항 과립 유황 월 2만 5천 톤부터","area":"조지아","summary":"게시자|Neeraj Tomar\n원산지|투르크메니스탄·카자흐스탄을 포함한 CIS 국가\n품질·물량|순도 99.5% 이상. 월 최소 주문량 25,000 MT\n선적항|조지아 포티항\n가격|시장가 연동 할인 방식이며 최종 확인 필요\n결제|SBLC 또는 DLC. 공급자 절차와 상호 합의에 따라 결정\n제출 요청|필요 수량, 목적항, 선호 인도 조건을 기재한 구매의향서(LOI) 및 회사 소개서"},"12":{"title":"포티항·현지 창고 과립 유황 10만 톤 문의","area":"조지아","summary":"게시자|Hüseyin KESKİN\n요구 사양|1등급, 순도 99.95% 이상\n인도·재고|본문에는 CIF 포티로 기재했습니다. 작성자 후속 설명에서는 조지아 포티항이나 포티 소재 창고의 즉시 인수 가능한 재고를 요구했습니다.\n검증|구매자 측 지주회사를 위한 짧은 제품 영상 요청. 계약서와 견적송장(PI)에 서명한 뒤 직접 현장 검사\n결제|현장 확인 후 MT103 방식 송금. 이 절차를 수용하는 판매자만 메시지로 연락 요청"},"13":{"title":"카자흐스탄산 과립 유황 1만 톤 현물 공급 글","area":"조지아 · 카자흐스탄","summary":"공급자|Future Exports FZ-LLC · UAE RAKEZ. 게시자는 직접 판매자라고 밝혔습니다.\n제품 사양|카자흐스탄산 기술용 가스 유황 과립. 순도 99.95% 이상, GOST 127.1-93\n공급 조건|즉시 선적용 현물 10,000 MT ±3%. 벌크, 조지아 포티항 FOB, Incoterms 2020\n검사|선적 시 SGS가 수량과 품질 검사. 비용은 판매자 부담\n가격안 1|USD 760/MT. 선금 2%, 잔금 98%는 취소 불능 일람불 신용장(MT700, UCP 600)\n개설 시점|공장 출고 후 항구로 운송 중임을 입증하는 철도 운송장을 판매자가 제시한 뒤 신용장 개설\n가격안 2|USD 750/MT. 대금 100% 선지급\n지급 제한|판매자 명의 UAE 계좌로만 지급. 양측 제3자 개입 및 소프트 조항이 있는 신용장 불가\n후속 절차|ICPO 및 회사 소개서 제출 후 SCO와 단계별 절차서 제공. 시험 물량 이후 월 10,000 MT 연간 계약 제시\n문의|회사 페이지 메시지 또는 WhatsApp +971 58 832 0949"},"14":{"title":"오만 소하르항 과립 유황 월 2만 5천 톤 문의","area":"오만","summary":"구매자|Sakthivel M · Zemiro Exim\n사양·기간|순도 99.50% 이상, 원산지 제한 없음. 12개월 연속 월 25,000 MT\n인도지|오만 소하르항 FOB\n거래 대상|실물 화물에 접근할 수 있는 공급자 또는 권한 있는 대리인\n사전 검증|절차·가격 협의와 ICPO 발행 전에 공급처 진위 및 재고 검증 필수\n영상 요건|촬영 당일 날짜와 요일, 구매자가 지정한 확인 문구를 손으로 적은 종이나 보드, 실제 과립 유황과 보관·선적 시설 및 주변 환경을 함께 촬영해야 합니다.\n증빙|공급처가 실물을 관리한다는 근거, 현재 가용량, 월 공급 지속 능력과 소하르항 FOB 선적 가능 여부\n최종 확인|상호 합의 후 실제 시설 방문\n제출 요청|회사 소개서, 제품 규격, 원산지, 가용량, 소하르항 FOB 견적"},"15":{"title":"이라크 움카스르항 과립 유황 공급 사양","area":"이라크","summary":"공급사|Sun Resource Pte Ltd · 싱가포르\n원산지·브랜드|이라크 · SUNSULPHUR\n제품 사양|순도 99.8% 이상\n선적항|이라크 움카스르항 FOB 우선\n포장·선적|1 MT 점보백 또는 벌크선 산적. 선박 1척당 최대 적재 규모는 25,000~30,000 MT이며 2척 동시 선적 가능하다고 기재했습니다. 선박 규모는 판매 물량과 구분됩니다.\n가격·결제|가격은 문의 시 제시. 신용장(L/C) 결제\n게시 유형|해외 공급 상품 소개"},"16":{"title":"분말 유황 200·300·325메시 제품 소개","area":"아랍에미리트","summary":"공급사|Marvel Bioscience FZE · 아랍에미리트\n제품 원산지|러시아\n용도|의약·농업·제조용\n제품 사양|분말, 순도 99.9% 이상. 입도 200·300·325메시\n최소 주문|300톤\n포장|1 MT 점보백\n게시 유형|상품 소개. 제품 최종 수정일은 2023년 1월 14일이며 현재 재고나 선적일을 뜻하지 않습니다."},"17":{"title":"쿠웨이트 구매자, 중국 톈진향 과립 유황 5만 톤","area":"쿠웨이트 · 중국","summary":"구매자|ashraf saleh · 쿠웨이트\n목표가|USD 600/톤\n도착항|중국 톈진 신강(Tianjin / Xingang, TXG). FOB 선적항은 별도 기재되지 않았습니다.\n결제|전신환(T/T)\n리드타임|5일"},"18":{"title":"인도네시아향 과립 유황 5만 톤 견적 요청","area":"인도네시아","summary":"구매자|Samina · 인도네시아\n목표가|USD 400/톤\n도착지|인도네시아 CIF. 항구는 별도 기재되지 않았습니다.\n결제|신용장(L/C)\n제출 요청|최선 조건의 견적, 공급까지 걸리는 기간, 제공 가능한 인증서"},"19":{"title":"카타르·오만산 과립 유황 2만 5천~5만 톤","area":"카타르 · 오만","summary":"게시자|Consultoría SYO COL SAS · 2026년 12월\n거래 역할|게시사는 중개 업무만 담당한다고 명시했습니다. 판매와 계약은 구매자와 판매자가 직접 진행합니다.\n원산지|카타르 또는 오만\n항구|라스라판·소하르\n제시가|USD 780/MT · CIF ASWP\n주문 범위|최소 25,000 MT, 최대 50,000 MT\n결제|목적항에서 SBLC MT760 또는 DLC MT700. 양도 가능·불가능 방식 모두 제시\n포장|50kg PP 직조 포대 또는 점보백\n대상|유황 수입업체, 비료 제조사, 화학·산업 기업, 자격을 갖춘 원자재 구매자 및 중개인\n회사 문의|info@consultoriasyocolsas.com · WhatsApp +57 314 336 3442"},"20":{"title":"카자흐스탄산 과립 유황 3만 톤 공급","area":"카자흐스탄","summary":"게시자|Mukesh Yadav · Jay Enterprises\n원산지|카자흐스탄\n순도|99.5~99.8%\n공급 방식|현물 및 장기 계약\n제출 요청|구매의향서 또는 구매주문서와 필요 사양\n확인 상태|기존 수집 기록입니다. 게시물 주소에서 원문을 다시 확인할 수 없어 추가 조건은 미확인입니다."},"21":{"title":"몸바사·다르에스살람향 과립 유황 구매 문의","area":"케냐 · 탄자니아","summary":"게시자|Syed Fakhruddin\n용도|구리 양극 가공 및 제조용 과립 유황. 정유·원유 처리 과정에서 발생하는 부산물 언급\n물량|대량 구매 요청. 구체적인 톤수 미기재\n목적항|케냐 몸바사 또는 탄자니아 다르에스살람\n목표가|USD 650/MT\n필수 자료|분석 성적서(COA)\n결제|게시자가 50/50 선지급 방식에 구매자가 동의하지 않을 것이라고 기재했습니다. 대체 지급 방식은 미기재"},"22":{"title":"오만 소하르항 과립 유황 3만 톤 공급","area":"오만","summary":"게시자|Chandrasekaran N · RSY Import and Exports\n원산지·인도|오만 소하르. 소하르항 FOB\n공급가|USD 745/MT\n포장|점보백\n절차|취소 불능 기업 구매주문서(ICPO), 구매자 여권 사본, 회사 등록증을 받은 후 독립 검사를 주선한다고 기재했습니다."},"23":{"title":"베네수엘라·콜롬비아산 과립 유황 공급 안내","area":"베네수엘라 · 콜롬비아","summary":"게시자|Serge Choubiyi · LAKSARA LTD\n원산지|베네수엘라 또는 콜롬비아\n결제|90일 기한부 신용장(Usance L/C)\n회사 문의|sales@laksaraltd.uk · WhatsApp +44 7476 968703"},"24":{"title":"자카르타 소재 카자흐스탄산 과립 유황 10만 톤","area":"인도네시아 · 카자흐스탄","summary":"게시자|Sheida Rastegari\n원산지|카자흐스탄\n재고 위치|인도네시아 자카르타\n가격 표기|640 USDD. 원문에 통화가 USDD로 적혀 있고 기준 단위가 없어 USD/MT로 환산하지 않았습니다.\n인도 조건|선적 일정과 인도 방식은 기재되지 않았습니다."}}
 const localized=locale!=='ko'
 const zone=localized?'America/New_York':'Asia/Seoul'
 const stampFormat=new Intl.DateTimeFormat('sv-SE',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'})
@@ -70,11 +70,12 @@ const words={"과립": "과립", "분말": "분말", "덩어리": "덩어리", "
 const product=name=>localized?(Object.hasOwn(words,name)?words[name]:name):name+'형'
 const originalProduct=v=>Object.keys(words).find(k=>words[k]===v)||v
 function adapt(x){
+ if(!x.member){x.storedText=x.summary;x.storedTitle=x.title;x.storedArea=x.area}
  x.area=x.area.split(' · ').map(place).join(' · ')
  x.kind=product(x.kind)
  if(x.member)return x
- const details=dictionary[x.id]
- if(details)x.summary='EN|'+details
+ const details=x.edition||dictionary[x.id]
+ if(details){x.amount=(x.amount||'').replace('월',words.month).replace('최소',words.min);x.summary=details.summary;x.title=details.title;x.area=details.area;x.prepared=true;return x}
  x.amount=(x.amount||'').replace('월',words.month).replace('최소',words.min)
  x.keys=[x.keys,x.title].join(' ')
  x.title=[x.kind,words.item,'—',x.area,x.amount?'· '+x.amount+' MT':''].join(' ')
@@ -88,6 +89,154 @@ document.querySelector('.langWrap').append(mobileBar)
 const barQuery=matchMedia('(max-width:740px)')
 const headerEnd=document.querySelector('header .end')
 const headerTools=[...headerEnd.querySelectorAll('.comparison,#savedButton,.postA')]
+const txLabels={
+ ko:['자동 번역','원문 보기','번역 보기','번역 중…','번역할 수 없어 원문을 표시합니다.','다시 시도','수집본 보기','공개한 지역과 본문은 Google 번역으로 자동 번역될 수 있습니다.'],
+ en:['Auto-translated','Show original','Show translation','Translating…','Translation unavailable. Showing original.','Retry','Show collected text','Public locations and text may be translated using Google Translate.'],
+ es:['Traducción automática','Ver original','Ver traducción','Traduciendo…','Traducción no disponible. Se muestra el original.','Reintentar','Ver texto recopilado','Google Translate puede traducir la ubicación y el texto públicos.'],
+ fr:['Traduction automatique','Voir l’original','Voir la traduction','Traduction…','Traduction indisponible. Original affiché.','Réessayer','Voir le texte recueilli','Google Traduction peut traduire le lieu et le texte publics.'],
+ de:['Automatisch übersetzt','Original anzeigen','Übersetzung anzeigen','Wird übersetzt…','Übersetzung nicht verfügbar. Original wird angezeigt.','Erneut versuchen','Erfassten Text anzeigen','Öffentliche Orte und Texte können mit Google Übersetzer übersetzt werden.'],
+ zh:['自动翻译','查看原文','查看翻译','正在翻译…','无法翻译，已显示原文。','重试','查看收录内容','公开的地点和正文可能会使用 Google 翻译进行翻译。'],
+ ja:['自動翻訳','原文を表示','翻訳を表示','翻訳中…','翻訳できないため原文を表示しています。','再試行','収録内容を表示','公開される地域と本文は Google 翻訳で翻訳されることがあります。'],
+ hi:['स्वचालित अनुवाद','मूल देखें','अनुवाद देखें','अनुवाद जारी है…','अनुवाद उपलब्ध नहीं है। मूल पाठ दिखाया गया है।','फिर प्रयास करें','संग्रहित पाठ देखें','सार्वजनिक स्थान और विवरण का अनुवाद Google Translate से हो सकता है।'],
+ ar:['ترجمة آلية','عرض الأصل','عرض الترجمة','جارٍ الترجمة…','الترجمة غير متاحة. يتم عرض الأصل.','إعادة المحاولة','عرض النص المجمّع','قد تتم ترجمة الموقع والنص المنشورين باستخدام ترجمة Google.']
+}[locale]
+const txPending=new Map(), txQueue=[]
+let txBusy=0
+function txRun(){
+ while(txBusy<3 && txQueue.length){
+  txBusy++
+  txQueue.shift()().finally(()=>{txBusy--;txRun()})
+ }
+}
+const txKeep=/https?:\/\/[^\s<>]+|[\w.+-]+@[\w.-]+\.[a-z]{2,}|(?:[+＋$€£¥₹₩±<>≤≥~-]\s*)?\p{N}+(?:[.,:/–-]\p{N}+)*(?:\s*[%％°])?|(?<![a-z])(?:FOB|CIF|CFR|FCA|EXW|CPT|CIP|DAP|DDP|DPU|FAS|LC|L\/C|SBLC|DLC|USD|EUR|SGS|MT|LOI|ICPO|TT|T\/T|SPA|COA|RFQ|MOQ|B\/L|ASWP|NCNDA|IMFPA)(?![a-z])|⟦|⟧/giu
+async function txRequest(input){
+ const protectedParts=[]
+ const encoded=input.replace(txKeep,v=>'⟦'+(protectedParts.push(v)-1)+'⟧')
+ if(!/\p{L}/u.test(encoded))return input
+ const params=new URLSearchParams({client:'gtx',sl:'auto',tl:locale==='zh'?'zh-CN':locale,dt:'t',q:encoded})
+ const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),10000)
+ try{
+  const response=await fetch('https://translate.googleapis.com/translate_a/single?'+params,{credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store',signal:ctrl.signal})
+  if(!response.ok)throw Error('Translation unavailable')
+  const data=await response.json()
+  if(data[2]?.split('-')[0]===locale)return input
+  const result=data[0].map(z=>z[0]).join('').trim()
+  const seen=new Set()
+  const restored=result.replace(/⟦\s*([0-9]+)\s*⟧/g,(_,ix)=>{
+   if(!protectedParts[+ix]||seen.has(+ix))throw Error('Invalid marker')
+   seen.add(+ix)
+   return protectedParts[+ix]
+  })
+  if(!restored||seen.size!==protectedParts.length||/\p{N}/u.test(result.replace(/⟦\s*[0-9]+\s*⟧/g,'')))throw Error('Check figures')
+  return restored
+ }finally{clearTimeout(timer)}
+}
+function txOne(input){
+ if(!input.trim())return Promise.resolve(input)
+ if(txPending.has(input))return txPending.get(input)
+ const result=new Promise((resolve,reject)=>{
+  txQueue.push(async()=>{try{resolve(await txRequest(input))}catch(err){txPending.delete(input);reject(err)}})
+  txRun()
+ })
+ txPending.set(input,result)
+ if(txPending.size>350)txPending.delete(txPending.keys().next().value)
+ return result
+}
+async function txText(input){
+ const pieces=[]
+ let buf=''
+ for(const part of input.split(/(\n+)/)){
+  if(!part)continue
+  if(buf.length+part.length>560){pieces.push(buf);buf=''}
+  buf+=part
+  while(buf.length>560){
+   let pos=Math.max(buf.lastIndexOf(' ',550),buf.lastIndexOf('。',550)+1)
+   if(pos<200)pos=Array.from(buf.slice(0,530)).slice(0,-1).join('').length
+   pieces.push(buf.slice(0,pos));buf=buf.slice(pos)
+  }
+ }
+ pieces.push(buf)
+ return (await Promise.all(pieces.map(async p=>p.trim()?p.match(/^\s*/)[0]+await txOne(p.trim())+p.match(/\s*$/)[0]:p))).join('')
+}
+const txPlaces=new Map()
+for(const lang of ['ko','en','es','fr','de','zh','ja','hi','ar']){
+ const regions=new Intl.DisplayNames([lang],{type:'region'})
+ for(const [k,code] of Object.entries(places)){
+  txPlaces.set(regions.of(code).toLowerCase(),place(k))
+  txPlaces.set(k,place(k))
+ }
+}
+function txTitle(x){
+ const names={en:['Granular sulphur','Sulphur powder','Lump sulphur'],es:['Azufre granulado','Azufre en polvo','Azufre en terrones'],fr:['Soufre granulé','Soufre en poudre','Soufre en morceaux'],de:['Schwefelgranulat','Schwefelpulver','Stückschwefel'],zh:['颗粒硫磺','硫磺粉','块状硫磺'],ja:['粒状硫黄','粉末硫黄','塊状硫黄'],ar:['كبريت حبيبي','مسحوق الكبريت','كبريت مقطوع']}
+ const material=names[locale]?.[['과립','분말','덩어리'].indexOf(x.raw.kind)]||x.kind+' '+words.item
+ return [material,x.area,x.amount+' MT',x.term].filter(Boolean).join(' · ')
+}
+function txPrepare(x){
+ if(!x.member)return x
+ x.area=txPlaces.get(x.raw.area.toLowerCase())||x.raw.area
+ x.title=txTitle(x)
+ return x
+}
+async function txLocation(x){
+ if(!x.member||txPlaces.has(x.raw.area.toLowerCase())||x.txArea)return
+ const value=await txOne(x.raw.area)
+ x.txArea=true
+ if(value===x.area)return
+ x.area=value;x.title=txTitle(x)
+ if(feed.includes(x)){rebuildMap();draw();renderStats()}
+}
+const txObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{
+ for(const e of entries)if(e.isIntersecting){
+  txObserver.unobserve(e.target)
+  const x=feed.find(v=>v.id===+e.target.dataset.regionId)
+  if(x)txLocation(x).catch(()=>{})
+ }
+}):null
+function txRows(){
+ txObserver?.disconnect()
+ for(const el of $('results').querySelectorAll('[data-region-id]')){
+  if(txObserver)txObserver.observe(el)
+  else {const x=feed.find(v=>v.id===+el.dataset.regionId);if(x)txLocation(x).catch(()=>{})}
+ }
+}
+function txSlot(x){return '<div class="txBox" data-tx="'+x.id+'"></div>'}
+function txMount(){
+ for(const box of modal.querySelectorAll('[data-tx]')){
+  const x=feed.find(v=>v.id===+box.dataset.tx)
+  if(!x)continue
+  const root=box.closest('section')||modal
+  const title=root.querySelector('.storyTitle,h3'),area=root.querySelector('.flags')
+  const orig=x.member?x.raw:{title:x.storedTitle||x.title,area:x.storedArea||x.area,body:x.storedText||x.summary}
+  const body=orig.body||''
+  let original=false,working=true,failed=false,translated='',editorial=false
+  function paint(){
+   if(!box.isConnected)return
+   const raw=original||failed||working
+   title.textContent=raw?orig.title:x.title
+   title.dir='auto'
+   area.innerHTML=(x.member?esc(x.author)+' · ':raw?'':flags(x))+'<bdi>'+esc(raw?orig.area:x.area)+'</bdi>'
+   const toggle=original?txLabels[2]:x.member?txLabels[1]:txLabels[6]
+   const status=failed?txLabels[4]:working?txLabels[3]:original||editorial||translated===body?'':txLabels[0]+' · Google Translate'
+   const controls=working||failed||original||translated!==body||orig.title!==x.title||orig.area!==x.area
+   box.innerHTML=(controls?'<div class="txBar"><span role="status">'+esc(status)+'</span>'+(!working?'<button type="button">'+esc(failed?txLabels[5]:toggle)+'</button>':'')+'</div>':'')+
+    (x.member?'<p dir="auto" class="bodyText"></p>':formatTerms({...x,summary:raw?body:translated}))
+   if(x.member)box.querySelector('p').textContent=raw?body:translated
+   const b=box.querySelector('button')
+   if(b)b.onclick=()=>{if(failed){run();return}original=!original;paint();box.querySelector('button')?.focus({preventScroll:true})}
+  }
+  async function run(){
+   working=true;failed=false;paint()
+   try{
+    editorial=!x.member
+    const values=await Promise.all([txLocation(x),editorial?x.summary:txText(body)])
+    translated=values[1]
+   }catch{failed=true}
+   working=false;paint()
+  }
+  run()
+ }
+}
+
 function placeActions(){
  if(barQuery.matches)mobileBar.append(...headerTools)
  else{headerEnd.prepend(headerTools[0],headerTools[1]);headerEnd.append(headerTools[2])}
@@ -126,7 +275,7 @@ function articleRow(x,key){
  const clock=x.publishedAt?localClock(x):''
  const source=x.member?'<span class="memberSource">SULPHUR.BID</span>':mark(x)
  const stamp='<div class="when">'+(day?'<time datetime="'+esc(x.publishedAt||day)+'">'+esc(fmt(day))+'</time>'+(clock?'<span>'+clock+'</span>':''):'<span title="원문에서 게시일을 확인할 수 없습니다">게시일 미확인</span>')+'</div>'
- return '<article>'+stamp+'<div class="label">'+badge(x)+'</div><div class="story"><button onclick="detail('+x.id+')">'+esc(x.title)+'</button><div class="meta"><span class="place">'+flags(x)+esc(x.area)+'</span><i></i><span>'+esc(x.kind)+'</span>'+(x.member?'<span>· '+esc(x.author)+'</span>':'')+'</div></div><div class="volume">'+esc(tons(x))+'<time>'+esc(x.term||'조건 미기재')+'</time></div><div class="rowActions">'+compareBtn(x)+saveBtn(x)+'</div></article>'
+ return '<article'+(x.member?' data-region-id="'+x.id+'"':'')+'>'+stamp+'<div class="label">'+badge(x)+'</div><div class="story"><button onclick="detail('+x.id+')">'+esc(x.title)+'</button><div class="meta"><span class="place">'+flags(x)+esc(x.area)+'</span><i></i><span>'+esc(x.kind)+'</span>'+(x.member?'<span>· '+esc(x.author)+'</span>':'')+'</div></div><div class="volume">'+esc(tons(x))+'<time>'+esc(x.term||'조건 미기재')+'</time></div><div class="rowActions">'+compareBtn(x)+saveBtn(x)+'</div></article>'
 }
 function specs(x){
  return [['제품 형태',product(x.kind)],['물량',tons(x)],['인도 조건',x.term||'미기재'],['출처',x.source],[x.member?'등록일':'원문 게시일',x.date?fmt(localDay(x))+(x.publishedAt?' '+localClock(x):''):'미확인']].map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+esc(b)+'</dd></div>').join('')
@@ -190,8 +339,9 @@ const quantities={16:'최소 300',0:'100,000',1:'30,000',4:'최소 50,000',5:'60
 const tons=x=>x.amount?x.amount+' MT':quantities[x.id]?quantities[x.id]+' MT':'미기재'
 const minimum=x=>parseInt((x.amount||quantities[x.id]||'').replace(/[^0-9~–]/g,''))||0
 const mark=x=>'<span class="pub p'+names.indexOf(x.source)+'"><b>'+({LinkedIn:'in',Freshdi:'F',EximNext:'E',Tradewheel:'T',Globy:'G',go4WorldBusiness:'g4'}[x.source]||esc(x.source[0]))+'</b>'+esc(x.source)+'</span>'
-function tradeDetails(x){
- if(x.member&&!x.summary)return '';if(x.member)return '<h4>작성 내용</h4><p class="bodyText">'+esc(x.summary)+'</p>'
+function tradeDetails(x){return txSlot(x)}
+function formatTerms(x){
+ if(!x.member&&!x.summary.includes('|'))return '<p class="bodyText" dir="auto">'+esc(x.summary)+'</p>';if(x.member&&!x.summary)return '';if(x.member)return '<h4>작성 내용</h4><p class="bodyText">'+esc(x.summary)+'</p>'
  const fields=x.summary.split(String.fromCharCode(10)).filter(v=>v.trim()).map(v=>{
   const j=v.indexOf('|')
   return '<div><dt>'+esc(j>0?v.slice(0,j):'거래 내용')+'</dt><dd>'+esc(j>0?v.slice(j+1):v)+'</dd></div>'
@@ -237,7 +387,7 @@ let area=$('country').value,term=$('terms').value;updateBasket()
 $('savedN').textContent=saved.filter(url=>feed.some(x=>x.url===url)).length
 $('siteList').innerHTML=names.map((n,i)=>'<button onclick="filterBy('+i+')" class="sourceline">'+mark(feed.find(x=>x.source===n))+'<span>'+feed.filter(x=>x.source===n).length+'건</span></button>').join('')
 let words=q.value.trim().toLowerCase().split(/\s+/)
-let subset=feed.filter(x=>(!term||x.term.includes(term))&&(!area||x.area.split(' · ').includes(area))&&(!sourceFilter||x.source===sourceFilter)&&(!kind.value||x.kind===kind.value)&&words.every(w=>[x.author||'',x.title,tons(x),String(minimum(x)),x.summary,x.term,x.area,x.source,x.keys,x.kind,'유황 sulphur sulfur',({'과립':'granular','분말':'powder','덩어리':'lump'})[x.kind]||''].join(' ').toLowerCase().includes(w)))
+let subset=feed.filter(x=>(!term||x.term.includes(term))&&(!area||x.area.split(' · ').includes(area))&&(!sourceFilter||x.source===sourceFilter)&&(!kind.value||x.kind===kind.value)&&words.every(w=>[x.author||'',x.raw?.title,x.raw?.area,x.title,tons(x),String(minimum(x)),x.summary,x.term,x.area,x.source,x.keys,x.kind,'유황 sulphur sulfur',({'과립':'granular','분말':'powder','덩어리':'lump'})[x.kind]||''].join(' ').toLowerCase().includes(w)))
 let match=(x,i)=>i===-1||x.type===i||i===2&&saved.includes(x.url)
 $('tabs').innerHTML=['전체',...labels.slice(0,2)].map((a,i)=>'<button aria-pressed="'+(tab===i-1)+'" onclick="tab='+(i-1)+';draw()">'+a+' <b>'+subset.filter(x=>match(x,i-1)).length+'</b></button>').join('')
 let rows=subset.filter(x=>match(x,tab))
@@ -245,12 +395,12 @@ const latest=(a,b)=>localDay(b).localeCompare(localDay(a))||((Date.parse(b.publi
 rows.sort((a,b)=>(sort.selectedIndex===1?minimum(b)-minimum(a):0)||latest(a,b))
 $('active').innerHTML=q.value||sourceFilter||kind.value||area||term||tab===2||sort.selectedIndex===1?'<div class="criteria">'+esc([tab===2?'저장한 글':'',area,q.value,sourceFilter,kind.value,term,sort.selectedIndex===1?'표시 물량 기준 · 범위는 하한, 월 물량은 한 달 기준':''].filter(Boolean).join(' · '))+'　'+rows.length+'건 <button onclick="clearAll()">초기화 '+icon('x')+'</button></div>':''
 $('results').innerHTML=rows.map(x=>articleRow(x)).join('')||'<div class="empty">'+(tab===2?'조건에 맞는 저장 글이 없습니다. 책갈피를 누르면 이 브라우저에 저장됩니다.':'검색 결과가 없습니다.')+'<br><br><button class="border" onclick="clearAll()">전체 보기</button></div>'
-lucide.createIcons()
+lucide.createIcons();txRows()
 }
 function show(title,content){
 modal.lang='ko';modal.className=title==='거래 정보'?'drawer':'';modal.innerHTML='<div class="flex top"><h2>'+title+'</h2><button onclick="modal.close()" aria-label="닫기">'+icon('x')+'</button></div>'+content
 if(!modal.open)modal.showModal()
-modal.scrollTop=0;lucide.createIcons()
+modal.scrollTop=0;lucide.createIcons();txMount()
 }
 modal.onclick=e=>{let r=modal.getBoundingClientRect();if(e.target===modal&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))modal.close()}
 function detail(id){
@@ -526,6 +676,7 @@ function compose(id){
  const f=$('memberForm')
  if(x)for(const [k,v] of Object.entries(x.raw))if(f.elements.namedItem(k))f.elements.namedItem(k).value=v
  mountWriter(f,x)
+ f.querySelector('.notice').append(' '+txLabels[7])
  const values=()=>{const v=Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,k==='body'?v:v.trim()]));v.author_name=v.author_name||writerLabels[10];return v}
  $('pre').onclick=()=>{if(!f.reportValidity())return;const v=values();$('proof').textContent=[v.title,v.author_name,labels[+v.side]+' · '+v.kind+' · '+v.area+' · '+v.qty+' MT'+(v.term?' · '+v.term:''),v.body].join('\n');$('proof').hidden=false}
  f.onsubmit=async e=>{
@@ -546,7 +697,7 @@ function memberView(id){
  const x=feed.find(o=>o.id===id)
  if(!x)return
  const own=x.owner===me?.id
- show('거래 정보','<div class="byline">'+badge(x)+'<span class="memberSource">SULPHUR.BID · 회원 작성</span>'+saveBtn(x)+'</div><h3 class="storyTitle">'+esc(x.title)+'</h3><div class="flags">'+esc(x.author)+' · '+esc(x.area)+'</div><dl class="specs">'+specs(x).replace('수집일','등록일')+'</dl><p class="bodyText">'+esc(x.summary)+'</p><div class="flex foot">'+compareBtn(x,true)+(own?'<button class="border" onclick="compose('+id+')">수정</button><button class="border" onclick="confirmRemoval('+id+')">삭제</button>':'')+'</div>')
+ show('거래 정보','<div class="byline">'+badge(x)+'<span class="memberSource">SULPHUR.BID · 회원 작성</span>'+saveBtn(x)+'</div><h3 class="storyTitle">'+esc(x.title)+'</h3><div class="flags">'+esc(x.author)+' · '+esc(x.area)+'</div><dl class="specs">'+specs(x).replace('수집일','등록일')+'</dl>'+txSlot(x)+'<div class="flex foot">'+compareBtn(x,true)+(own?'<button class="border" onclick="compose('+id+')">수정</button><button class="border" onclick="confirmRemoval('+id+')">삭제</button>':'')+'</div>')
 }
 function confirmRemoval(id){
  const x=feed.find(o=>o.id===id&&o.owner===me?.id)
@@ -564,12 +715,12 @@ function fromMember(r){
  return {id:-r.id,member:true,owner:r.author_id,author:r.author_name,raw:r,source:memberLabel,amount:r.qty.toLocaleString('en-US'),type:r.side,area:r.area,title:r.title,term:r.term,kind:r.kind,summary:r.body,keys:'회원 작성',date:day,publishedAt:r.created_at,collected:day,url:'#member-'+r.id}
 }
 function fromSource(r){
- return {id:r.id,type:r.side,publishedAt:r.published_at,date:r.posted_on||'',relative:r.relative_label?esc(r.relative_label):'',collected:r.collected,title:r.title,summary:r.summary,area:r.area,keys:r.keywords,term:r.term,kind:r.kind,url:'#post-'+r.id,source:r.source,amount:r.quantity}
+ return {edition:r.translations?.[locale],id:r.id,type:r.side,publishedAt:r.published_at,date:r.posted_on||'',relative:r.relative_label?esc(r.relative_label):'',collected:r.collected,title:r.title,summary:r.summary,area:r.area,keys:r.keywords,term:r.term,kind:r.kind,url:'#post-'+r.id,source:r.source,amount:r.quantity}
 }
 async function fetchAll(table){
  const rows=[]
  for(let offset=0;;offset+=500){
-  const {data,error}=await sb.from(table).select(table==='collected_posts'?'id,side,kind,area,source,quantity,title,term,keywords,posted_on,published_at,relative_label,collected,summary':'*').order('id',{ascending:false}).range(offset,offset+499)
+  const {data,error}=await sb.from(table).select(table==='collected_posts'?'id,side,kind,area,source,quantity,title,term,keywords,posted_on,published_at,relative_label,collected,summary,translations':'*').order('id',{ascending:false}).range(offset,offset+499)
   if(error)throw error
   rows.push(...data)
   if(data.length<500)return rows
@@ -588,7 +739,7 @@ async function refreshBoard(force=false){
  const [ex,us]=await Promise.allSettled([fetchAll('collected_posts'),fetchAll('member_posts')])
  const ext=ex.status==='fulfilled'?ex.value.map(fromSource):feed.filter(x=>!x.member)
  const personal=us.status==='fulfilled'?us.value.map(fromMember):feed.filter(x=>x.member)
- feed.splice(0,feed.length,...personal,...ext)
+ feed.splice(0,feed.length,...personal.map(txPrepare),...ext)
  for(let id of selected)if(!feed.some(x=>x.id===id))selected.delete(id)
  names.splice(0,names.length,...[...new Set(ext.map(x=>x.source))].sort())
  if(!names.includes(sourceFilter))sourceFilter=''

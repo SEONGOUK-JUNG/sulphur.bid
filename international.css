@@ -128,3 +128,10 @@ header .end{gap:7px}
 #memberForm .notice{font-size:13px}
 #memberForm .gold{height:46px}
 @media(max-width:480px){#memberForm .formPair{grid-template-columns:1fr}#memberForm .autoTitle input{font-size:14px}}
+
+.txBox{min-width:0;overflow-wrap:anywhere}
+.txBox .bodyText{white-space:pre-wrap;unicode-bidi:plaintext}
+.txBar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:space-between;margin:16px 0 10px;padding-block:10px;border-block:1px solid #8595a63d;font-size:13px;line-height:1.5}
+.txBar button{font:inherit;color:inherit;font-weight:700;border:1px solid #8999aa88;border-radius:7px;background:transparent;padding:7px 12px;cursor:pointer;margin-inline-start:auto}
+.txBar button:hover,.txBar button:focus-visible{background:#ffdb38;color:#102033}
+.txBox dd{white-space:pre-wrap}
