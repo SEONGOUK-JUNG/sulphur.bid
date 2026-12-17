@@ -1,3 +1,61 @@
+function copyAccess(){return {
+ en:['Continue with','or use email','Setup pending','Please try again later.'],
+ ko:['계정으로 계속하기','또는 이메일로 계속하기','설정 중','잠시 후 다시 시도하세요.'],
+ es:['Continuar con','o usar el correo','En preparación','Inténtelo de nuevo más tarde.'],
+ fr:['Continuer avec','ou par e-mail','En préparation','Réessayez plus tard.'],
+ de:['Weiter mit','oder per E-Mail','In Vorbereitung','Bitte später erneut versuchen.'],
+ ja:['で続行','またはメールで続行','準備中','後でもう一度お試しください。'],
+ zh:['使用','或使用电子邮箱','配置中','请稍后重试。'],
+ hi:['से जारी रखें','या ईमेल से','तैयारी जारी','कृपया बाद में प्रयास करें।'],
+ ar:['المتابعة باستخدام','أو عبر البريد الإلكتروني','قيد الإعداد','حاول مرة أخرى لاحقًا.']
+}[locale]}
+function providerPanel(){const accessCopy=copyAccess()
+ const labels={google:'Google',azure:'Microsoft'}
+ const marks={
+ google:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285f4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.1 5.1 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1Z"/><path fill="#34a853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.99.66-2.25 1.05-3.71 1.05-2.86 0-5.29-1.93-6.16-4.53H2.15v2.84A11 11 0 0 0 12 23Z"/><path fill="#fbbc05" d="M5.84 14.09a6.6 6.6 0 0 1 0-4.18V7.07H2.15a11 11 0 0 0 0 9.86Z"/><path fill="#ea4335" d="M12 5.38c1.62 0 3.06.56 4.2 1.64l3.15-3.15A10.6 10.6 0 0 0 12 1a11 11 0 0 0-9.85 6.07l3.69 2.84C6.71 7.31 9.14 5.38 12 5.38Z"/></svg>',
+ azure:'<svg viewBox="0 0 21 21" aria-hidden="true"><path fill="#f25022" d="M0 0h10v10H0z"/><path fill="#7fba00" d="M11 0h10v10H11z"/><path fill="#00a4ef" d="M0 11h10v10H0z"/><path fill="#ffb900" d="M11 11h10v10H11z"/></svg>'
+ }
+ const panel=document.createElement('div')
+ panel.className='identityPanel'
+ for(const [key,label] of Object.entries(labels)){
+  const button=document.createElement('button')
+  button.type='button';button.disabled=true;button.dataset.idp=key
+  const caption=['ko','ja','hi'].includes(locale)?label+(locale==='ja'?'':' ')+accessCopy[0]:accessCopy[0]+' '+label
+  button.innerHTML=marks[key]+'<span>'+caption+'</span><small>…</small>'
+  button.onclick=async()=>{
+   button.disabled=true
+   try{
+    sessionStorage.setItem('sb-return',JSON.stringify({language:locale,write:pendingWrite,time:Date.now()}))
+    const {error}=await sb.auth.signInWithOAuth({provider:key,options:{redirectTo:redirect,scopes:key==='azure'?'openid profile email':'openid email profile'}})
+    if(error)throw error
+   }catch{button.disabled=false;message(accessCopy[3])}
+  }
+  panel.append(button)
+ }
+ let divider=document.createElement('div')
+ divider.textContent=accessCopy[1];panel.append(divider)
+ $('authForm').before(panel)
+ fetch(sb.supabaseUrl+'/auth/v1/settings',{headers:{apikey:sb.supabaseKey},cache:'no-store',signal:AbortSignal.timeout(9000)})
+ .then(r=>{if(!r.ok)throw Error();return r.json()}).then(({external})=>{
+  for(const button of panel.querySelectorAll('button')){
+   if(external?.[button.dataset.idp]===true){button.disabled=false;button.querySelector('small').remove()}
+   else button.querySelector('small').textContent=accessCopy[2]
+  }
+ }).catch(()=>{for(const b of panel.querySelectorAll('small'))b.textContent=accessCopy[3]})
+}
+function afterOAuth(session){
+ try{
+  const ret=JSON.parse(sessionStorage.getItem('sb-return')||'null')
+  if(!ret)return
+  if(Date.now()-ret.time>1800000){sessionStorage.removeItem('sb-return');return}
+  if(!session)return
+  sessionStorage.removeItem('sb-return')
+  if(Object.hasOwn({en:1,ko:1,es:1,de:1,fr:1,ja:1,zh:1,ar:1,hi:1},ret.language)&&ret.language!==locale){
+    location.replace('/'+ret.language+'/'+(ret.write?'#write':''))
+  }else if(ret.write)setTimeout(()=>compose(),0)
+ }catch{}
+}
+
 const locale='ar'
 const dictionary={"0": "Peruvian importer • Bright yellow granules, 99.95% purity, 0.05% ash. Moisture is listed as 0.5% with an unreadable comparison sign. The detailed request specifies CIF China, while the listing header mentions Peru. Port unspecified. Payment negotiable. Quote FOB or CIF, minimum lot, capacity and shipping terms.", "1": "Indonesian importer • Fertilizer production. CIF Indonesia, port unspecified. Buyer requests 100% LC. The platform describes it as irrevocable. Quote FOB or CIF, minimum lot, capacity and shipment terms.", "4": "Abylaikhan, Kazakhstan • Urgent delivery to Poti, Georgia or Mersin, Türkiye. The heading lists 100,000 MT and the buyer requests at least 50,000 MT. Direct sellers or owners with physical stock only. No brokers, agents, mandates or commissions. Provide available quantity, specs, purity, best price per MT, FOB/CIF basis, loading port, delivery capacity, proof of stock, company registration and seller details.", "5": "Yueqing YIN, China • Agricultural and chemical production. Clean, bright yellow, free-flowing granules in 50 kg woven bags or jumbo bags. Direct producers with immediate loading slots should provide a purity report and CIF port quote.", "6": "David Jason, UK • Soil amendments and acid production. The heading specifies 99.5% purity. Low dust and moisture, uniform hardness, 2–4 mm. Woven 50 kg PP bags or 1 MT jumbo bags. Direct producers or exporters should send purity and sieve analyses, SDS, CIF port quote and shipping schedule.", "7": "Leon Goburdhan, South Africa • Seeking stock availability and price for agricultural and industrial use. Minimum purity of 99.5% in heading. Quantity, port, payment and delivery terms not specified.", "8": "Yuriy Dudchenko, Bulgaria • 40,000 MT monthly for 12 months, total 480,000 MT. State full or partial monthly capacity. Purity 99.5–99.9%, lowest available ash. Recent COA with maximum ash, moisture, acidity, carbon and particle size. Specify FIBC size and capacity, manufacturer, loading and Indian discharge ports, earliest shipment, schedule and transit time. Quote fixed or index-linked USD/MT covering bags, loading, freight and insurance. Independent pre-shipment inspection. Irrevocable documentary LC at sight, no advance.", "9": "Lucy Shio • TOP METALS TANZANIA LIMITED, December 2026. USD 950/MT, minimum 1,000 MT. Monthly contract, 25–30 days wait. Listed as CIF to a designated warehouse in Dar es Salaam. Buyer submits ICPO stating quantity and acceptance. Seller issues SPA for review, negotiation and signature. Both parties open an agreed escrow account, complete paperwork and buyer deposits funds. Once conditions are met, seller loads, shares shipping documents and updates buyer during transit. Agreed clearance and inland transport to warehouse. Escrow releases payment after delivery and independent verification of weight and quality under the SPA. info@topmetals.co.tz", "10": "Gateway Services International • Kazakhstan origin. USD 610/MT, EXW Pavlodar Oil Chemistry Refinery (PNHZ). Buyer collects directly and arranges transport and logistics. Buyers or authorized trading companies. Availability and commercial terms subject to confirmation. office@gatewaysvs.com", "11": "Neeraj Tomar • CIS origin including Turkmenistan and Kazakhstan. Purity 99.5% minimum. Monthly minimum 25,000 MT. FOB Poti, Georgia or CIF. Market-linked discount subject to confirmation. SBLC or DLC subject to mutual agreement and supplier procedure. Send LOI with quantity, destination port, preferred terms and company profile.", "12": "Hüseyin KESKİN • Grade 1, 99.95% minimum. CIF Poti. The buyer clarified that the material must be in stock at Poti port or a local warehouse. Short video for the holding company required. Physical inspection follows signed contract and pro forma invoice. Payment by MT103 after inspection. No alternative procedure requested.", "13": "Future Exports FZ-LLC, UAE • Direct seller according to the post. Kazakhstan technical gas sulphur, 99.95% minimum, GOST 127.1-93. Prompt bulk lot ±3%, FOB Poti, Georgia, Incoterms 2020. Seller pays SGS inspection at loading. USD 760/MT with 2% advance and 98% irrevocable sight LC (MT700, UCP 600) after rail waybills show dispatch to port. Alternative USD 750/MT, 100% advance. Seller’s UAE account only, no third parties or soft clauses. ICPO and company profile required for SCO and procedure. Trial followed by a proposed annual contract of 10,000 MT monthly. WhatsApp +971 58 832 0949.", "14": "Sakthivel M, Zemiro Exim • Open origin, 99.5% minimum. 25,000 MT monthly for 12 months FOB Sohar. Supplier or authorized representative with physical access only. Before price, procedure or ICPO, video must show date, weekday, handwritten buyer-selected code, actual cargo, facilities and surroundings demonstrating control. Confirm stock, monthly capacity and loading capability. Final site visit by mutual agreement. Provide profile, specs, origin, available quantity and FOB offer.", "15": "Sun Resource Pte Ltd, Singapore • SUNSULPHUR from Iraq. Minimum 99.8%. FOB Umm Qasr preferred. 1 MT jumbo bags or bulk. Vessel capacity 25,000–30,000 MT, two ships can load simultaneously. Vessel size is not the offered quantity. Price on request, LC payment. Product listing.", "16": "Marvel Bioscience FZE, UAE • Russian origin. Minimum purity 99.9%, mesh sizes 200, 300 or 325. Medical, agricultural and industrial applications. 300 MT minimum, 1 MT jumbo bags. Product information last updated 14 January 2023. Current inventory unspecified.", "17": "Ashraf Saleh, Kuwait • Target USD 600/MT. Destination Tianjin / Xingang, China (TXG). FOB loading port not specified. T/T payment, 5-day lead time.", "18": "Samina, Indonesia • Target USD 400/MT. CIF Indonesia, port not specified. Payment by LC. Provide best offer, lead time and available certificates.", "19": "Consultoría SYO COL SAS • December 2026. Intermediary only. Buyer and seller contract directly. Origin Qatar or Oman. Ras Laffan and Sohar listed. USD 780/MT CIF ASWP. Minimum 25,000 MT, maximum 50,000 MT. At destination, SBLC MT760 or DLC MT700, transferable or non-transferable. 50 kg woven PP bags or jumbo bags. Open to importers, fertilizer manufacturers, chemical and industrial buyers and qualified intermediaries. info@consultoriasyocolsas.com • WhatsApp +57 314 336 3442", "20": "Mukesh Yadav, Jay Enterprises • Kazakhstan origin. 99.5–99.8%. Spot or long-term. LOI or purchase order with required specifications. Previously collected listing, no longer available for confirmation at the original address.", "21": "Syed Fakhruddin • Bulk requirement for copper anode processing and manufacturing. Refinery by-product mentioned. Destination Mombasa or Dar es Salaam. Target USD 650/MT. COA required. Buyer would not accept the stated 50/50 advance arrangement. Alternative terms unspecified.", "22": "Chandrasekaran N, RSY Import and Exports • Oman origin. USD 745/MT FOB Sohar, jumbo bags. Advertiser says independent inspection is arranged after receiving ICPO, buyer passport copy and company registration certificate.", "23": "Serge Choubiyi, LAKSARA LTD • Venezuela or Colombia origin. 90-day usance LC. sales@laksaraltd.uk • WhatsApp +44 7476 968703", "24": "Sheida Rastegari • Kazakhstan origin, available in Jakarta, Indonesia. Price entered as 640 USDD, currency and unit unconfirmed. Shipping schedule and terms unspecified."}
 const localized=locale!=='ko'
@@ -71,7 +129,7 @@ function articleRow(x,key){
  const clock=x.publishedAt?localClock(x):''
  const source=x.member?'<span class="memberSource">SULPHUR.BID</span>':mark(x)
  const stamp='<div class="when">'+(day?'<time datetime="'+esc(x.publishedAt||day)+'">'+esc(fmt(day))+'</time>'+(clock?'<span>'+clock+'</span>':''):'<span title="No publication date available">بلا تاريخ</span>')+'</div>'
- return '<article>'+stamp+'<div class="label">'+badge(x)+'</div><div class="story"><button onclick="detail('+x.id+')">'+esc(x.title)+'</button><div class="meta"><span class="place">'+flags(x)+esc(x.area)+'</span><i></i><span>'+esc(x.kind)+'</span><i></i><span class="inlineSource">'+source+'</span>'+(x.member?'<span>· '+esc(x.author)+'</span>':'')+'</div></div><div class="volume">'+esc(tons(x))+'<time>'+esc(x.term||'غير محدد')+'</time></div><div class="rowActions">'+compareBtn(x)+saveBtn(x)+'</div></article>'
+ return '<article>'+stamp+'<div class="label">'+badge(x)+'</div><div class="story"><button onclick="detail('+x.id+')">'+esc(x.title)+'</button><div class="meta"><span class="place">'+flags(x)+esc(x.area)+'</span><i></i><span>'+esc(x.kind)+'</span>'+(x.member?'<span>· '+esc(x.author)+'</span>':'')+'</div></div><div class="volume">'+esc(tons(x))+'<time>'+esc(x.term||'غير محدد')+'</time></div><div class="rowActions">'+compareBtn(x)+saveBtn(x)+'</div></article>'
 }
 function specs(x){
  return [['الشكل',product(x.kind)],['الكمية',tons(x)],['التسليم',x.term||'غير محدد'],['المصدر',x.source],[x.member?'Posted':'تاريخ النشر',x.date?fmt(localDay(x))+(x.publishedAt?' '+localClock(x):''):'غير معروف']].map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+esc(b)+'</dd></div>').join('')
@@ -136,7 +194,7 @@ const tons=x=>x.amount?x.amount+' MT':quantities[x.id]?quantities[x.id]+' MT':'�
 const minimum=x=>parseInt((x.amount||quantities[x.id]||'').replace(/[^0-9~–]/g,''))||0
 const mark=x=>'<span class="pub p'+names.indexOf(x.source)+'"><b>'+({LinkedIn:'in',Freshdi:'F',EximNext:'E',Tradewheel:'T',Globy:'G',go4WorldBusiness:'g4'}[x.source]||esc(x.source[0]))+'</b>'+esc(x.source)+'</span>'
 function tradeDetails(x){
- if(x.member)return '<h4>Listing text</h4><p class="bodyText">'+esc(x.summary)+'</p>'
+ if(x.member&&!x.summary)return '';if(x.member)return '<h4>Listing text</h4><p class="bodyText">'+esc(x.summary)+'</p>'
  const fields=x.summary.split(String.fromCharCode(10)).filter(v=>v.trim()).map(v=>{
   const j=v.indexOf('|')
   return '<div><dt>'+esc(j>0?v.slice(0,j):'Details')+'</dt><dd>'+esc(j>0?v.slice(j+1):v)+'</dd></div>'
@@ -383,6 +441,7 @@ function account(mode='login'){
  (['join','reset'].includes(mode)?'<label>تأكيد كلمة المرور<input type="password" name="repeat" autocomplete="new-password" required></label>':'')+
  (['join','forgot'].includes(mode)?'<p class="notice">Email registration currently supports project team addresses only. Open the confirmation link in this browser.</p>':'')+
  statusBox+'<button class="gold">'+(mode==='forgot'?'Send reset link':title)+'</button></form><div class="authLinks">'+(mode==='login'?'<button onclick="account(&quot;join&quot;)">إنشاء حساب</button><button onclick="account(&quot;forgot&quot;)">نسيت كلمة المرور</button>':'<button onclick="account()">Back to sign in</button>')+'</div>')
+ if(mode==='login'||mode==='join')providerPanel()
  $('authForm').onsubmit=async ev=>{
   ev.preventDefault()
   const form=ev.currentTarget,v=Object.fromEntries(new FormData(form)),btn=form.querySelector('button')
@@ -405,6 +464,62 @@ async function logout(){
  if(error)return message(explain(error))
  pendingWrite=false;setUser(null);modal.close()
 }
+const writerLabels={
+ ko:['구매자','판매자','희망 물량','공급 가능 물량','도착 국가 또는 도착항','원산지 또는 선적항','게시판 제목 · 자동 생성','추가 내용','선택','순도, 포장, 결제, 일정 등 필요한 내용을 자유롭게 작성하세요.','회원','예시 · 인도 뭄바이','예시 · 오만 소하르'],
+ en:['Buyer','Seller','Requested quantity','Available quantity','Destination country or port','Origin or loading port','Automatic listing title','Additional details','Optional','Add specifications, packaging, payment terms, timing or any other details.','Member','e.g. Mumbai, India','e.g. Sohar, Oman'],
+ es:['Comprador','Vendedor','Cantidad solicitada','Cantidad disponible','País o puerto de destino','Origen o puerto de carga','Título automático','Detalles adicionales','Opcional','Escriba las especificaciones, condiciones de pago y plazos.','Miembro','Mumbai, India','Sohar, Omán'],
+ fr:['Acheteur','Vendeur','Quantité demandée','Quantité disponible','Pays ou port de destination','Origine ou port de chargement','Titre automatique','Détails supplémentaires','Facultatif','Indiquez librement vos conditions, spécifications et délais.','Membre','Mumbai, Inde','Sohar, Oman'],
+ de:['Käufer','Verkäufer','Bedarfsmenge','Liefermenge','Zielland oder Zielhafen','Herkunft oder Ladehafen','Automatischer Titel','Weitere Angaben','Optional','Spezifikationen, Zahlung und Termine frei beschreiben.','Mitglied','Mumbai, Indien','Sohar, Oman'],
+ zh:['买家','卖家','需求量','供应量','目的国或目的港','原产地或装运港','自动生成标题','补充信息','选填','可自由填写纯度、包装、付款条件和交货时间。','会员','印度孟买','阿曼苏哈尔'],
+ ja:['買い手','売り手','希望数量','供給可能数量','仕向国または到着港','原産地または積出港','自動生成タイトル','補足情報','任意','純度、梱包、支払い、納期などを自由に記入してください。','会員','インド ムンバイ','オマーン ソハール'],
+ hi:['खरीदार','विक्रेता','आवश्यक मात्रा','उपलब्ध मात्रा','गंतव्य देश या बंदरगाह','मूल देश या लदान बंदरगाह','स्वचालित शीर्षक','अन्य विवरण','वैकल्पिक','गुणवत्ता, पैकिंग, भुगतान और समय का विवरण लिखें।','सदस्य','मुंबई, भारत','सोहार, ओमान'],
+ ar:['مشتري','بائع','الكمية المطلوبة','الكمية المتاحة','بلد أو ميناء الوصول','المنشأ أو ميناء التحميل','عنوان تلقائي','تفاصيل إضافية','اختياري','اكتب المواصفات والتعبئة والدفع والمواعيد بحرية.','عضو','مومباي، الهند','صحار، عُمان']
+}[locale]
+function mountWriter(f,x){
+ const w=writerLabels,field=k=>f.elements.namedItem(k)
+ const label=k=>field(k).closest('label')
+ const row=f.querySelector('.formPair'),name=label('author_name'),title=label('title'),side=label('side')
+ const body=label('body'),area=label('area'),qty=label('qty')
+ f.classList.add('writer')
+ side.hidden=true
+ const bar=document.createElement('div')
+ bar.className='sideSelect'
+ bar.innerHTML=[0,1].map(i=>'<button type="button" data-side="'+i+'">'+w[i]+'</button>').join('')
+ row.before(bar)
+ row.after(area,name,title)
+ row.append(label('term'))
+ row.after(label('term'))
+ name.firstChild.nodeValue+=' · '+w[8]
+ field('author_name').required=false
+ field('body').required=false
+ field('body').placeholder=w[9]
+ body.firstChild.nodeValue=w[7]+' · '+w[8]
+ field('term').add(new Option(w[8],''),0)
+ field('term').value=x?.term||''
+ label('term').firstChild.nodeValue+=' · '+w[8]
+ field('title').readOnly=true
+ title.firstChild.nodeValue=w[6]
+ title.className='autoTitle'
+ field('area').maxLength=65
+ const roleButtons=Array.from(bar.querySelectorAll('button'))
+ function update(){
+  const i=+field('side').value
+  roleButtons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+  qty.firstChild.nodeValue=w[2+i]+' (MT)'
+  area.firstChild.nodeValue=w[4+i]
+  field('area').placeholder=w[11+i]
+  const num=field('qty').valueAsNumber
+  const placeText=field('area').value.trim()
+  const material=locale==='ko'?field('kind').value+' 유황':field('kind').value+' '+words.item
+  field('title').value=[material,placeText,Number.isInteger(num)&&num>0?num.toLocaleString('en-US')+' MT':'',field('term').value].filter(Boolean).join(' · ')
+  $('proof').hidden=true
+ }
+ roleButtons.forEach((b,i)=>b.onclick=()=>{field('side').value=String(i);update()})
+ f.oninput=update
+ f.onchange=update
+ update()
+}
+
 function compose(id){
  if(!me){pendingWrite=true;account();return}
  pendingWrite=false
@@ -414,12 +529,12 @@ function compose(id){
  show(x?'Edit listing':'منشور جديد','<form id="memberForm" class="access"><p class="notice">Your name and listing will be public. Share only business details you want published. Your login email stays private.</p><label>الاسم أو الشركة<input name="author_name" maxlength="60" required></label><label>العنوان<input name="title" maxlength="120" required></label><div class="formPair"><label>النوع<select name="side"><option value="0">شراء</option><option value="1">بيع</option></select></label><label>المنتج<select name="kind">'+options(['حبيبات','مسحوق','كتل'])+'</select></label><label>الكمية (MT)<input type="number" min="1" max="999999999" required name="qty"></label><label>التسليم<select name="term">'+options(['FOB','CIF','CFR','FCA','EXW'])+'</select></label></div><label>الدولة<input required name="area" maxlength="80" placeholder="Oman" list="locations"></label><datalist id="locations">'+options(countries)+'</datalist><label>التفاصيل<textarea name="body" required maxlength="3000" placeholder="Port, purity, loading window and business contact"></textarea></label>'+statusBox+'<button type="button" class="border" id="pre">معاينة</button><section hidden id="proof"></section><button class="gold">'+(x?'Save changes':'نشر')+'</button></form>')
  const f=$('memberForm')
  if(x)for(const [k,v] of Object.entries(x.raw))if(f.elements.namedItem(k))f.elements.namedItem(k).value=k==='kind'?product(v):v
- f.oninput=()=>{$('proof').hidden=true}
- const values=()=>Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,v.trim()]))
- $('pre').onclick=()=>{if(!f.reportValidity())return;const v=values();$('proof').textContent=[v.title,v.author_name,labels[+v.side]+' · '+v.kind+' · '+v.area+' · '+v.qty+' MT · '+v.term,v.body].join('\n');$('proof').hidden=false}
+ mountWriter(f,x)
+ const values=()=>{const v=Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,k==='body'?v:v.trim()]));v.author_name=v.author_name||writerLabels[10];return v}
+ $('pre').onclick=()=>{if(!f.reportValidity())return;const v=values();$('proof').textContent=[v.title,v.author_name,labels[+v.side]+' · '+v.kind+' · '+v.area+' · '+v.qty+' MT'+(v.term?' · '+v.term:''),v.body].join('\n');$('proof').hidden=false}
  f.onsubmit=async e=>{
   e.preventDefault();const v=values()
-  if(Object.values(v).some(t=>!t))return message('Complete all fields.')
+  if(!v.area||!v.qty||!v.kind||!v.title)return message('Complete all fields.')
   v.kind=originalProduct(v.kind);v.side=Number(v.side);v.qty=Number(v.qty)
   const b=f.querySelector('.gold');b.disabled=true
   try{
@@ -492,6 +607,7 @@ async function refreshBoard(force=false){
 }
 sb.auth.onAuthStateChange((event,session)=>{
  setUser(session?.user||null)
+ if(session){afterOAuth(session);if(location.hash==='#write'){history.replaceState(null,'',location.pathname);setTimeout(()=>compose(),0)}}
  if(event==='PASSWORD_RECOVERY')account('reset')
  if(event==='SIGNED_OUT'&&modal.open)modal.close()
 })

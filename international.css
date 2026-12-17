@@ -106,3 +106,25 @@ header .end{gap:7px}
 @media(max-width:375px){header .end button.account,header .end button.joinNow{font-size:12px!important;padding:0 6px!important}header .brand{font-size:13px}}
 @media(max-width:460px){html:is([lang=fr],[lang=de],[lang=es],[lang=hi],[lang=ar]) header .brand{font-size:13px}html:is([lang=fr],[lang=de],[lang=es],[lang=hi],[lang=ar]) header .end button{font-size:12px!important;padding:0 6px!important}}
 @media(max-width:355px){html:is([lang=fr],[lang=de],[lang=es],[lang=hi],[lang=ar]) header .wrap{flex-wrap:wrap;height:auto;justify-content:center;gap:8px 18px;padding:8px 0}}
+.identityPanel{display:grid;gap:10px;margin-top:20px}
+.identityPanel button{min-height:46px;border:1px solid #bcc9d9;background:#fff;color:#102034;display:flex;align-items:center;justify-content:flex-start;padding:10px 13px;gap:11px;border-radius:7px;font-size:15px;font-weight:650;white-space:normal;text-align:start}
+.identityPanel button svg{height:20px;width:20px;flex:none}
+.identityPanel button:disabled{background:#e6ecf3;cursor:default;opacity:1}
+.identityPanel button:not(:disabled):hover{background:#fff8d1}
+.identityPanel button small{background:#cfd9e6;color:#405574;font-size:11px;padding:4px 6px;border-radius:5px;margin-inline-start:auto}
+.identityPanel>div{display:flex;align-items:center;gap:12px;color:#b1c1d2;font-size:13px;margin-top:6px}
+.identityPanel>div:before,.identityPanel>div:after{content:"";height:1px;background:#35485d;flex:1}
+@media(max-width:480px){.identityPanel button{font-size:14px;padding:9px;gap:8px}.identityPanel button small{font-size:10px}dialog:has(#authForm){padding:18px}}
+.writer{gap:12px}
+.writer .formPair{margin:0;grid-template-columns:1fr 1fr;gap:12px}
+.writer .formPair label[hidden]{display:none}
+.writer .sideSelect{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:5px;background:#0a1320;border-radius:10px}
+.writer .sideSelect button{color:#b5c2d5;font-size:16px;height:42px;border-radius:7px;font-weight:700}
+.writer .sideSelect button[aria-pressed=true]{background:#143d38;color:var(--bid);box-shadow:inset 0 0 0 1px #50e3c36b}
+.writer .sideSelect button:last-child[aria-pressed=true]{background:#372d51;color:var(--offer);box-shadow:inset 0 0 0 1px #bc9fff88}
+.writer label.autoTitle{color:#ffda28}
+.writer label.autoTitle input{color:#ffdf61;background:#171f2a;border-color:#7d712d;font-weight:640}
+#memberForm textarea{min-height:130px;line-height:1.55}
+#memberForm .notice{font-size:13px}
+#memberForm .gold{height:46px}
+@media(max-width:480px){#memberForm .formPair{grid-template-columns:1fr}#memberForm .autoTitle input{font-size:14px}}

@@ -1,3 +1,61 @@
+function copyAccess(){return {
+ en:['Continue with','or use email','Setup pending','Please try again later.'],
+ ko:['계정으로 계속하기','또는 이메일로 계속하기','설정 중','잠시 후 다시 시도하세요.'],
+ es:['Continuar con','o usar el correo','En preparación','Inténtelo de nuevo más tarde.'],
+ fr:['Continuer avec','ou par e-mail','En préparation','Réessayez plus tard.'],
+ de:['Weiter mit','oder per E-Mail','In Vorbereitung','Bitte später erneut versuchen.'],
+ ja:['で続行','またはメールで続行','準備中','後でもう一度お試しください。'],
+ zh:['使用','或使用电子邮箱','配置中','请稍后重试。'],
+ hi:['से जारी रखें','या ईमेल से','तैयारी जारी','कृपया बाद में प्रयास करें।'],
+ ar:['المتابعة باستخدام','أو عبر البريد الإلكتروني','قيد الإعداد','حاول مرة أخرى لاحقًا.']
+}[locale]}
+function providerPanel(){const accessCopy=copyAccess()
+ const labels={google:'Google',azure:'Microsoft'}
+ const marks={
+ google:'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285f4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.1 5.1 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1Z"/><path fill="#34a853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.99.66-2.25 1.05-3.71 1.05-2.86 0-5.29-1.93-6.16-4.53H2.15v2.84A11 11 0 0 0 12 23Z"/><path fill="#fbbc05" d="M5.84 14.09a6.6 6.6 0 0 1 0-4.18V7.07H2.15a11 11 0 0 0 0 9.86Z"/><path fill="#ea4335" d="M12 5.38c1.62 0 3.06.56 4.2 1.64l3.15-3.15A10.6 10.6 0 0 0 12 1a11 11 0 0 0-9.85 6.07l3.69 2.84C6.71 7.31 9.14 5.38 12 5.38Z"/></svg>',
+ azure:'<svg viewBox="0 0 21 21" aria-hidden="true"><path fill="#f25022" d="M0 0h10v10H0z"/><path fill="#7fba00" d="M11 0h10v10H11z"/><path fill="#00a4ef" d="M0 11h10v10H0z"/><path fill="#ffb900" d="M11 11h10v10H11z"/></svg>'
+ }
+ const panel=document.createElement('div')
+ panel.className='identityPanel'
+ for(const [key,label] of Object.entries(labels)){
+  const button=document.createElement('button')
+  button.type='button';button.disabled=true;button.dataset.idp=key
+  const caption=['ko','ja','hi'].includes(locale)?label+(locale==='ja'?'':' ')+accessCopy[0]:accessCopy[0]+' '+label
+  button.innerHTML=marks[key]+'<span>'+caption+'</span><small>…</small>'
+  button.onclick=async()=>{
+   button.disabled=true
+   try{
+    sessionStorage.setItem('sb-return',JSON.stringify({language:locale,write:pendingWrite,time:Date.now()}))
+    const {error}=await sb.auth.signInWithOAuth({provider:key,options:{redirectTo:redirect,scopes:key==='azure'?'openid profile email':'openid email profile'}})
+    if(error)throw error
+   }catch{button.disabled=false;message(accessCopy[3])}
+  }
+  panel.append(button)
+ }
+ let divider=document.createElement('div')
+ divider.textContent=accessCopy[1];panel.append(divider)
+ $('authForm').before(panel)
+ fetch(sb.supabaseUrl+'/auth/v1/settings',{headers:{apikey:sb.supabaseKey},cache:'no-store',signal:AbortSignal.timeout(9000)})
+ .then(r=>{if(!r.ok)throw Error();return r.json()}).then(({external})=>{
+  for(const button of panel.querySelectorAll('button')){
+   if(external?.[button.dataset.idp]===true){button.disabled=false;button.querySelector('small').remove()}
+   else button.querySelector('small').textContent=accessCopy[2]
+  }
+ }).catch(()=>{for(const b of panel.querySelectorAll('small'))b.textContent=accessCopy[3]})
+}
+function afterOAuth(session){
+ try{
+  const ret=JSON.parse(sessionStorage.getItem('sb-return')||'null')
+  if(!ret)return
+  if(Date.now()-ret.time>1800000){sessionStorage.removeItem('sb-return');return}
+  if(!session)return
+  sessionStorage.removeItem('sb-return')
+  if(Object.hasOwn({en:1,ko:1,es:1,de:1,fr:1,ja:1,zh:1,ar:1,hi:1},ret.language)&&ret.language!==locale){
+    location.replace('/'+ret.language+'/'+(ret.write?'#write':''))
+  }else if(ret.write)setTimeout(()=>compose(),0)
+ }catch{}
+}
+
 const locale='ko'
 const dictionary={}
 const localized=locale!=='ko'
@@ -69,7 +127,7 @@ function articleRow(x,key){
  const clock=x.publishedAt?localClock(x):''
  const source=x.member?'<span class="memberSource">SULPHUR.BID</span>':mark(x)
  const stamp='<div class="when">'+(day?'<time datetime="'+esc(x.publishedAt||day)+'">'+esc(fmt(day))+'</time>'+(clock?'<span>'+clock+'</span>':''):'<span title="원문에서 게시일을 확인할 수 없습니다">게시일 미확인</span>')+'</div>'
- return '<article>'+stamp+'<div class="label">'+badge(x)+'</div><div class="story"><button onclick="detail('+x.id+')">'+esc(x.title)+'</button><div class="meta"><span class="place">'+flags(x)+esc(x.area)+'</span><i></i><span>'+esc(x.kind)+'</span><i></i><span class="inlineSource">'+source+'</span>'+(x.member?'<span>· '+esc(x.author)+'</span>':'')+'</div></div><div class="volume">'+esc(tons(x))+'<time>'+esc(x.term||'조건 미기재')+'</time></div><div class="rowActions">'+compareBtn(x)+saveBtn(x)+'</div></article>'
+ return '<article>'+stamp+'<div class="label">'+badge(x)+'</div><div class="story"><button onclick="detail('+x.id+')">'+esc(x.title)+'</button><div class="meta"><span class="place">'+flags(x)+esc(x.area)+'</span><i></i><span>'+esc(x.kind)+'</span>'+(x.member?'<span>· '+esc(x.author)+'</span>':'')+'</div></div><div class="volume">'+esc(tons(x))+'<time>'+esc(x.term||'조건 미기재')+'</time></div><div class="rowActions">'+compareBtn(x)+saveBtn(x)+'</div></article>'
 }
 function specs(x){
  return [['제품 형태',product(x.kind)],['물량',tons(x)],['인도 조건',x.term||'미기재'],['출처',x.source],[x.member?'등록일':'원문 게시일',x.date?fmt(localDay(x))+(x.publishedAt?' '+localClock(x):''):'미확인']].map(([a,b])=>'<div><dt>'+a+'</dt><dd>'+esc(b)+'</dd></div>').join('')
@@ -134,7 +192,7 @@ const tons=x=>x.amount?x.amount+' MT':quantities[x.id]?quantities[x.id]+' MT':'�
 const minimum=x=>parseInt((x.amount||quantities[x.id]||'').replace(/[^0-9~–]/g,''))||0
 const mark=x=>'<span class="pub p'+names.indexOf(x.source)+'"><b>'+({LinkedIn:'in',Freshdi:'F',EximNext:'E',Tradewheel:'T',Globy:'G',go4WorldBusiness:'g4'}[x.source]||esc(x.source[0]))+'</b>'+esc(x.source)+'</span>'
 function tradeDetails(x){
- if(x.member)return '<h4>작성 내용</h4><p class="bodyText">'+esc(x.summary)+'</p>'
+ if(x.member&&!x.summary)return '';if(x.member)return '<h4>작성 내용</h4><p class="bodyText">'+esc(x.summary)+'</p>'
  const fields=x.summary.split(String.fromCharCode(10)).filter(v=>v.trim()).map(v=>{
   const j=v.indexOf('|')
   return '<div><dt>'+esc(j>0?v.slice(0,j):'거래 내용')+'</dt><dd>'+esc(j>0?v.slice(j+1):v)+'</dd></div>'
@@ -380,6 +438,7 @@ function account(mode='login'){
  (['join','reset'].includes(mode)?'<label>비밀번호 확인<input type="password" name="repeat" autocomplete="new-password" required></label>':'')+
  (['join','forgot'].includes(mode)?'<p class="notice">시험 운영 중에는 Supabase 프로젝트 팀 이메일로만 인증 메일을 받을 수 있습니다. 인증 링크는 같은 브라우저에서 열어주세요.</p>':'')+
  statusBox+'<button class="gold">'+(mode==='forgot'?'재설정 메일 보내기':title)+'</button></form><div class="authLinks">'+(mode==='login'?'<button onclick="account(&quot;join&quot;)">회원가입</button><button onclick="account(&quot;forgot&quot;)">비밀번호 찾기</button>':'<button onclick="account()">로그인으로 돌아가기</button>')+'</div>')
+ if(mode==='login'||mode==='join')providerPanel()
  $('authForm').onsubmit=async ev=>{
   ev.preventDefault()
   const form=ev.currentTarget,v=Object.fromEntries(new FormData(form)),btn=form.querySelector('button')
@@ -402,6 +461,62 @@ async function logout(){
  if(error)return message(explain(error))
  pendingWrite=false;setUser(null);modal.close()
 }
+const writerLabels={
+ ko:['구매자','판매자','희망 물량','공급 가능 물량','도착 국가 또는 도착항','원산지 또는 선적항','게시판 제목 · 자동 생성','추가 내용','선택','순도, 포장, 결제, 일정 등 필요한 내용을 자유롭게 작성하세요.','회원','예시 · 인도 뭄바이','예시 · 오만 소하르'],
+ en:['Buyer','Seller','Requested quantity','Available quantity','Destination country or port','Origin or loading port','Automatic listing title','Additional details','Optional','Add specifications, packaging, payment terms, timing or any other details.','Member','e.g. Mumbai, India','e.g. Sohar, Oman'],
+ es:['Comprador','Vendedor','Cantidad solicitada','Cantidad disponible','País o puerto de destino','Origen o puerto de carga','Título automático','Detalles adicionales','Opcional','Escriba las especificaciones, condiciones de pago y plazos.','Miembro','Mumbai, India','Sohar, Omán'],
+ fr:['Acheteur','Vendeur','Quantité demandée','Quantité disponible','Pays ou port de destination','Origine ou port de chargement','Titre automatique','Détails supplémentaires','Facultatif','Indiquez librement vos conditions, spécifications et délais.','Membre','Mumbai, Inde','Sohar, Oman'],
+ de:['Käufer','Verkäufer','Bedarfsmenge','Liefermenge','Zielland oder Zielhafen','Herkunft oder Ladehafen','Automatischer Titel','Weitere Angaben','Optional','Spezifikationen, Zahlung und Termine frei beschreiben.','Mitglied','Mumbai, Indien','Sohar, Oman'],
+ zh:['买家','卖家','需求量','供应量','目的国或目的港','原产地或装运港','自动生成标题','补充信息','选填','可自由填写纯度、包装、付款条件和交货时间。','会员','印度孟买','阿曼苏哈尔'],
+ ja:['買い手','売り手','希望数量','供給可能数量','仕向国または到着港','原産地または積出港','自動生成タイトル','補足情報','任意','純度、梱包、支払い、納期などを自由に記入してください。','会員','インド ムンバイ','オマーン ソハール'],
+ hi:['खरीदार','विक्रेता','आवश्यक मात्रा','उपलब्ध मात्रा','गंतव्य देश या बंदरगाह','मूल देश या लदान बंदरगाह','स्वचालित शीर्षक','अन्य विवरण','वैकल्पिक','गुणवत्ता, पैकिंग, भुगतान और समय का विवरण लिखें।','सदस्य','मुंबई, भारत','सोहार, ओमान'],
+ ar:['مشتري','بائع','الكمية المطلوبة','الكمية المتاحة','بلد أو ميناء الوصول','المنشأ أو ميناء التحميل','عنوان تلقائي','تفاصيل إضافية','اختياري','اكتب المواصفات والتعبئة والدفع والمواعيد بحرية.','عضو','مومباي، الهند','صحار، عُمان']
+}[locale]
+function mountWriter(f,x){
+ const w=writerLabels,field=k=>f.elements.namedItem(k)
+ const label=k=>field(k).closest('label')
+ const row=f.querySelector('.formPair'),name=label('author_name'),title=label('title'),side=label('side')
+ const body=label('body'),area=label('area'),qty=label('qty')
+ f.classList.add('writer')
+ side.hidden=true
+ const bar=document.createElement('div')
+ bar.className='sideSelect'
+ bar.innerHTML=[0,1].map(i=>'<button type="button" data-side="'+i+'">'+w[i]+'</button>').join('')
+ row.before(bar)
+ row.after(area,name,title)
+ row.append(label('term'))
+ row.after(label('term'))
+ name.firstChild.nodeValue+=' · '+w[8]
+ field('author_name').required=false
+ field('body').required=false
+ field('body').placeholder=w[9]
+ body.firstChild.nodeValue=w[7]+' · '+w[8]
+ field('term').add(new Option(w[8],''),0)
+ field('term').value=x?.term||''
+ label('term').firstChild.nodeValue+=' · '+w[8]
+ field('title').readOnly=true
+ title.firstChild.nodeValue=w[6]
+ title.className='autoTitle'
+ field('area').maxLength=65
+ const roleButtons=Array.from(bar.querySelectorAll('button'))
+ function update(){
+  const i=+field('side').value
+  roleButtons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+  qty.firstChild.nodeValue=w[2+i]+' (MT)'
+  area.firstChild.nodeValue=w[4+i]
+  field('area').placeholder=w[11+i]
+  const num=field('qty').valueAsNumber
+  const placeText=field('area').value.trim()
+  const material=locale==='ko'?field('kind').value+' 유황':field('kind').value+' '+words.item
+  field('title').value=[material,placeText,Number.isInteger(num)&&num>0?num.toLocaleString('en-US')+' MT':'',field('term').value].filter(Boolean).join(' · ')
+  $('proof').hidden=true
+ }
+ roleButtons.forEach((b,i)=>b.onclick=()=>{field('side').value=String(i);update()})
+ f.oninput=update
+ f.onchange=update
+ update()
+}
+
 function compose(id){
  if(!me){pendingWrite=true;account();return}
  pendingWrite=false
@@ -411,12 +526,12 @@ function compose(id){
  show(x?'거래 글 수정':'거래 글쓰기','<form id="memberForm" class="access"><p class="notice">작성자명과 글 내용은 누구나 볼 수 있습니다. 공개할 수 있는 업무 정보만 입력하세요. 가입 이메일은 자동으로 공개되지 않습니다.</p><label>작성자 또는 회사명<input name="author_name" maxlength="60" required></label><label>제목<input name="title" maxlength="120" required></label><div class="formPair"><label>거래 유형<select name="side"><option value="0">구매 요청</option><option value="1">공급 정보</option></select></label><label>품목<select name="kind">'+options(['과립','분말','덩어리'])+'</select></label><label>물량 (MT)<input type="number" min="1" max="999999999" required name="qty"></label><label>인도 조건<select name="term">'+options(['FOB','CIF','CFR','FCA','EXW'])+'</select></label></div><label>국가<input required name="area" maxlength="80" placeholder="예시 · 오만" list="locations"></label><datalist id="locations">'+options(countries)+'</datalist><label>상세 조건<textarea name="body" required maxlength="3000" placeholder="항구, 순도, 선적 일정, 문의 방법 등"></textarea></label>'+statusBox+'<button type="button" class="border" id="pre">미리보기</button><section hidden id="proof"></section><button class="gold">'+(x?'수정 저장':'게시판에 공개 등록')+'</button></form>')
  const f=$('memberForm')
  if(x)for(const [k,v] of Object.entries(x.raw))if(f.elements.namedItem(k))f.elements.namedItem(k).value=v
- f.oninput=()=>{$('proof').hidden=true}
- const values=()=>Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,v.trim()]))
- $('pre').onclick=()=>{if(!f.reportValidity())return;const v=values();$('proof').textContent=[v.title,v.author_name,labels[+v.side]+' · '+v.kind+' · '+v.area+' · '+v.qty+' MT · '+v.term,v.body].join('\n');$('proof').hidden=false}
+ mountWriter(f,x)
+ const values=()=>{const v=Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,k==='body'?v:v.trim()]));v.author_name=v.author_name||writerLabels[10];return v}
+ $('pre').onclick=()=>{if(!f.reportValidity())return;const v=values();$('proof').textContent=[v.title,v.author_name,labels[+v.side]+' · '+v.kind+' · '+v.area+' · '+v.qty+' MT'+(v.term?' · '+v.term:''),v.body].join('\n');$('proof').hidden=false}
  f.onsubmit=async e=>{
   e.preventDefault();const v=values()
-  if(Object.values(v).some(t=>!t))return message('빈칸을 채워주세요.')
+  if(!v.area||!v.qty||!v.kind||!v.title)return message('빈칸을 채워주세요.')
   v.side=Number(v.side);v.qty=Number(v.qty)
   const b=f.querySelector('.gold');b.disabled=true
   try{
@@ -489,6 +604,7 @@ async function refreshBoard(force=false){
 }
 sb.auth.onAuthStateChange((event,session)=>{
  setUser(session?.user||null)
+ if(session){afterOAuth(session);if(location.hash==='#write'){history.replaceState(null,'',location.pathname);setTimeout(()=>compose(),0)}}
  if(event==='PASSWORD_RECOVERY')account('reset')
  if(event==='SIGNED_OUT'&&modal.open)modal.close()
 })
