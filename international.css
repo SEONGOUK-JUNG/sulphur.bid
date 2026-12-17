@@ -135,3 +135,5 @@ header .end{gap:7px}
 .txBar button{font:inherit;color:inherit;font-weight:700;border:1px solid #8999aa88;border-radius:7px;background:transparent;padding:7px 12px;cursor:pointer;margin-inline-start:auto}
 .txBar button:hover,.txBar button:focus-visible{background:#ffdb38;color:#102033}
 .txBox dd{white-space:pre-wrap}
+
+html body #languageList{direction:ltr}

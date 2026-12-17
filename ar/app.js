@@ -49,7 +49,7 @@ function afterOAuth(session){
   if(Date.now()-ret.time>1800000){sessionStorage.removeItem('sb-return');return}
   if(!session)return
   sessionStorage.removeItem('sb-return')
-  if(Object.hasOwn({en:1,ko:1,es:1,de:1,fr:1,ja:1,zh:1,ar:1,hi:1},ret.language)&&ret.language!==locale){
+  if(Object.hasOwn({en:1,ko:1,zh:1,ar:1},ret.language)&&ret.language!==locale){
     location.replace('/'+ret.language+'/'+(ret.write?'#write':''))
   }else if(ret.write)setTimeout(()=>compose(),0)
  }catch{}
