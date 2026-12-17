@@ -25,6 +25,19 @@ function adapt(x){
 }
 document.addEventListener('click',ev=>{if(!ev.target.closest('.langs'))document.querySelector('.langToggle').setAttribute('aria-expanded','false')})
 document.addEventListener('keydown',ev=>{if(ev.key==='Escape')document.querySelector('.langToggle').setAttribute('aria-expanded','false')})
+const mobileBar=document.createElement('div')
+mobileBar.className='mobileTools'
+document.querySelector('.langWrap').append(mobileBar)
+const barQuery=matchMedia('(max-width:740px)')
+const headerEnd=document.querySelector('header .end')
+const headerTools=[...headerEnd.querySelectorAll('.comparison,#savedButton,.postA')]
+function placeActions(){
+ if(barQuery.matches)mobileBar.append(...headerTools)
+ else{headerEnd.prepend(headerTools[0],headerTools[1]);headerEnd.append(headerTools[2])}
+ mobileBar.hidden=!barQuery.matches
+}
+placeActions()
+barQuery.addEventListener('change',placeActions)
 
 ;
 let currentReport=0
@@ -337,6 +350,7 @@ const memberLabel='SULPHUR.BID'
 let me=null, pendingWrite=false
 function setUser(user){
  me=user
+ document.querySelector('.joinNow').hidden=!!user
  const b=document.querySelector('header .account')
  b.ariaLabel=user?'Cuenta':'Acceder'
  b.innerHTML=icon('circle-user-round')+b.ariaLabel
@@ -485,4 +499,13 @@ modal.addEventListener('close',()=>{pendingWrite=false})
 refreshBoard()
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!modal.open)refreshBoard()})
 setInterval(()=>{if(!document.hidden&&!modal.open)refreshBoard()},300000)
+;function openRegistration(){
+ if(['#signup','#login'].includes(location.hash)){
+   account(location.hash==='#signup'?'join':'login')
+   history.replaceState(null,'',location.pathname+location.search)
+ }
+}
+window.addEventListener('hashchange',openRegistration)
+openRegistration()
+
 ;renderStats();

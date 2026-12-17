@@ -61,3 +61,48 @@ html[lang=ar] .copy input{text-align:right}
 @media(max-width:430px){header .end .postA svg{display:none}.overview .heading{gap:6px}#daily .pager{gap:5px}.overview .mapBtn svg{display:none}}
 @media(min-width:1331px){html:not([lang=ko]) body .boardSide .columnNames span:last-child{font-size:15px;letter-spacing:-.65px}html:not([lang=ko]) body .boardSide :is(.columnNames,article){grid-template-columns:94px 94px minmax(0,1fr) 170px 135px}}
 @media(max-width:740px){.hero .lookup input::placeholder{font-size:13px}}
+header .end button.joinNow{height:39px;border:1px solid #e3bf29;color:#ffdc42;background:#ffcf0010;border-radius:7px;padding:0 14px;font-size:14px;font-weight:700;white-space:nowrap}
+header .end button.joinNow:hover,header .end button.joinNow:focus-visible{color:#091422;background:#ffda28}
+header .end .joinNow[hidden]{display:none}
+header .end .postA .postLabel{display:inline;color:#091422}
+@media(max-width:1310px){header nav{display:none}}
+@media(max-width:740px){
+header .end button.joinNow{height:33px;padding:0 9px;font-size:13px}
+header .end .postA{width:31px;height:33px;justify-content:center;padding:0}
+header .end .postA .postLabel{display:none}
+header .end .postA svg.lucide{display:block;width:17px}
+header .end button.account{display:flex;font-size:0;gap:0;border:0;padding:0}
+header .end button.account svg{display:block;width:19px}
+header .brand{font-size:clamp(15px,4.55vw,20px)}
+header .end{gap:9px}
+}
+@media(max-width:420px){
+header .end #savedN{display:none}
+header .end .joinNow{padding-inline:6px!important;font-size:12px!important}
+header .end{gap:7px}
+header .brand{font-size:clamp(13px,4.1vw,17px)}
+}
+@media(max-width:365px){header .brand{font-size:12px}header .end{gap:6px}header .end .joinNow{font-size:11px!important}}
+header .end button.account{height:39px;color:#fff;border:1px solid #688095;border-radius:7px;padding:0 12px;background:#152a40;font-size:14px;font-weight:650}
+header .end button.account:hover{border-color:#fff}
+header .end button.account svg{display:none}
+dialog:has(#authForm){max-width:440px;padding:25px;border-radius:14px}
+#authForm input{font-size:16px}
+#authForm button{font-size:16px}
+dialog .authLinks{flex-wrap:wrap}
+@media(max-width:740px){
+header .end button.account,header .end button.joinNow{font-size:13px!important;height:33px;padding:0 10px!important}
+header .end button.account svg{display:none}
+header .wrap{height:57px}
+header .end{gap:7px}
+.langs .contact{display:none}
+.langWrap .mobileTools{display:flex;align-items:center;gap:13px}
+.mobileTools button{display:flex;gap:4px;color:#e4ebf2;font-size:12px;align-items:center}
+.mobileTools button svg.lucide{width:16px;height:16px}
+.mobileTools button.postA{display:flex;color:#091422;background:#ffda28;font-weight:720;padding:4px 8px;border-radius:5px}
+.mobileTools .postLabel{display:inline;color:#091422}
+.mobileTools button span{display:inline}
+}
+@media(max-width:375px){header .end button.account,header .end button.joinNow{font-size:12px!important;padding:0 6px!important}header .brand{font-size:13px}}
+@media(max-width:460px){html:is([lang=fr],[lang=de],[lang=es],[lang=hi],[lang=ar]) header .brand{font-size:13px}html:is([lang=fr],[lang=de],[lang=es],[lang=hi],[lang=ar]) header .end button{font-size:12px!important;padding:0 6px!important}}
+@media(max-width:355px){html:is([lang=fr],[lang=de],[lang=es],[lang=hi],[lang=ar]) header .wrap{flex-wrap:wrap;height:auto;justify-content:center;gap:8px 18px;padding:8px 0}}
