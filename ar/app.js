@@ -751,17 +751,42 @@ function mountWriter(f,x){
  hint.className='mapPreview'
  hint.setAttribute('aria-live','polite')
  area.append(hint)
- const other=document.createElement('button')
- other.type='button';other.className='otherPlace';other.textContent=geoOther
- area.after(other)
- other.onclick=()=>{field('area').value=geoOther;field('area').focus();field('area').select();update()}
+ const locationMenu=document.createElement('select')
+ const locationLabel=document.createElement('label')
+ const geoForm=({ko:['국가·지역 선택','기타 지역 또는 항구 직접 입력','국가·지역','해역·광역권'],en:['Select country or region','Enter another location or port','Countries and territories','Seas and regions'],ar:['اختر الدولة أو المنطقة','أدخل موقعاً آخر أو ميناء','الدول والأقاليم','البحار والمناطق'],zh:['选择国家或地区','输入其他地点或港口','国家和地区','海域及区域']})[locale]
+ locationLabel.textContent=geoForm[0]
+ locationMenu.className='locationMenu'
+ locationMenu.add(new Option(geoForm[0],''))
+ locationMenu.add(new Option(geoOther,geoOther))
+ for(const isRegion of [false,true]){
+  const group=document.createElement('optgroup')
+  group.label=geoForm[isRegion?3:2]
+  for(const n of countries)if(n!==geoOther&&geoRegions.has(n)===isRegion)group.append(new Option(n,n))
+  locationMenu.append(group)
+ }
+ locationLabel.append(locationMenu)
+ area.before(locationLabel)
+ const placeField=field('area')
+ placeField.removeAttribute('list')
+ function matchLocation(){
+  const val=placeField.value.trim(),names=geoParse(val)
+  locationMenu.value=!val?'':names.length===1?names[0]:names.length?'':geoOther
+ }
+ matchLocation()
+ placeField.addEventListener('input',matchLocation)
+ locationMenu.onchange=()=>{
+  placeField.value=locationMenu.value
+  update()
+  if(locationMenu.value===geoOther){placeField.focus();placeField.select()}
+ }
+
  const roleButtons=Array.from(bar.querySelectorAll('button'))
  function update(){
   const i=+field('side').value
   roleButtons.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
   qty.firstChild.nodeValue=w[2+i]+' (MT)'
   area.firstChild.nodeValue=w[4+i]
-  field('area').placeholder=w[11+i]
+  field('area').placeholder=locationMenu.value===geoOther?geoForm[1]:w[11+i]
   const num=field('qty').valueAsNumber
   const placeText=field('area').value.trim()
   const pins=geoParse(placeText)
