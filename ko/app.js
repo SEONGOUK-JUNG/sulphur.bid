@@ -720,7 +720,7 @@ function fromSource(r){
 async function fetchAll(table){
  const rows=[]
  for(let offset=0;;offset+=500){
-  const {data,error}=await sb.from(table).select(table==='collected_posts'?'id,side,kind,area,source,quantity,title,term,keywords,posted_on,published_at,relative_label,collected,summary,translations':'*').order('id',{ascending:false}).range(offset,offset+499)
+  const {data,error}=await sb.from(table).select('*').order('id',{ascending:false}).range(offset,offset+499)
   if(error)throw error
   rows.push(...data)
   if(data.length<500)return rows
@@ -736,8 +736,20 @@ async function refreshBoard(force=false){
  if(loading){await loading;if(!force)return}
  loading=(async()=>{
  const status=$('boardInfo')
- const [ex,us]=await Promise.allSettled([fetchAll('collected_posts'),fetchAll('member_posts')])
+ const memberLoad=Promise.allSettled([fetchAll('member_posts')])
+ const [ex]=await Promise.allSettled([fetch('/listings.json',{cache:'no-cache',signal:AbortSignal.timeout(12000)}).then(async response=>{
+   if(!response.ok)throw Error()
+   const rows=await response.json()
+   if(!Array.isArray(rows)||!rows.length)throw Error()
+   return rows
+ })])
  const ext=ex.status==='fulfilled'?ex.value.map(fromSource):feed.filter(x=>!x.member)
+ if(ex.status==='fulfilled'){
+   feed.splice(0,feed.length,...feed.filter(r=>r.member),...ext)
+   names.splice(0,names.length,...[...new Set(ext.map(x=>x.source))].sort())
+   rebuildMap();draw();renderStats()
+ }
+ const [us]=await memberLoad
  const personal=us.status==='fulfilled'?us.value.map(fromMember):feed.filter(x=>x.member)
  feed.splice(0,feed.length,...personal.map(txPrepare),...ext)
  for(let id of selected)if(!feed.some(x=>x.id===id))selected.delete(id)
