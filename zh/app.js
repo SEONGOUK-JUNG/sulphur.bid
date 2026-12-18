@@ -402,7 +402,7 @@ lucide.createIcons();txRows()
 function show(title,content){
 modal.lang='zh';modal.className=title==='交易详情'?'drawer':'';modal.innerHTML='<div class="flex top"><h2>'+title+'</h2><button onclick="modal.close()" aria-label="关闭">'+icon('x')+'</button></div>'+content
 if(!modal.open)modal.showModal()
-modal.scrollTop=0;lucide.createIcons();txMount()
+modal.scrollTop=0;lucide.createIcons();txMount();mountComments()
 }
 modal.onclick=e=>{let r=modal.getBoundingClientRect();if(e.target===modal&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))modal.close()}
 function detail(id){
@@ -773,5 +773,46 @@ setInterval(()=>{if(!document.hidden&&!modal.open)refreshBoard()},300000)
 }
 window.addEventListener('hashchange',openRegistration)
 openRegistration()
+
+function mountComments(){
+ const target=modal.querySelector('.txBox')
+ if(!target||modal.querySelector('.compareGrid'))return
+ const id=Number(target.dataset.tx)
+ const t=({ko:['댓글','로그인 없이 작성할 수 있습니다. 이름과 댓글은 공개됩니다.','닉네임 또는 회사명','댓글을 입력하세요','댓글 등록','등록했습니다.','잠시 후 다시 시도해 주세요.','중복 댓글이거나 등록이 너무 잦습니다.','더 보기'],en:['Comments','No sign-in needed. Your name and comment will be public.','Display name or company','Write a comment','Post comment','Posted.','Please try again later.','Duplicate comment or too many requests.','Show more'],zh:['评论','无需登录。昵称和评论将公开显示。','昵称或公司名','输入评论','发表评论','已发布。','请稍后重试。','重复评论或提交过于频繁。','更多'],ar:['التعليقات','لا يلزم تسجيل الدخول. سيظهر اسمك وتعليقك للجميع.','الاسم المستعار أو الشركة','اكتب تعليقاً','نشر التعليق','تم النشر.','يرجى المحاولة لاحقاً.','تعليق مكرر أو طلبات كثيرة.','المزيد']})[locale]
+ if(!t)return
+ const box=document.createElement('section')
+ box.className='publicComments'
+ box.innerHTML='<h3>'+t[0]+' <span></span></h3><p>'+t[1]+'</p><form><input required maxlength="40" dir="auto" placeholder="'+t[2]+'" aria-label="'+t[2]+'"><textarea dir="auto" maxlength="1200" rows="3" required placeholder="'+t[3]+'" aria-label="'+t[3]+'"></textarea><button class="gold">'+t[4]+'</button><small role="status"></small></form><div></div><button hidden class="border">'+t[8]+'</button>'
+ modal.append(box)
+ const form=box.querySelector('form'),nick=form.querySelector('input'),body=form.querySelector('textarea'),status=form.querySelector('small'),send=form.querySelector('button'),list=box.querySelector('div'),more=box.lastElementChild
+ let seq=0
+ async function load(offset=0){
+  const request=++seq
+  const {data,error,count}=await sb.from('listing_comments').select('id,nickname,body,created_at',{count:'exact'}).eq(id<0?'member_id':'collected_id',Math.abs(id)).order('id',{ascending:false}).range(offset,offset+19)
+  if(request!==seq)return
+  if(error){status.textContent=t[6];return}
+  box.querySelector('span').textContent=count
+  if(!offset)list.replaceChildren()
+  for(const r of data){
+   const entry=document.createElement('div')
+   entry.innerHTML='<strong dir="auto">'+esc(r.nickname)+'</strong> <time>'+esc(new Date(r.created_at).toLocaleString(locale,{timeZone:zone,dateStyle:'short',timeStyle:'short'}))+'</time><p dir="auto">'+esc(r.body)+'</p>'
+   list.append(entry)
+  }
+  more.hidden=offset+data.length>=count
+ }
+ more.onclick=()=>load(list.children.length)
+ form.onsubmit=async event=>{
+  event.preventDefault()
+  if(send.disabled)return
+  if(!nick.value.trim()||!body.value.trim()){(!nick.value.trim()?nick:body).focus();return}
+  send.disabled=true;status.textContent='…'
+  try{
+   const {error}=await sb.rpc('add_listing_comment',{post_key:id,nick:nick.value.trim(),message:body.value.trim()})
+   if(error){status.textContent=error.message.includes('slow_down')?t[7]:t[6];return}
+   body.value='';status.textContent=t[5];await load()
+  }catch{status.textContent=t[6]}finally{send.disabled=false}
+ }
+ load()
+}
 
 ;renderStats();

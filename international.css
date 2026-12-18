@@ -137,3 +137,13 @@ header .end{gap:7px}
 .txBox dd{white-space:pre-wrap}
 
 html body #languageList{direction:ltr}
+.publicComments{margin-top:26px;padding:20px 0 34px;border-top:1px solid #8494a85c;text-align:start;overflow-wrap:anywhere}
+.publicComments h3{font-size:20px;margin:0}
+.publicComments h3 span,.publicComments time,.publicComments>p{font-size:14px;opacity:.8}
+.publicComments form{display:grid;gap:10px;margin:18px 0}
+.publicComments input,.publicComments textarea{box-sizing:border-box;width:100%;border:1px solid #8999ac88;border-radius:9px;background:#8999ac0c;color:inherit;font:inherit;font-size:16px;padding:12px;resize:vertical}
+.publicComments button{justify-self:end;padding:10px 18px;border-radius:8px;font-weight:700}
+.publicComments>div>div{border-top:1px solid #8595a63d;padding:16px 0}
+.publicComments time{margin-inline-start:8px}
+.publicComments>div p{white-space:pre-wrap;line-height:1.6;margin:7px 0}
+.publicComments [hidden]{display:none!important}
