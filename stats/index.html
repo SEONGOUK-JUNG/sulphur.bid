@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>방문 통계 | SULPHUR.BID</title><link rel="icon" href="/symbol.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#091522;color:#f6f9ff;font:16px/1.55 system-ui,-apple-system,sans-serif;word-break:keep-all}main{width:min(860px,92%);margin:clamp(26px,8vh,90px) auto}a{display:inline-flex;align-items:center;gap:9px;color:white;text-decoration:none;font-size:21px;font-weight:900;letter-spacing:-.8px}a i{display:inline-block;width:11px;height:11px;background:#ffda2b;border-radius:50%;margin:0 3px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:42px 0 22px}h1{font-size:clamp(25px,4vw,32px);margin:0;letter-spacing:-1px}button{border:0;border-radius:9px;padding:12px 17px;background:#ffda2b;color:#112132;font:inherit;font-weight:750;display:flex;align-items:center;gap:7px;cursor:pointer}button:disabled{opacity:.65}section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}article{border-radius:16px;padding:clamp(16px,3vw,32px);background:#112438;border:1px solid #294056;font-weight:600;color:#cedeee}strong{display:block;margin-top:12px;font-size:clamp(30px,6vw,52px);font-variant-numeric:tabular-nums;color:white;line-height:1.2;overflow-wrap:anywhere}article:first-child strong{color:#ffda2b}p,footer{color:#9db2c9;font-size:14px}footer{border-top:1px solid #304458;margin-top:26px;padding-top:15px}#status{min-height:22px}#status.error{color:#ffb695}@media(max-width:520px){section{gap:8px}article{font-size:14px;padding:15px 12px}button{padding:10px 12px;font-size:14px}header{margin-top:32px}footer,p{font-size:13px}}
+</style></head>
+<body><main><a href="/" aria-label="SULPHUR.BID"><img src="/symbol.svg" width="29" height="29" alt=""><span>SULPHUR<i></i>BID</span></a>
+<header><h1>방문 통계</h1><button id="refresh"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 12a9 9 0 1 1-2-6M20 1v6h-6"/></svg>새로고침</button></header>
+<section><article>오늘 방문자<strong>—</strong></article><article>오늘 페이지뷰<strong>—</strong></article><article>최근 7일 방문자<strong>—</strong></article><article>최근 30일 방문자<strong>—</strong></article></section>
+<p id="status" role="status"></p>
+<footer>한국 시간 기준 · 같은 브라우저는 하루 한 번만 방문자로 집계합니다.<br>최근 7일과 30일은 오늘을 포함한 일별 방문자 수의 합계입니다.<p id="since"></p></footer></main>
+<script>
+const button=document.querySelector('button'),state=document.querySelector('#status')
+const date=v=>new Date(v).toLocaleString('ko-KR',{timeZone:'Asia/Seoul',hour12:false})
+async function refresh(){
+ if(button.disabled)return
+ button.disabled=true;state.textContent='조회 중…';state.className=''
+ try{
+  const r=await fetch('/api/stats?days=30',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(16000)})
+  if(!r.ok)throw Error()
+  const v=await r.json(),d=v.days
+  if(d.length!==30||!d.every(x=>Number.isInteger(x.users)&&Number.isInteger(x.total)))throw Error()
+  const sum=n=>d.slice(-n).reduce((a,b)=>a+b.users,0)
+  const vals=[sum(1),d[29].total,sum(7),sum(30)]
+  document.querySelectorAll('strong').forEach((el,i)=>el.textContent=vals[i].toLocaleString('ko-KR'))
+  state.textContent='마지막 조회 '+date(v.generatedAt)
+  document.querySelector('#since').textContent=v.startedAt?'집계 시작 '+date(v.startedAt):'첫 방문을 기다리고 있습니다.'
+ }catch{state.className='error';state.textContent='통계를 불러오지 못했습니다. 새로고침을 눌러 다시 시도해 주세요.'}
+ finally{button.disabled=false}
+}
+button.onclick=refresh;refresh()
+</script></body></html>
