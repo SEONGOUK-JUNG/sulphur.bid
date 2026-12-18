@@ -1290,5 +1290,233 @@
     "summary": "게시자|Enes Tasci · #1340186\n계약|월 100,000 또는 200,000 MT × 12개월, 중국 주하이 가오란항·전장항 CIF, 가격 협의. HS 250300\n사양|산업용 정제 과립, 밝은 황색 구형 2–4 mm. 순도 최소 99.5% 표기와 COA 유황 함량 최소 99.95% 병기. 수분 0.5%, 회분 0.03%, 산도 0.003%, 유기물 0.03% 이하\n포장·검사|1 MT 점보백 또는 벌크선, 최신 COA와 독립 품질 검사\n공급자|전 세계 정유소 직거래 또는 공식 대리인만. 회사 등록증, 정유소 정보·주소·실제 생산능력, 수출·판매 권한 또는 위임장 확인 후 구매자가 ICPO 및 LOI 발행. 플랫폼을 통한 서류 교환 선호\n수수료|NCNDA·IMFPA 필수. 연장 포함 전 기간 수수료 보호, 판매자 은행 지급 확인 및 법적·상업적으로 가능한 경우 은행 보증 요청\n결제|양도·분할 불가 DLC MT700, SBLC MT760 발행 불가. 도착항 검사 통과 후 TT103도 명시. 최종 지급은 은행 확인 조건"
    }
   }
+ },
+ {
+  "id": 1011,
+  "source": "Tradewheel",
+  "title": "과립 유황 구매 · 인도 · 조지아 · 50,000–100,000 MT",
+  "area": "인도 · 조지아",
+  "summary": "구매자|Keyur Chitre · #1036536\n견적|포티항 도착 가격 요청. 인도·결제 조건 미기재",
+  "side": 0,
+  "kind": "과립",
+  "term": "",
+  "quantity": "50,000–100,000",
+  "posted_on": "2026-12-10",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-18",
+  "keywords": "India Georgia Poti",
+  "translations": {
+   "en": {
+    "area": "India · Georgia",
+    "title": "Granular sulphur wanted · India · Georgia · 50,000–100,000 MT",
+    "summary": "Buyer|Keyur Chitre · #1036536\nQuote|Price requested for delivery to Poti port. Delivery and payment terms unspecified."
+   },
+   "ar": {
+    "area": "الهند · جورجيا",
+    "title": "طلب كبريت حبيبي · الهند · جورجيا · 50,000–100,000 MT",
+    "summary": "المشتري|Keyur Chitre · #1036536\nالتسعير|مطلوب سعر التسليم إلى ميناء بوتي. لم تحدد شروط التسليم والدفع."
+   },
+   "zh": {
+    "area": "印度 · 格鲁吉亚",
+    "title": "求购颗粒硫磺 · 印度 · 格鲁吉亚 · 50,000–100,000 MT",
+    "summary": "买方|Keyur Chitre · #1036536\n询价|请报运至波季港的价格，未列交货和付款条件。"
+   },
+   "ko": {
+    "area": "인도 · 조지아",
+    "title": "과립 유황 구매 · 인도 · 조지아 · 50,000–100,000 MT",
+    "summary": "구매자|Keyur Chitre · #1036536\n견적|포티항 도착 가격 요청. 인도·결제 조건 미기재"
+   }
+  }
+ },
+ {
+  "id": 1012,
+  "source": "Tradewheel",
+  "title": "과립 유황 구매 · 안도라 · 조지아 · 월 50,000–100,000 MT",
+  "area": "안도라 · 조지아",
+  "summary": "구매자|Ali Traboulsi · #1036083\n계약|조지아향 월 최대 100,000 MT, 12개월 견적 요청\n결제|L/C 또는 은행 간 계약",
+  "side": 0,
+  "kind": "과립",
+  "term": "",
+  "quantity": "월 50,000–100,000",
+  "posted_on": "2026-12-08",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-18",
+  "keywords": "Andorra Georgia",
+  "translations": {
+   "en": {
+    "area": "Andorra · Georgia",
+    "title": "Granular sulphur wanted · Andorra · Georgia · Monthly 50,000–100,000 MT",
+    "summary": "Buyer|Ali Traboulsi · #1036083\nContract|Quote for 12 months to Georgia, up to 100,000 MT monthly.\nPayment|L/C or bank-to-bank contract."
+   },
+   "ar": {
+    "area": "أندورا · جورجيا",
+    "title": "طلب كبريت حبيبي · أندورا · جورجيا · شهرياً 50,000–100,000 MT",
+    "summary": "المشتري|Ali Traboulsi · #1036083\nالعقد|طلب سعر للتوريد إلى جورجيا لمدة 12 شهراً بحد أقصى 100,000 MT شهرياً.\nالدفع|L/C أو عقد بين البنوك."
+   },
+   "zh": {
+    "area": "安道尔 · 格鲁吉亚",
+    "title": "求购颗粒硫磺 · 安道尔 · 格鲁吉亚 · 每月 50,000–100,000 MT",
+    "summary": "买方|Ali Traboulsi · #1036083\n合同|求购运至格鲁吉亚的12个月合同，每月最多100,000 MT，请报价。\n付款|L/C或银行间合同。"
+   },
+   "ko": {
+    "area": "안도라 · 조지아",
+    "title": "과립 유황 구매 · 안도라 · 조지아 · 월 50,000–100,000 MT",
+    "summary": "구매자|Ali Traboulsi · #1036083\n계약|조지아향 월 최대 100,000 MT, 12개월 견적 요청\n결제|L/C 또는 은행 간 계약"
+   }
+  }
+ },
+ {
+  "id": 1013,
+  "source": "go4WorldBusiness",
+  "title": "과립 유황 구매 · 홍콩 · 중국 · 30,000–50,000 MT · CIF",
+  "area": "홍콩 · 중국",
+  "summary": "구매자|Emeri International Sdn. Bhd · #1340008\n사양|HS 250300, 순도 99.5%, 99.95% 또는 99.98%. 선적항 SGS 검사\n조건|전 세계 공급사 대상. 중국 잔장 또는 팡청강 CIF 상세 견적 요청. 가격 협의, TT 결제",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "30,000–50,000",
+  "posted_on": "2026-12-14",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-18",
+  "keywords": "Hong Kong China Zhanjiang Fangchenggang",
+  "translations": {
+   "en": {
+    "area": "Hong Kong · China",
+    "title": "Granular sulphur wanted · Hong Kong · China · 30,000–50,000 MT · CIF",
+    "summary": "Buyer|Emeri International Sdn. Bhd · #1340008\nGrade|HS 250300, purity 99.5%, 99.95% or 99.98%. SGS at loading port.\nTerms|Worldwide suppliers. Quote full CIF terms for Zhanjiang or Fangchenggang, China. Negotiable price, TT."
+   },
+   "ar": {
+    "area": "هونغ كونغ · الصين",
+    "title": "طلب كبريت حبيبي · هونغ كونغ · الصين · 30,000–50,000 MT · CIF",
+    "summary": "المشتري|Emeri International Sdn. Bhd · #1340008\nالمواصفات|HS 250300 بنقاء 99.5% أو 99.95% أو 99.98% وفحص SGS بميناء الشحن.\nالشروط|من جميع الدول. مطلوب عرض CIF كامل إلى تشانجيانغ أو فانغتشنغغانغ بالصين. السعر قابل للتفاوض والدفع TT."
+   },
+   "zh": {
+    "area": "香港 · 中国",
+    "title": "求购颗粒硫磺 · 香港 · 中国 · 30,000–50,000 MT · CIF",
+    "summary": "买方|Emeri International Sdn. Bhd · #1340008\n规格|HS 250300，纯度99.5%、99.95%或99.98%，装港SGS检验。\n条件|全球采购，请报中国湛江或防城港完整CIF条款。价格面议，TT。"
+   },
+   "ko": {
+    "area": "홍콩 · 중국",
+    "title": "과립 유황 구매 · 홍콩 · 중국 · 30,000–50,000 MT · CIF",
+    "summary": "구매자|Emeri International Sdn. Bhd · #1340008\n사양|HS 250300, 순도 99.5%, 99.95% 또는 99.98%. 선적항 SGS 검사\n조건|전 세계 공급사 대상. 중국 잔장 또는 팡청강 CIF 상세 견적 요청. 가격 협의, TT 결제"
+   }
+  }
+ },
+ {
+  "id": 1014,
+  "source": "EximNext",
+  "title": "과립 유황 구매 · 아랍에미리트 · 30,000 MT · CIF",
+  "area": "아랍에미리트",
+  "summary": "품질|밝은 황색, 이물질·기계적 불순물 불가. 순도 최소 99.5%, 입자 95% 이상이 2–6 mm 범위. 공개 사양 일부 잘림\n결제|UAE 도착, 항구 미기재. LC, 상세 설명에는 취소 불능으로 표시",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "30,000",
+  "posted_on": "2026-12-14",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-18",
+  "keywords": "UAE",
+  "translations": {
+   "en": {
+    "area": "UAE",
+    "title": "Granular sulphur wanted · UAE · 30,000 MT · CIF",
+    "summary": "Quality|Bright yellow, free of foreign matter and mechanical impurities. Minimum purity 99.5%, at least 95% of particles 2–6 mm. Public specification truncated.\nPayment|UAE, port not named. LC described as irrevocable."
+   },
+   "ar": {
+    "area": "الإمارات",
+    "title": "طلب كبريت حبيبي · الإمارات · 30,000 MT · CIF",
+    "summary": "الجودة|أصفر زاهٍ بلا مواد غريبة أو شوائب ميكانيكية. النقاء 99.5% على الأقل و95% على الأقل من الحبيبات بين 2–6 mm. النص المنشور مبتور.\nالدفع|الإمارات بلا ميناء محدد. LC موصوف بأنه غير قابل للإلغاء."
+   },
+   "zh": {
+    "area": "阿联酋",
+    "title": "求购颗粒硫磺 · 阿联酋 · 30,000 MT · CIF",
+    "summary": "质量|亮黄色，无异物和机械杂质。纯度至少99.5%，至少95%颗粒为2–6 mm。公开规格被截断。\n付款|阿联酋，未列港口。LC，详情注明不可撤销。"
+   },
+   "ko": {
+    "area": "아랍에미리트",
+    "title": "과립 유황 구매 · 아랍에미리트 · 30,000 MT · CIF",
+    "summary": "품질|밝은 황색, 이물질·기계적 불순물 불가. 순도 최소 99.5%, 입자 95% 이상이 2–6 mm 범위. 공개 사양 일부 잘림\n결제|UAE 도착, 항구 미기재. LC, 상세 설명에는 취소 불능으로 표시"
+   }
+  }
+ },
+ {
+  "id": 1015,
+  "source": "EximNext",
+  "title": "과립 유황 구매 · 캐나다 · 20 / 40 ft FCL · CIF / FOB",
+  "area": "캐나다",
+  "summary": "구매자|Agma Global Distributor\n수량|산업용 HS 250300. 상단 20피트 컨테이너 1개, 본문은 20 또는 40피트 FCL. 톤수 미기재\n조건|목적지 원문 표기 Calagry. L/C, 송금 또는 CAD",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF / FOB",
+  "quantity": "",
+  "posted_on": "2026-12-12",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-18",
+  "keywords": "Canada Calagry",
+  "translations": {
+   "en": {
+    "area": "Canada",
+    "title": "Granular sulphur wanted · Canada · 20 / 40 ft FCL · CIF / FOB",
+    "summary": "Buyer|Agma Global Distributor\nVolume|Industrial use, HS 250300. Header lists one 20 ft container. Body mentions 20 or 40 ft FCL. No tonnage.\nTerms|Destination spelled Calagry. L/C, wire transfer or CAD."
+   },
+   "ar": {
+    "area": "كندا",
+    "title": "طلب كبريت حبيبي · كندا · 20 / 40 ft FCL · CIF / FOB",
+    "summary": "المشتري|Agma Global Distributor\nالكمية|صناعي HS 250300. العنوان حاوية واحدة 20 قدماً والنص حاوية كاملة 20 أو 40 قدماً. الوزن غير مذكور.\nالشروط|الوجهة كما وردت Calagry. الدفع L/C أو تحويل مصرفي أو CAD."
+   },
+   "zh": {
+    "area": "加拿大",
+    "title": "求购颗粒硫磺 · 加拿大 · 20 / 40 ft FCL · CIF / FOB",
+    "summary": "买方|Agma Global Distributor\n数量|工业用HS 250300，表头为1个20英尺柜，正文列20或40英尺整柜，吨数未列。\n条件|目的地原文为Calagry。L/C、电汇或CAD。"
+   },
+   "ko": {
+    "area": "캐나다",
+    "title": "과립 유황 구매 · 캐나다 · 20 / 40 ft FCL · CIF / FOB",
+    "summary": "구매자|Agma Global Distributor\n수량|산업용 HS 250300. 상단 20피트 컨테이너 1개, 본문은 20 또는 40피트 FCL. 톤수 미기재\n조건|목적지 원문 표기 Calagry. L/C, 송금 또는 CAD"
+   }
+  }
+ },
+ {
+  "id": 1016,
+  "source": "EximNext",
+  "title": "과립 유황 구매 · 중국 · 30,000 MT · CIF",
+  "area": "중국",
+  "summary": "구매자|Rui Hao Enterprise Co., Ltd.\n조건|순도 99.95%, 닝보 현물 시험 30,000 MT. 방문 계약 월 50,000 MT × 2개월. 100% 일람불 L/C\n대상|수출업체 또는 공장만, 중개인 불가. 선하증권 이력 관련 요구 문구는 원문 끝이 잘림",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "30,000",
+  "posted_on": "2026-12-12",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-18",
+  "keywords": "China Ningbo",
+  "translations": {
+   "en": {
+    "area": "China",
+    "title": "Granular sulphur wanted · China · 30,000 MT · CIF",
+    "summary": "Buyer|Rui Hao Enterprise Co., Ltd.\nTerms|99.95% purity, Ningbo spot trial 30,000 MT. Visit to sign for 50,000 MT monthly for 2 months. 100% sight L/C.\nEligibility|Exporter or factory only, no brokers. Bill of lading record requirement truncated."
+   },
+   "ar": {
+    "area": "الصين",
+    "title": "طلب كبريت حبيبي · الصين · 30,000 MT · CIF",
+    "summary": "المشتري|Rui Hao Enterprise Co., Ltd.\nالشروط|نقاء 99.95% وتجربة فورية 30,000 MT في نينغبو. زيارة لتوقيع عقد 50,000 MT شهرياً لمدة شهرين. L/C عند الاطلاع 100%.\nالمورد|مصنع أو مصدر فقط دون وسطاء. شرط سجل بوليصة الشحن مبتور."
+   },
+   "zh": {
+    "area": "中国",
+    "title": "求购颗粒硫磺 · 中国 · 30,000 MT · CIF",
+    "summary": "买方|Rui Hao Enterprise Co., Ltd.\n条件|纯度99.95%，宁波现货试单30,000 MT，需到访签约，每月50,000 MT共2个月。100%即期L/C。\n资质|仅限出口商或工厂，不接受中介。提单记录要求原文末尾被截断。"
+   },
+   "ko": {
+    "area": "중국",
+    "title": "과립 유황 구매 · 중국 · 30,000 MT · CIF",
+    "summary": "구매자|Rui Hao Enterprise Co., Ltd.\n조건|순도 99.95%, 닝보 현물 시험 30,000 MT. 방문 계약 월 50,000 MT × 2개월. 100% 일람불 L/C\n대상|수출업체 또는 공장만, 중개인 불가. 선하증권 이력 관련 요구 문구는 원문 끝이 잘림"
+   }
+  }
  }
 ]
