@@ -147,3 +147,18 @@ html body #languageList{direction:ltr}
 .publicComments time{margin-inline-start:8px}
 .publicComments>div p{white-space:pre-wrap;line-height:1.6;margin:7px 0}
 .publicComments [hidden]{display:none!important}
+#rank{overflow:auto;max-height:292px;scrollbar-width:thin;scrollbar-color:#6085a4 transparent;scrollbar-gutter:stable}
+.providers #rank button{grid-template-columns:23px minmax(0,1.65fr) minmax(22px,1fr) 24px;min-height:36px;height:auto;text-align:start;padding:5px 2px;align-items:center}
+#rank button>span:nth-child(2){overflow-wrap:anywhere;line-height:1.28}
+.isoMark,.seaMark{display:inline-flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;min-width:18px;height:15px;border-radius:3px;background:#598aca30;color:inherit}
+.seaMark{font-size:16px;color:#67c8ef}
+#pins button.dense:not(:hover):not(:focus){width:9px;height:9px;z-index:1}
+#pins button.chosen{z-index:8!important}
+.periodFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.writer .periodFields label{min-width:0;display:grid;gap:6px}
+.periodFields select{width:100%;min-width:0}
+.mapPreview{display:block;color:#5bb6bf;margin-top:4px;font-size:13px;line-height:1.4}
+.mapPreview.missing{color:#c78e28}
+.mapPreview:empty{display:none}
+#modal .top .postCopy{margin-inline-start:auto;margin-inline-end:8px;padding:7px 12px;border-radius:7px;border:1px solid #8494a878;background:#6889a614;color:inherit;font-weight:650;width:auto;height:auto;white-space:nowrap;font-size:13px}
+#modal .top .postCopy:hover,#modal .top .postCopy:focus-visible{background:#ffda26;color:#152237}

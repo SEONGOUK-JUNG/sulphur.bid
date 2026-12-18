@@ -75,8 +75,8 @@ function adapt(x){
  x.kind=product(x.kind)
  if(x.member)return x
  const details=x.edition||dictionary[x.id]
- if(details){x.amount=(x.amount||'').replace('월',words.month).replace('최소',words.min);x.summary=details.summary;x.title=details.title;x.area=details.area;x.prepared=true;return x}
- x.amount=(x.amount||'').replace('월',words.month).replace('최소',words.min)
+ if(details){x.amount=(x.amount||'').replace('월',words.month).replace('최소',vl[6]).replace('연',vl[3]).replace('최대',vl[7]);x.summary=details.summary;x.title=details.title;x.area=details.area;x.prepared=true;return x}
+ x.amount=(x.amount||'').replace('월',words.month).replace('최소',vl[6]).replace('연',vl[3]).replace('최대',vl[7])
  x.keys=[x.keys,x.title].join(' ')
  x.title=[x.kind,words.item,'—',x.area,x.amount?'· '+x.amount+' MT':''].join(' ')
  return x
@@ -89,6 +89,97 @@ document.querySelector('.langWrap').append(mobileBar)
 const barQuery=matchMedia('(max-width:740px)')
 const headerEnd=document.querySelector('header .end')
 const headerTools=[...headerEnd.querySelectorAll('.comparison,#savedButton,.postA')]
+const geoLang=['en','ko','zh','ar'],geoLabels=geoLang.map(l=>new Intl.DisplayNames([l],{type:'region'}))
+const geoNames=new Map(),geoCodes=new Map(),geoPoints=Object.create(null),geoRegions=new Set()
+const normGeo=s=>s.normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[أإآ]/g,'ا').replace(/[^\p{L}\p{N}]+/gu,' ').trim()
+function addGeo(name,pos,aliases,code){
+ geoPoints[name]=pos
+ if(code)geoCodes.set(name,code)
+ else geoRegions.add(name)
+ for(const v of [name,...aliases])if(v)geoNames.set(normGeo(v),name)
+}
+const extraGeo={US:['USA','U.S.A.','United States of America','미국'],GB:['UK','Britain','England','Great Britain','U.K.'],KR:['Korea','Republic of Korea','한국','대한민국','부산항','Busan'],CN:['PRC','China mainland','中国大陆','中國','Shanghai','Ningbo','Qingdao','Tianjin','Zhenjiang','Zhanjiang'],HK:['Hong Kong','홍콩','香港','هونغ كونغ'],MO:['Macau','Macao','마카오','澳门'],AE:['UAE','U.A.E.','Dubai','Abu Dhabi','Jebel Ali','Ruwais','아랍에미리트'],TR:['Turkey','터키','Mersin','메르신','메르신항'],IN:['Kandla','Mundra','Mumbai','Chennai','칸들라항'],OM:['Sohar','Salalah','소하르','소하르항'],QA:['Ras Laffan','라스라판'],GE:['Poti','포티','포티항','Batumi'],SA:['KSA','Saudi','Jeddah','사우디'],MA:['Jorf Lasfar','Casablanca'],IQ:['Basrah','Basra','Umm Qasr'],NL:['Rotterdam'],BE:['Antwerp'],KE:['Mombasa'],CA:['Vancouver'],VN:['Vietnam'],CZ:['Czech Republic'],ZA:['남아공'],IR:['Iran'],RU:['Russia'],ID:['Jakarta'],BR:['Santos'],PL:['Gdansk'],EG:['Alexandria port'],DZ:['Algiers'],PK:['Karachi']}
+for(const [code,[pos,...aliases]] of Object.entries(worldData[0])){
+ const name=countryNames.of(code)
+ addGeo(name,pos,[...aliases,...geoLabels.map(f=>f.of(code)),...(extraGeo[code]||[])],code)
+}
+for(const [pos,names,syn] of worldData[1])addGeo(names[geoLang.indexOf(locale)]||names[0],pos,[...names,...syn])
+for(const code of Object.keys(worldData[0]))for(const dl of geoLabels)geoNames.set(normGeo(dl.of(code)),countryNames.of(code))
+for(const [k,code] of Object.entries(places))geoNames.set(normGeo(k),countryNames.of(code))
+const geoCache=new Map()
+function geoParse(input){
+ const raw=String(input||'').trim()
+ if(geoCache.has(raw))return geoCache.get(raw)
+ const found=new Set()
+ for(const part of raw.split(/[·/;；、|\n]+/)){
+  const s=normGeo(part)
+  if(!s)continue
+  if(geoNames.has(s)){found.add(geoNames.get(s));continue}
+  if(/^[A-Z]{2}$/.test(part.trim())&&Object.hasOwn(worldData[0],part.trim())){found.add(countryNames.of(part.trim()));continue}
+  const candidates=[]
+  for(const [key,name] of geoNames){
+   if(key.length<2||!s.includes(key))continue
+   const start=s.indexOf(key),end=start+key.length
+   if(!/[\u3400-\u9fff가-힣]/.test(key)&&((start&&s[start-1]!==' ')||(end<s.length&&s[end]!==' ')))continue
+   candidates.push({start,end,name})
+  }
+  const kept=[]
+  for(const m of candidates.sort((a,b)=>(b.end-b.start)-(a.end-a.start))){
+   if(!kept.some(v=>v.start<m.end&&m.start<v.end))kept.push(m)
+  }
+  const seas=new Set(worldData[1].slice(0,23).map(v=>v[1][geoLang.indexOf(locale)]||v[1][0]))
+  const specific=kept.some(v=>!geoRegions.has(v.name)||seas.has(v.name))
+  for(const v of kept)if(!specific||!geoRegions.has(v.name)||seas.has(v.name))found.add(v.name)
+ }
+ const names=[...found]
+ if(geoCache.size>1500)geoCache.clear()
+ geoCache.set(raw,names)
+ return names
+}
+function geoFor(x){
+ const keys=geoParse(x.raw?.area||x.storedArea||x.area)
+ return keys.length?keys:geoParse(x.area)
+}
+function geoFlag(x){
+ return '<span class="flagPair">'+geoFor(x).map(name=>{
+ const code=geoCodes.get(name)
+ if(!code)return '<span aria-hidden="true" class="seaMark">◎</span>'
+ const old=Object.values(nation).includes(code.toLowerCase())
+ return old?'<img src="/'+code.toLowerCase()+'.svg" alt="" title="'+esc(name)+'">':'<span class="isoMark" title="'+esc(name)+'">'+code+'</span>'
+ }).join('')+'</span>'
+}
+const volLabels={
+ en:['Volume period','One-time','Monthly','Annual','Quantity basis','Exact','Min.','Max.','Map','Add a country or region for the map','Countries & regions'],
+ ko:['물량 기준 기간','일회성','월','연','수량 조건','정량','최소','최대','지도 표시','지도에 표시할 국가나 지역을 함께 입력하세요','국가·지역'],
+ zh:['数量周期','单次','每月','每年','数量条件','固定','最低','最高','地图','请输入国家或地区以便在地图显示','国家和地区'],
+ ar:['فترة الكمية','مرة واحدة','شهرياً','سنوياً','حد الكمية','محددة','حد أدنى','حد أقصى','الخريطة','أضف البلد أو المنطقة لإظهار الموقع','الدول والمناطق']
+}
+const vl=volLabels[locale]||volLabels.en
+function qtyString(n,p,b,l=vl){
+ return [p?l[1+p]:'',b?l[5+b]:'',Number(n).toLocaleString('en-US')].filter(Boolean).join(' ')
+}
+function readVolume(r){
+ if(!r)return [0,0]
+ const part=r.title.split(' · ').reverse().find(v=>v.endsWith(' MT'))||''
+ for(const labels of Object.values(volLabels))for(let p=0;p<3;p++)for(let b=0;b<3;b++)
+ if(part===qtyString(r.qty,p,b,labels)+' MT')return [p,b]
+ return [0,0]
+}
+function volumeFields(row,x){
+ const fields=document.createElement('div')
+ fields.className='periodFields'
+ const sel=[0,4].map((i,j)=>{
+  const label=document.createElement('label'),s=document.createElement('select')
+  label.textContent=vl[i]
+  for(let k=0;k<3;k++)s.add(new Option(vl[i+1+k],k))
+  s.selectedIndex=readVolume(x?.raw)[j]
+  label.append(s);fields.append(label);return s
+ })
+ row.after(fields)
+ return n=>qtyString(n,+sel[0].value,+sel[1].value)
+}
+
+
 const txLabels={
  ko:['자동 번역','원문 보기','번역 보기','번역 중…','번역할 수 없어 원문을 표시합니다.','다시 시도','수집본 보기','공개한 지역과 본문은 Google 번역으로 자동 번역될 수 있습니다.'],
  en:['Auto-translated','Show original','Show translation','Translating…','Translation unavailable. Showing original.','Retry','Show collected text','Public locations and text may be translated using Google Translate.'],
@@ -173,7 +264,8 @@ function txTitle(x){
 }
 function txPrepare(x){
  if(!x.member)return x
- x.area=txPlaces.get(x.raw.area.toLowerCase())||x.raw.area
+ x.area=geoNames.get(normGeo(x.raw.area))||txPlaces.get(x.raw.area.toLowerCase())||x.raw.area
+ if(geoNames.has(normGeo(x.raw.area)))x.txArea=true
  x.title=txTitle(x)
  return x
 }
@@ -251,9 +343,7 @@ const selected=new Set()
 const nation={'오만':'om','카타르':'qa','카자흐스탄':'kz','조지아':'ge','튀르키예':'tr','이라크':'iq','쿠웨이트':'kw','아랍에미리트':'ae','인도':'in','중국':'cn','인도네시아':'id','탄자니아':'tz','케냐':'ke','남아프리카공화국':'za','영국':'gb','불가리아':'bg','페루':'pe','베네수엘라':'ve','콜롬비아':'co'}
 for(const [key,value] of Object.entries(nation)) nation[place(key)]=value
 feed.forEach(adapt)
-function flags(x){
- return '<span class="flagPair">'+x.area.split(' · ').map(a=>nation[a]?'<img src="/'+nation[a]+'.svg" alt="" title="'+esc(a)+'">':'').join('')+'</span>'
-}
+function flags(x){return geoFlag(x)}
 function reportCard(r,i){
  return '<button class="reportCard" onclick="readReport('+i+')"><span>'+esc(r.feature?'Feature · Korea':r.topic)+'<time>'+esc(r.media)+' · '+fmt(r.date)+'</time></span><strong>'+esc(r.title)+'</strong></button>'
 }
@@ -322,9 +412,9 @@ function shiftReport(step){
 }
 function renderStats(){
  const total=feed.length,n=feed.filter(r=>!r.type).length
- const list=countries.map(name=>({name,count:feed.filter(r=>r.area.split(' · ').includes(name)).length})).filter(r=>r.count).sort((a,b)=>b.count-a.count)
- $('stats').innerHTML=[['Buy',n,'','shopping-cart','choose(0)'],['Sell',total-n,'','package','choose(1)'],['Countries',list.length,'','globe-2','mapView()'],['Sources',names.length,'','layers','sources()']].map(([name,v,unit,ic,action])=>'<button class="metric" onclick="'+action+'"><span class="im">'+icon(ic)+'</span><span>'+name+'</span><b>'+v+'<em>'+unit+'</em></b></button>').join('')
- $('rank').innerHTML=list.slice(0,6).map(({name,count})=>'<button onclick="region(this.dataset.name)" data-name="'+name+'">'+flags({area:name})+'<span>'+name+'</span><i style="--ratio:'+(100*count/list[0].count)+'%"></i><b>'+count+'</b></button>').join('')
+ const list=countries.map(name=>({name,count:feed.filter(r=>geoFor(r).includes(name)).length})).filter(r=>r.count).sort((a,b)=>b.count-a.count)
+ $('stats').innerHTML=[['Buy',n,'','shopping-cart','choose(0)'],['Sell',total-n,'','package','choose(1)'],[vl[10],list.length,'','globe-2','mapView()'],['Sources',names.length,'','layers','sources()']].map(([name,v,unit,ic,action])=>'<button class="metric" onclick="'+action+'"><span class="im">'+icon(ic)+'</span><span>'+name+'</span><b>'+v+'<em>'+unit+'</em></b></button>').join('')
+ $('rank').innerHTML=list.map(({name,count})=>'<button onclick="region(this.dataset.name)" data-name="'+name+'">'+flags({area:name})+'<span>'+name+'</span><i style="--ratio:'+(100*count/list[0].count)+'%"></i><b>'+count+'</b></button>').join('')
  $('stats').insertAdjacentHTML('afterbegin','<div class="split" aria-hidden="true"><i style="width:'+(100*n/total)+'%"></i></div>')
  lucide.createIcons()
 }
@@ -389,7 +479,7 @@ let area=$('country').value,term=$('terms').value;updateBasket()
 $('savedN').textContent=saved.filter(url=>feed.some(x=>x.url===url)).length
 $('siteList').innerHTML=names.map((n,i)=>'<button onclick="filterBy('+i+')" class="sourceline">'+mark(feed.find(x=>x.source===n))+'<span>'+feed.filter(x=>x.source===n).length+'</span></button>').join('')
 let words=q.value.trim().toLowerCase().split(/\s+/)
-let subset=feed.filter(x=>(!term||x.term.includes(term))&&(!area||x.area.split(' · ').includes(area))&&(!sourceFilter||x.source===sourceFilter)&&(!kind.value||x.kind===kind.value)&&words.every(w=>[x.author||'',x.raw?.title,x.raw?.area,x.title,tons(x),String(minimum(x)),x.summary,x.term,x.area,x.source,x.keys,x.kind,'Sulphur sulphur sulfur',({'Granular':'granular','Powder':'powder','Lump':'lump'})[x.kind]||''].join(' ').toLowerCase().includes(w)))
+let subset=feed.filter(x=>(!term||x.term.includes(term))&&(!area||geoFor(x).includes(area))&&(!sourceFilter||x.source===sourceFilter)&&(!kind.value||x.kind===kind.value)&&words.every(w=>[x.author||'',x.raw?.title,x.raw?.area,x.title,tons(x),String(minimum(x)),x.summary,x.term,x.area,x.source,x.keys,x.kind,'Sulphur sulphur sulfur',({'Granular':'granular','Powder':'powder','Lump':'lump'})[x.kind]||''].join(' ').toLowerCase().includes(w)))
 let match=(x,i)=>i===-1||x.type===i||i===2&&saved.includes(x.url)
 $('tabs').innerHTML=['All',...labels.slice(0,2)].map((a,i)=>'<button aria-pressed="'+(tab===i-1)+'" onclick="tab='+(i-1)+';draw()">'+a+' <b>'+subset.filter(x=>match(x,i-1)).length+'</b></button>').join('')
 let rows=subset.filter(x=>match(x,tab))
@@ -402,7 +492,7 @@ lucide.createIcons();txRows()
 function show(title,content){
 modal.lang='en';modal.className=title==='Listing details'?'drawer':'';modal.innerHTML='<div class="flex top"><h2>'+title+'</h2><button onclick="modal.close()" aria-label="Close">'+icon('x')+'</button></div>'+content
 if(!modal.open)modal.showModal()
-modal.scrollTop=0;lucide.createIcons();txMount();mountComments()
+modal.scrollTop=0;lucide.createIcons();txMount();mountComments();postSync()
 }
 modal.onclick=e=>{let r=modal.getBoundingClientRect();if(e.target===modal&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))modal.close()}
 function detail(id){
@@ -420,9 +510,8 @@ draw()
 
 migrateBookmarks()
 ;
-const coords={'오만':[21,57],'카타르':[25,51],'카자흐스탄':[48,67],'조지아':[42,43],'튀르키예':[39,34],'이라크':[33,44],'쿠웨이트':[29,48],'아랍에미리트':[24,54],'인도':[21,78],'중국':[34,106],'인도네시아':[-4,117],'탄자니아':[-7,35],'케냐':[0,38],'남아프리카공화국':[-29,25],'영국':[54,-3],'불가리아':[43,25],'페루':[-10,-76],'베네수엘라':[7,-66],'콜롬비아':[4,-74]}
-for(const [key,value] of Object.entries(coords)){delete coords[key];coords[place(key)]=value}
-const countries=Object.keys(coords).sort((a,b)=>a.localeCompare(b,'ko'))
+const coords=geoPoints
+const countries=Object.keys(coords).sort((a,b)=>a.localeCompare(b,locale))
 const country=$('country'),canvas=$('globe'),radian=Math.PI/180
 let lon=70,lat=22,auto=!matchMedia('(prefers-reduced-motion: reduce)').matches,drag=null,inside=false,mapLabels=[],points=[],dirty=true
 function spinUI(){$('spin').innerHTML=icon(auto?'pause':'play');$('spin').ariaLabel=auto?'Pause rotation':'Resume rotation';lucide.createIcons()}
@@ -439,7 +528,7 @@ function rebuildMap(){
  const prev=country.value
  mapLabels=[];country.length=1;$('pins').replaceChildren()
  for(const name of countries){
- const count=feed.filter(x=>x.area.split(' · ').includes(name)).length
+ const count=feed.filter(x=>geoFor(x).includes(name)).length
  if(!count)continue
  country.add(new Option(name+'  ·  '+count+'',name))
  let button=document.createElement('button')
@@ -497,11 +586,12 @@ function tick(t){
  const placed=[]
  for(let m of mapLabels.slice().sort((a,b)=>Number(b.name===country.value)-Number(a.name===country.value)||b.count-a.count)){
  let [x,y,z]=proj(m.pos),b=m.button
- b.hidden=z<.13||placed.some(p=>Math.hypot(p.x-x,p.y-y)<33)
+ b.hidden=z<.13
+ const dense=placed.some(p=>Math.hypot(p.x-x,p.y-y)<25)
  if(b.hidden)continue
  b.style.left=x/6.4+'%';b.style.top=y/5.64+'%'
- let tag=placed.filter(p=>p.tag).length<3&&x>104&&x<530&&y>75&&!placed.some(p=>Math.abs(x-p.x)<205&&Math.abs(y-p.y)<93)
- b.className=(tag?'tagged ':'')+(country.value===m.name?'chosen':'')
+ let tag=!dense&&placed.filter(p=>p.tag).length<3&&x>104&&x<530&&y>75&&!placed.some(p=>Math.abs(x-p.x)<205&&Math.abs(y-p.y)<93)
+ b.className=(dense?'dense ':'')+(tag?'tagged ':'')+(country.value===m.name?'chosen':'')
  b.dataset.title=m.name+' '+m.count;placed.push({x,y,tag})
  }
 }
@@ -650,6 +740,11 @@ function mountWriter(f,x){
  title.firstChild.nodeValue=w[6]
  title.className='autoTitle'
  field('area').maxLength=65
+ const formatVolume=volumeFields(row,x)
+ const hint=document.createElement('small')
+ hint.className='mapPreview'
+ hint.setAttribute('aria-live','polite')
+ area.append(hint)
  const roleButtons=Array.from(bar.querySelectorAll('button'))
  function update(){
   const i=+field('side').value
@@ -659,8 +754,11 @@ function mountWriter(f,x){
   field('area').placeholder=w[11+i]
   const num=field('qty').valueAsNumber
   const placeText=field('area').value.trim()
+  const pins=geoParse(placeText)
+  hint.textContent=placeText?(pins.length?vl[8]+' · '+pins.join(' · '):vl[9]):''
+  hint.classList.toggle('missing',!!placeText&&!pins.length)
   const material=locale==='ko'?field('kind').value+' 유황':field('kind').value+' '+words.item
-  field('title').value=[material,placeText,Number.isInteger(num)&&num>0?num.toLocaleString('en-US')+' MT':'',field('term').value].filter(Boolean).join(' · ')
+  field('title').value=[material,placeText,Number.isInteger(num)&&num>0?formatVolume(num)+' MT':'',field('term').value].filter(Boolean).join(' · ')
   $('proof').hidden=true
  }
  roleButtons.forEach((b,i)=>b.onclick=()=>{field('side').value=String(i);update()})
@@ -681,7 +779,7 @@ function compose(id){
  mountWriter(f,x)
  f.querySelector('.notice').append(' '+txLabels[7])
  const values=()=>{const v=Object.fromEntries([...new FormData(f)].map(([k,v])=>[k,k==='body'?v:v.trim()]));v.author_name=v.author_name||writerLabels[10];return v}
- $('pre').onclick=()=>{if(!f.reportValidity())return;const v=values();$('proof').textContent=[v.title,v.author_name,labels[+v.side]+' · '+v.kind+' · '+v.area+' · '+v.qty+' MT'+(v.term?' · '+v.term:''),v.body].join('\n');$('proof').hidden=false}
+ $('pre').onclick=()=>{if(!f.reportValidity())return;const v=values();$('proof').textContent=[v.title,v.author_name,labels[+v.side]+' · '+v.kind+' · '+v.area+' · '+qtyString(v.qty,...readVolume(v))+' MT'+(v.term?' · '+v.term:''),v.body].join('\n');$('proof').hidden=false}
  f.onsubmit=async e=>{
   e.preventDefault();const v=values()
   if(!v.area||!v.qty||!v.kind||!v.title)return message('Complete all fields.')
@@ -715,7 +813,7 @@ function confirmRemoval(id){
 }
 function fromMember(r){
  const day=new Date(Date.parse(r.created_at)+32400000).toISOString().slice(0,10)
- return {id:-r.id,member:true,owner:r.author_id,author:r.author_name,raw:r,source:memberLabel,amount:r.qty.toLocaleString('en-US'),type:r.side,area:r.area,title:r.title,term:r.term,kind:r.kind,summary:r.body,keys:'Member',date:day,publishedAt:r.created_at,collected:day,url:'#member-'+r.id}
+ return {id:-r.id,member:true,owner:r.author_id,author:r.author_name,raw:r,source:memberLabel,amount:qtyString(r.qty,...readVolume(r)),type:r.side,area:r.area,title:r.title,term:r.term,kind:r.kind,summary:r.body,keys:'Member',date:day,publishedAt:r.created_at,collected:day,url:'#member-'+r.id}
 }
 function fromSource(r){
  return {edition:r.translations?.[locale],id:r.id,type:r.side,publishedAt:r.published_at,date:r.posted_on||'',relative:r.relative_label?esc(r.relative_label):'',collected:r.collected,title:r.title,summary:r.summary,area:r.area,keys:r.keywords,term:r.term,kind:r.kind,url:'#post-'+r.id,source:r.source,amount:r.quantity}
@@ -774,7 +872,7 @@ sb.auth.onAuthStateChange((event,session)=>{
  if(event==='SIGNED_OUT'&&modal.open)modal.close()
 })
 modal.addEventListener('close',()=>{pendingWrite=false})
-refreshBoard()
+refreshBoard().then(openLinkedPost)
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!modal.open)refreshBoard()})
 setInterval(()=>{if(!document.hidden&&!modal.open)refreshBoard()},300000)
 ;function openRegistration(){
@@ -826,5 +924,54 @@ function mountComments(){
  }
  load()
 }
+
+;function postText(){
+ return ({ko:['링크 복사','복사됨','거래글을 찾을 수 없습니다.','주소를 복사하세요','거래글을 불러오지 못했습니다. 새로고침해 주세요.'],en:['Copy link','Copied','Listing not found.','Copy this address','Could not load this listing. Please refresh.'],zh:['复制链接','已复制','未找到交易信息。','复制此地址','加载失败，请刷新。'],ar:['نسخ الرابط','تم النسخ','الإعلان غير موجود.','انسخ الرابط','تعذر تحميل الإعلان. يرجى التحديث.']})[locale]
+}
+function postLangLinks(key){
+ document.querySelectorAll('#languageList a').forEach(a=>{
+  const dest=new URL(a.href)
+  if(key)dest.searchParams.set('post',key)
+  else dest.searchParams.delete('post')
+  a.href=dest.href
+ })
+}
+function postClear(){
+ const u=new URL(location.href)
+ if(!u.searchParams.has('post'))return
+ u.searchParams.delete('post')
+ history.replaceState(null,'',u)
+ postLangLinks(null)
+}
+function postSync(){
+ const box=modal.querySelector('.txBox')
+ if(!box||modal.querySelector('.compareGrid')){postClear();return}
+ const id=Number(box.dataset.tx),key=id<0?'m'+(-id):String(id)
+ const url=new URL(location.href)
+ if(url.searchParams.get('post')!==key){
+  url.searchParams.set('post',key)
+  history.pushState(null,'',url)
+ }
+ postLangLinks(key)
+ const copy=document.createElement('button'),t=postText()
+ copy.type='button';copy.className='postCopy';copy.textContent=t[0];copy.setAttribute('aria-live','polite')
+ const bar=modal.querySelector('.top')
+ bar.querySelector('button').before(copy)
+ copy.onclick=async()=>{
+  const share=location.origin+'/'+locale+'/?post='+key
+  try{await navigator.clipboard.writeText(share);copy.textContent=t[1];setTimeout(()=>copy.textContent=t[0],1800)}
+  catch{window.prompt(t[3],share)}
+ }
+}
+function openLinkedPost(){
+ const key=new URL(location.href).searchParams.get('post')
+ postLangLinks(key)
+ if(key===null){if(modal.open&&modal.querySelector('.postCopy'))modal.close();return}
+ const id=/^m[1-9]\d*$/.test(key)?-Number(key.slice(1)):/^\d+$/.test(key)?Number(key):NaN
+ if(feed.some(x=>x.id===id))detail(id)
+ else show(postText()[$('boardInfo').textContent?4:2],'')
+}
+modal.addEventListener('close',()=>{if(!modal.open)postClear()})
+window.addEventListener('popstate',openLinkedPost)
 
 ;renderStats();
