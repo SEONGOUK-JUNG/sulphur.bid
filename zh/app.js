@@ -136,12 +136,15 @@ function geoParse(input){
  geoCache.set(raw,names)
  return names
 }
+const geoOther=({ko:'기타',en:'Other',ar:'أخرى',zh:'其他'})[locale]||'Other'
+for(const alias of ['기타','Other','أخرى','其他'])geoNames.set(normGeo(alias),geoOther)
 function geoFor(x){
  const keys=geoParse(x.raw?.area||x.storedArea||x.area)
- return keys.length?keys:geoParse(x.area)
+ return keys.length?keys:[geoOther]
 }
 function geoFlag(x){
  return '<span class="flagPair">'+geoFor(x).map(name=>{
+ if(name===geoOther)return '<span class="isoMark">···</span>'
  const code=geoCodes.get(name)
  if(!code)return '<span aria-hidden="true" class="seaMark">◎</span>'
  const old=Object.values(nation).includes(code.toLowerCase())
@@ -512,6 +515,7 @@ migrateBookmarks()
 ;
 const coords=geoPoints
 const countries=Object.keys(coords).sort((a,b)=>a.localeCompare(b,locale))
+countries.push(geoOther)
 const country=$('country'),canvas=$('globe'),radian=Math.PI/180
 let lon=70,lat=22,auto=!matchMedia('(prefers-reduced-motion: reduce)').matches,drag=null,inside=false,mapLabels=[],points=[],dirty=true
 function spinUI(){$('spin').innerHTML=icon(auto?'pause':'play');$('spin').ariaLabel=auto?'Pause rotation':'Resume rotation';lucide.createIcons()}
@@ -520,7 +524,7 @@ function manual(){if(auto)toggleSpin();dirty=true}
 function mapView(){$('map').scrollIntoView({block:'center'});canvas.focus({preventScroll:true})}
 function region(name){
  country.value=name;manual()
- if(name){[lat,lon]=coords[name]}else{lat=22;lon=70}
+ if(name&&coords[name]){[lat,lon]=coords[name]}else{lat=22;lon=70}
  go()
 }
 country.onchange=()=>region(country.value)
@@ -529,8 +533,9 @@ function rebuildMap(){
  mapLabels=[];country.length=1;$('pins').replaceChildren()
  for(const name of countries){
  const count=feed.filter(x=>geoFor(x).includes(name)).length
- if(!count)continue
+ if(!count&&name!==geoOther)continue
  country.add(new Option(name+'  ·  '+count+'',name))
+ if(name===geoOther)continue
  let button=document.createElement('button')
  button.title=name+' '+count+'';button.ariaLabel=button.title;button.onclick=()=>region(name)
  $('pins').appendChild(button)
@@ -646,7 +651,8 @@ const redirect=location.protocol==='https:'?'https://sulphur.bid/':localURL
 const memberLabel='SULPHUR.BID'
 let me=null, pendingWrite=false
 function setUser(user){
- me=user
+ const oldAccount=me?.id;me=user
+ if(oldAccount!==me?.id)window.dispatchEvent(new Event('sb-session'))
  document.querySelector('.joinNow').hidden=!!user
  const b=document.querySelector('header .account')
  b.ariaLabel=user?'账户':'登录'
@@ -745,6 +751,10 @@ function mountWriter(f,x){
  hint.className='mapPreview'
  hint.setAttribute('aria-live','polite')
  area.append(hint)
+ const other=document.createElement('button')
+ other.type='button';other.className='otherPlace';other.textContent=geoOther
+ area.after(other)
+ other.onclick=()=>{field('area').value=geoOther;field('area').focus();field('area').select();update()}
  const roleButtons=Array.from(bar.querySelectorAll('button'))
  function update(){
   const i=+field('side').value
@@ -755,7 +765,7 @@ function mountWriter(f,x){
   const num=field('qty').valueAsNumber
   const placeText=field('area').value.trim()
   const pins=geoParse(placeText)
-  hint.textContent=placeText?(pins.length?vl[8]+' · '+pins.join(' · '):vl[9]):''
+  hint.textContent=placeText?(pins.length?vl[8]+' · '+pins.join(' · '):geoOther+' · '+vl[9]):''
   hint.classList.toggle('missing',!!placeText&&!pins.length)
   const material=locale==='ko'?field('kind').value+' 유황':field('kind').value+' '+words.item
   field('title').value=[material,placeText,Number.isInteger(num)&&num>0?formatVolume(num)+' MT':'',field('term').value].filter(Boolean).join(' · ')
@@ -895,10 +905,18 @@ function mountComments(){
  box.innerHTML='<h3>'+t[0]+' <span></span></h3><p>'+t[1]+'</p><form><input required maxlength="40" dir="auto" placeholder="'+t[2]+'" aria-label="'+t[2]+'"><textarea dir="auto" maxlength="1200" rows="3" required placeholder="'+t[3]+'" aria-label="'+t[3]+'"></textarea><button class="gold">'+t[4]+'</button><small role="status"></small></form><div></div><button hidden class="border">'+t[8]+'</button>'
  modal.append(box)
  const form=box.querySelector('form'),nick=form.querySelector('input'),body=form.querySelector('textarea'),status=form.querySelector('small'),send=form.querySelector('button'),list=box.querySelector('div'),more=box.lastElementChild
+ const d=({ko:['댓글 삭제','이 댓글을 삭제할까요? 삭제 후에는 복구할 수 없습니다.','삭제했습니다.','삭제 권한이 없거나 이미 삭제된 댓글입니다.'],en:['Delete comment','Delete this comment permanently?','Comment deleted.','No permission or already deleted.'],zh:['删除评论','确定永久删除这条评论吗？','已删除。','没有权限或已删除。'],ar:['حذف التعليق','هل تريد حذف التعليق نهائياً؟','تم الحذف.','لا توجد صلاحية أو تم الحذف بالفعل.']})[locale]
+ const storageKey=cid=>'sb-comment-key-'+cid
+ function ownKey(cid){try{return localStorage.getItem(storageKey(cid))}catch{return null}}
  let seq=0
  async function load(offset=0){
   const request=++seq
   const {data,error,count}=await sb.from('listing_comments').select('id,nickname,body,created_at',{count:'exact'}).eq(id<0?'member_id':'collected_id',Math.abs(id)).order('id',{ascending:false}).range(offset,offset+19)
+  const allowed=new Set()
+  if(data?.length&&me){
+   const result=await sb.rpc('my_comment_ids',{post_key:id})
+   for(const cid of result.data||[])allowed.add(String(cid))
+  }
   if(request!==seq)return
   if(error){status.textContent=t[6];return}
   box.querySelector('span').textContent=count
@@ -906,6 +924,23 @@ function mountComments(){
   for(const r of data){
    const entry=document.createElement('div')
    entry.innerHTML='<strong dir="auto">'+esc(r.nickname)+'</strong> <time>'+esc(new Date(r.created_at).toLocaleString(locale,{timeZone:zone,dateStyle:'short',timeStyle:'short'}))+'</time><p dir="auto">'+esc(r.body)+'</p>'
+   if(allowed.has(String(r.id))||ownKey(r.id)){
+    const del=document.createElement('button')
+    del.className='commentDelete';del.type='button';del.textContent=d[0]
+    del.onclick=async()=>{
+     if(!window.confirm(d[1]))return
+     del.disabled=true
+     try{
+      const result=await sb.rpc('remove_listing_comment',{cid:r.id,device_key:ownKey(r.id)})
+      if(result.error)throw result.error
+      status.textContent=result.data?d[2]:d[3]
+      try{localStorage.removeItem(storageKey(r.id))}catch{}
+      if(result.data)entry.remove()
+      await load()
+     }catch{status.textContent=t[6];del.disabled=false}
+    }
+    entry.querySelector('time').after(del)
+   }
    list.append(entry)
   }
   more.hidden=offset+data.length>=count
@@ -917,11 +952,16 @@ function mountComments(){
   if(!nick.value.trim()||!body.value.trim()){(!nick.value.trim()?nick:body).focus();return}
   send.disabled=true;status.textContent='…'
   try{
-   const {error}=await sb.rpc('add_listing_comment',{post_key:id,nick:nick.value.trim(),message:body.value.trim()})
+   const secret=Array.from(crypto.getRandomValues(new Uint8Array(32)),n=>n.toString(16).padStart(2,'0')).join('')
+   const {data:cid,error}=await sb.rpc('post_removable_comment',{post_key:id,device_key:secret,nick:nick.value.trim(),message:body.value.trim()})
    if(error){status.textContent=error.message.includes('slow_down')?t[7]:t[6];return}
+   if(!me&&cid){try{localStorage.setItem(storageKey(cid),secret)}catch{}}
    body.value='';status.textContent=t[5];await load()
   }catch{status.textContent=t[6]}finally{send.disabled=false}
  }
+ const sync=()=>{if(!box.isConnected){window.removeEventListener('sb-session',sync);return}load()}
+ window.addEventListener('sb-session',sync)
+ modal.addEventListener('close',()=>window.removeEventListener('sb-session',sync),{once:true})
  load()
 }
 
