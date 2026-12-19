@@ -1898,5 +1898,423 @@
     "summary": "인도·결제|싱가포르항 CIF, L/C, HS 250300. 과립형 선호, 플레이크 허용.\n품질|선호 / 허용 순서. 원문 단위 미표기, 유황 선호 수치의 이중 소수점은 원문 표기.\n유황|99..90 / 99.50\n수분|0.10 / 0.50\n회분|0.03 / 0.10\n산도|0.003 / 0.005\n유기물|0.03 / 0.30"
    }
   }
+ },
+ {
+  "id": 1027,
+  "source": "LinkedIn",
+  "title": "사우디산 과립형 유황 20,400 MT · 인도 파라디프항",
+  "area": "사우디아라비아 · 인도",
+  "summary": "화물|연황색 과립형 유황. 인도 오디샤주 파라디프항에 운반선이 정박 중이며 IMO 번호로 확인 가능하다고 명시.\n가격·대상|USD 620/MT. 구매 능력이 있는 인도 구매자, 트레이더 및 실수요자 대상.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "20,400",
+  "posted_on": "2026-12-19",
+  "published_at": "2026-12-19T11:31:47.627Z",
+  "relative_label": null,
+  "collected": "2026-12-19",
+  "keywords": "Saudi Arabia India Paradip Odisha",
+  "translations": {
+   "en": {
+    "area": "Saudi Arabia · India",
+    "title": "Saudi granular sulphur, 20,400 MT at Paradip, India",
+    "summary": "Cargo|Light yellow granules. Seller reports the vessel is anchored at Paradip Port, Odisha, India, with its IMO number available for verification.\nPrice and buyers|USD 620/MT. Financially qualified Indian buyers, traders and end users."
+   },
+   "ar": {
+    "area": "السعودية · الهند",
+    "title": "كبريت حبيبي سعودي 20,400 طن متري في باراديب بالهند",
+    "summary": "الشحنة|حبيبات صفراء فاتحة. بحسب البائع السفينة راسية بميناء باراديب في أوديشا بالهند ورقم IMO متاح للتحقق.\nالسعر والمشترون|620 دولاراً للطن المتري للمشترين والتجار والمستهلكين النهائيين في الهند ذوي القدرة المالية."
+   },
+   "zh": {
+    "area": "沙特阿拉伯 · 印度",
+    "title": "沙特颗粒硫磺20,400公吨 · 印度帕拉迪普港",
+    "summary": "货物|浅黄色颗粒。卖方称船舶已在印度奥迪沙邦帕拉迪普港锚泊，可提供IMO编号核验。\n价格及对象|620美元/公吨，面向有购买能力的印度买家、贸易商和终端用户。"
+   },
+   "ko": {
+    "area": "사우디아라비아 · 인도",
+    "title": "사우디산 과립형 유황 20,400 MT · 인도 파라디프항",
+    "summary": "화물|연황색 과립형 유황. 인도 오디샤주 파라디프항에 운반선이 정박 중이며 IMO 번호로 확인 가능하다고 명시.\n가격·대상|USD 620/MT. 구매 능력이 있는 인도 구매자, 트레이더 및 실수요자 대상."
+   }
+  }
+ },
+ {
+  "id": 1028,
+  "source": "LinkedIn",
+  "title": "사우디 아람코산 과립형 유황 50,000 MT · 선상 물량",
+  "area": "사우디아라비아",
+  "summary": "조건|순도 99.95%, 벌크, USD 700/MT. 운반선에 적재 중인 물량으로 상호 합의 시 선박 인수 가능.\n절차|구매자 ICPO 제출 후 양측 SPA 협상·서명. 구매자 검사팀 또는 대리인이 실물과 서류 확인 가능. 판매자 POP 제시, SPA에 따라 대금 지급 후 화물 소유권 이전.\n대상|구매 능력이 확인된 실수요자·무역사·공인 대리인. 다단계 중개 제외.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "50,000",
+  "posted_on": "2026-12-19",
+  "published_at": "2026-12-19T10:01:35.621Z",
+  "relative_label": null,
+  "collected": "2026-12-19",
+  "keywords": "Saudi Arabia Aramco",
+  "translations": {
+   "en": {
+    "area": "Saudi Arabia",
+    "title": "Saudi Aramco granular sulphur, 50,000 MT on vessel",
+    "summary": "Terms|99.95% purity, bulk, USD 700/MT. Ship takeover possible by mutual agreement.\nProcess|Buyer issues ICPO. Parties negotiate and sign SPA. Buyer’s inspectors or representatives may inspect cargo and documents. Seller presents POP. Payment under SPA precedes transfer of cargo title.\nEligibility|End buyers, trading firms and authorized mandates with verified purchasing power. No broker chains."
+   },
+   "ar": {
+    "area": "السعودية",
+    "title": "كبريت حبيبي من أرامكو السعودية، 50,000 طن متري على السفينة",
+    "summary": "الشروط|نقاء 99.95%، سائب، 700 دولار للطن المتري. استلام السفينة ممكن باتفاق الطرفين.\nالخطوات|يقدم المشتري ICPO ويتفاوض الطرفان ويوقعان SPA. يحق لمفتشي المشتري أو ممثليه فحص الشحنة والمستندات. يقدم البائع إثبات المنتج POP ثم الدفع وفق SPA ونقل ملكية الشحنة.\nالمؤهلون|المشترون النهائيون والشركات التجارية والمفوضون ذوو القدرة الشرائية المثبتة دون سلاسل وسطاء."
+   },
+   "zh": {
+    "area": "沙特阿拉伯",
+    "title": "沙特阿美颗粒硫磺50,000公吨 · 船上现货",
+    "summary": "条件|纯度99.95%，散装，700美元/公吨。双方协商一致可接船。\n流程|买方出具ICPO，双方协商签署SPA。买方检验团队或代表可查货验单。卖方提供POP，按SPA付款后转移货权。\n对象|购买能力经核实的终端买家、贸易公司及授权代表，不接受多层中介。"
+   },
+   "ko": {
+    "area": "사우디아라비아",
+    "title": "사우디 아람코산 과립형 유황 50,000 MT · 선상 물량",
+    "summary": "조건|순도 99.95%, 벌크, USD 700/MT. 운반선에 적재 중인 물량으로 상호 합의 시 선박 인수 가능.\n절차|구매자 ICPO 제출 후 양측 SPA 협상·서명. 구매자 검사팀 또는 대리인이 실물과 서류 확인 가능. 판매자 POP 제시, SPA에 따라 대금 지급 후 화물 소유권 이전.\n대상|구매 능력이 확인된 실수요자·무역사·공인 대리인. 다단계 중개 제외."
+   }
+  }
+ },
+ {
+  "id": 1029,
+  "source": "LinkedIn",
+  "title": "과립형 유황 FOB 포티항 · USD 510/MT",
+  "area": "조지아",
+  "summary": "공급|EMPR EXPORTS PRIVATE LIMITED. 재고 및 배정 확인 필요. 합의 조건 충족 후 15일 이내 선적 목표(달력일).\n신청|직접 구매자·검증 가능한 수임인만 판매사 앞으로 물량, 회사 소개, 목적지를 포함한 ICPO 제출. SPA 서명과 회사 서류 교환 후 판매자가 예비 물품·재고·원산지 증빙 제공.\n은행 절차|발행은행이 합의 문안으로 MT799 사전 통지. 판매자가 최신 SGS, GU-12 예약, 실시간 재고 영상을 포함한 POP 제공. 구매자가 SWIFT MT700 DLC 발행, 확인 후 판매자가 SPA에 따라 2% 이행보증(PB) 발행.\n결제|포티항 선적 후 선적서류와 독립 검사증 제시. 일치 서류 제시 후 24시간 내 SWIFT MT103으로 계약금액 100% 지급.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "",
+  "posted_on": "2026-12-19",
+  "published_at": "2026-12-19T09:58:40.095Z",
+  "relative_label": null,
+  "collected": "2026-12-19",
+  "keywords": "Georgia Poti",
+  "translations": {
+   "en": {
+    "area": "Georgia",
+    "title": "Granular sulphur FOB Poti · USD 510/MT",
+    "summary": "Supply|EMPR EXPORTS PRIVATE LIMITED. Allocation subject to availability and confirmation. Loading targeted within 15 calendar days after agreed conditions are met.\nApplication|Direct buyers or verifiable mandates address ICPO to seller with quantity, company profile and destination. SPA and corporate document exchange precede preliminary proof of product, availability and origin.\nBanking|Issuing bank sends MT799 pre-advice with agreed wording. Seller releases POP with fresh SGS, GU-12 reservation and live stock video. Buyer issues operative SWIFT MT700 DLC. Once confirmed, seller provides 2% performance bond (PB) under SPA.\nSettlement|After loading at Poti, shipping documents and independent inspection certificate are presented. Buyer pays 100% via SWIFT MT103 within 24 hours of compliant presentation."
+   },
+   "ar": {
+    "area": "جورجيا",
+    "title": "كبريت حبيبي FOB بوتي · 510 دولارات للطن المتري",
+    "summary": "العرض|EMPR EXPORTS PRIVATE LIMITED. التخصيص رهن التوفر والتأكيد، والتحميل مستهدف خلال 15 يوماً تقويمياً من استيفاء الشروط.\nالتقديم|المشترون المباشرون والمفوضون القابلون للتحقق فقط. يوجه ICPO للبائع مع الكمية ونبذة الشركة والوجهة. بعد توقيع SPA وتبادل وثائق الشركات يقدم البائع إثباتاً أولياً للمنتج والتوفر والمنشأ.\nالبنوك|يرسل البنك المصدر إشعار MT799 بالصيغة المتفق عليها. يقدم البائع POP مع تقرير SGS حديث وحجز GU-12 وفيديو مباشر للمخزون. يصدر المشتري DLC نافذاً عبر SWIFT MT700 وبعد تأكيده يقدم البائع ضمان أداء PB بنسبة 2% وفق SPA.\nالسداد|بعد التحميل في بوتي تقدم وثائق الشحن وشهادة فحص مستقل. يسدد المشتري 100% عبر SWIFT MT103 خلال 24 ساعة من تقديم مستندات مطابقة."
+   },
+   "zh": {
+    "area": "格鲁吉亚",
+    "title": "颗粒硫磺FOB波季港 · 510美元/公吨",
+    "summary": "供应|EMPR EXPORTS PRIVATE LIMITED。配额以库存及确认为准，目标为满足约定条件后15个日历日内装船。\n申请|仅限直接买家或可核实的授权代表。向卖方提交注明数量、公司简介及目的地的ICPO。签署SPA并交换公司资料后，卖方提供初步货物、库存及原产地证明。\n银行流程|开证行按约定措辞发送MT799预通知。卖方提交含最新SGS、GU-12预订及实时库存视频的POP。买方通过SWIFT MT700开立生效的DLC，确认后卖方按SPA出具2%履约保函（PB）。\n结算|波季港装船后提交装运文件及独立检验证书。相符交单后24小时内以SWIFT MT103支付100%合同款。"
+   },
+   "ko": {
+    "area": "조지아",
+    "title": "과립형 유황 FOB 포티항 · USD 510/MT",
+    "summary": "공급|EMPR EXPORTS PRIVATE LIMITED. 재고 및 배정 확인 필요. 합의 조건 충족 후 15일 이내 선적 목표(달력일).\n신청|직접 구매자·검증 가능한 수임인만 판매사 앞으로 물량, 회사 소개, 목적지를 포함한 ICPO 제출. SPA 서명과 회사 서류 교환 후 판매자가 예비 물품·재고·원산지 증빙 제공.\n은행 절차|발행은행이 합의 문안으로 MT799 사전 통지. 판매자가 최신 SGS, GU-12 예약, 실시간 재고 영상을 포함한 POP 제공. 구매자가 SWIFT MT700 DLC 발행, 확인 후 판매자가 SPA에 따라 2% 이행보증(PB) 발행.\n결제|포티항 선적 후 선적서류와 독립 검사증 제시. 일치 서류 제시 후 24시간 내 SWIFT MT103으로 계약금액 100% 지급."
+   }
+  }
+ },
+ {
+  "id": 1030,
+  "source": "LinkedIn",
+  "title": "2027년 과립형 유황 월 50,000–500,000 MT · CIF / FOB",
+  "area": "지역 미기재",
+  "summary": "공급|Nahamima Holdings LLC Group. 2026년 12월 19~31일 예약 문의. 신규 구매자에게 Gold·VIP 회원 가격 적용.\n가격|원문 순서 기준 CIF USD 290–280/MT, FOB USD 280–270/MT. FOB에 TTT·TTV·TTO·TTM·DIP TEST PAY 병기. ICPO 전 영업 담당자에게 문의 요청. 다품목 공고의 탱크 이송 절차가 고체 유황에도 적용되는지는 불명확.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB / CIF",
+  "quantity": "월 50,000–500,000",
+  "posted_on": "2026-12-19",
+  "published_at": "2026-12-19T12:56:54.971Z",
+  "relative_label": null,
+  "collected": "2026-12-19",
+  "keywords": "Nahamima",
+  "translations": {
+   "en": {
+    "area": "Unspecified",
+    "title": "2027 granular sulphur, 50,000–500,000 MT monthly · CIF / FOB",
+    "summary": "Offer|Nahamima Holdings LLC Group. Booking enquiries 2026-12-19 to 31. Gold and VIP pricing extended to new buyers.\nPrices|As listed, CIF USD 290–280/MT and FOB USD 280–270/MT. FOB lists TTT, TTV, TTO, TTM and DIP TEST PAY. Contact sales before ICPO. Applicability of the multi-product post’s tank transfer procedures to solid sulphur is unclear."
+   },
+   "ar": {
+    "area": "غير محدد",
+    "title": "كبريت حبيبي لعام 2027، شهرياً 50,000–500,000 طن متري · CIF / FOB",
+    "summary": "العرض|Nahamima Holdings LLC Group. استفسارات الحجز من 19 إلى 31 من الشهر 12 لعام 2026. أسعار Gold وVIP للمشترين الجدد.\nالأسعار|كما وردت CIF بسعر 290–280 وFOB بسعر 280–270 دولاراً للطن المتري. ورد مع FOB ‏TTT وTTV وTTO وTTM وDIP TEST PAY. التواصل مع المبيعات قبل ICPO. انطباق إجراءات نقل الخزانات الواردة في الإعلان المتعدد المنتجات على الكبريت الصلب غير واضح."
+   },
+   "zh": {
+    "area": "未注明",
+    "title": "2027年颗粒硫磺每月50,000–500,000公吨 · CIF / FOB",
+    "summary": "供应|Nahamima Holdings LLC Group。2026年12月19日至31日接受预订咨询，新买家适用Gold及VIP价格。\n报价|按原文顺序，CIF每公吨290–280美元，FOB每公吨280–270美元。FOB列有TTT、TTV、TTO、TTM及DIP TEST PAY。出具ICPO前联系销售。该多产品公告的储罐转移流程是否适用于固体硫磺尚不明确。"
+   },
+   "ko": {
+    "area": "지역 미기재",
+    "title": "2027년 과립형 유황 월 50,000–500,000 MT · CIF / FOB",
+    "summary": "공급|Nahamima Holdings LLC Group. 2026년 12월 19~31일 예약 문의. 신규 구매자에게 Gold·VIP 회원 가격 적용.\n가격|원문 순서 기준 CIF USD 290–280/MT, FOB USD 280–270/MT. FOB에 TTT·TTV·TTO·TTM·DIP TEST PAY 병기. ICPO 전 영업 담당자에게 문의 요청. 다품목 공고의 탱크 이송 절차가 고체 유황에도 적용되는지는 불명확."
+   }
+  }
+ },
+ {
+  "id": 1031,
+  "source": "LinkedIn",
+  "title": "과립형 유황 FOB 반다르마흐샤르항 공급",
+  "area": "이란",
+  "summary": "견적|TAV PETROIL은 지역 시세보다 낮은 가격을 제시한다고 밝힘. 국제 구매자가 희망 수량과 사양을 이메일로 전달하면 개별 견적 제공.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "",
+  "posted_on": "2026-12-19",
+  "published_at": "2026-12-19T10:56:38.805Z",
+  "relative_label": null,
+  "collected": "2026-12-19",
+  "keywords": "Iran Bandar Mahshahr",
+  "translations": {
+   "en": {
+    "area": "Iran",
+    "title": "Granular sulphur FOB Bandar Mahshahr",
+    "summary": "Quotation|TAV PETROIL quotes below regional market levels according to its offer. International buyers are asked to email quantity and specifications for a tailored quote."
+   },
+   "ar": {
+    "area": "إيران",
+    "title": "كبريت حبيبي FOB ميناء بندر ماهشهر",
+    "summary": "التسعير|تعلن TAV PETROIL أسعاراً دون السوق الإقليمية وتطلب من المشترين الدوليين إرسال الكمية والمواصفات بالبريد الإلكتروني لتقديم عرض مخصص."
+   },
+   "zh": {
+    "area": "伊朗",
+    "title": "颗粒硫磺FOB马赫沙赫尔港供应",
+    "summary": "询价|TAV PETROIL称报价低于区域市价。国际买家可通过电子邮件提交数量和规格以取得定制报价。"
+   },
+   "ko": {
+    "area": "이란",
+    "title": "과립형 유황 FOB 반다르마흐샤르항 공급",
+    "summary": "견적|TAV PETROIL은 지역 시세보다 낮은 가격을 제시한다고 밝힘. 국제 구매자가 희망 수량과 사양을 이메일로 전달하면 개별 견적 제공."
+   }
+  }
+ },
+ {
+  "id": 1032,
+  "source": "EximNext",
+  "title": "캐나다 · 중국 · 비료용 과립형 유황 · 50,000 MT · CIF",
+  "area": "캐나다 · 중국",
+  "summary": "구매자 소재지|캐나다\n물량|50,000 MT\n목적지|중국\n인도·결제|CIF · L/C · HS 250300",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "50,000",
+  "posted_on": "2026-12-18",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-19",
+  "keywords": "Canada China",
+  "translations": {
+   "en": {
+    "area": "Canada · China",
+    "title": "Canada · China · Granular sulphur for fertilizer · 50,000 MT · CIF",
+    "summary": "Buyer location|Canada\nQuantity|50,000 MT\nDestination|China\nDelivery and payment|CIF · L/C · HS 250300"
+   },
+   "ar": {
+    "area": "كندا · الصين",
+    "title": "كندا · الصين · كبريت حبيبي للأسمدة · 50,000 MT · CIF",
+    "summary": "موقع المشتري|كندا\nالكمية|50,000 MT\nالوجهة|الصين\nالتسليم والدفع|CIF · L/C · HS 250300"
+   },
+   "zh": {
+    "area": "加拿大 · 中国",
+    "title": "加拿大 · 中国 · 肥料用颗粒硫磺 · 50,000 MT · CIF",
+    "summary": "买方所在地|加拿大\n数量|50,000 MT\n目的地|中国\n交付及付款|CIF · L/C · HS 250300"
+   },
+   "ko": {
+    "area": "캐나다 · 중국",
+    "title": "캐나다 · 중국 · 비료용 과립형 유황 · 50,000 MT · CIF",
+    "summary": "구매자 소재지|캐나다\n물량|50,000 MT\n목적지|중국\n인도·결제|CIF · L/C · HS 250300"
+   }
+  }
+ },
+ {
+  "id": 1033,
+  "source": "EximNext",
+  "title": "캐나다 · 중국 · 비료용 과립형 유황 · 월 50,000 MT · CIF",
+  "area": "캐나다 · 중국",
+  "summary": "구매자 소재지|캐나다\n물량|월 50,000 MT\n목적지|중국\n인도·결제|CIF · DLC · HS 250300",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "월 50,000",
+  "posted_on": "2026-12-18",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-19",
+  "keywords": "Canada China",
+  "translations": {
+   "en": {
+    "area": "Canada · China",
+    "title": "Canada · China · Granular sulphur for fertilizer · monthly 50,000 MT · CIF",
+    "summary": "Buyer location|Canada\nQuantity|monthly 50,000 MT\nDestination|China\nDelivery and payment|CIF · DLC · HS 250300"
+   },
+   "ar": {
+    "area": "كندا · الصين",
+    "title": "كندا · الصين · كبريت حبيبي للأسمدة · شهرياً 50,000 MT · CIF",
+    "summary": "موقع المشتري|كندا\nالكمية|شهرياً 50,000 MT\nالوجهة|الصين\nالتسليم والدفع|CIF · DLC · HS 250300"
+   },
+   "zh": {
+    "area": "加拿大 · 中国",
+    "title": "加拿大 · 中国 · 肥料用颗粒硫磺 · 每月50,000 MT · CIF",
+    "summary": "买方所在地|加拿大\n数量|每月50,000 MT\n目的地|中国\n交付及付款|CIF · DLC · HS 250300"
+   },
+   "ko": {
+    "area": "캐나다 · 중국",
+    "title": "캐나다 · 중국 · 비료용 과립형 유황 · 월 50,000 MT · CIF",
+    "summary": "구매자 소재지|캐나다\n물량|월 50,000 MT\n목적지|중국\n인도·결제|CIF · DLC · HS 250300"
+   }
+  }
+ },
+ {
+  "id": 1034,
+  "source": "EximNext",
+  "title": "튀르키예 · 산업용 과립형 유황 · 월 5,000 MT · CIF",
+  "area": "튀르키예",
+  "summary": "구매자 소재지|튀르키예\n물량|월 5,000 MT × 12개월, 총 60,000 MT\n목적지|튀르키예\n인도·결제|CIF · L/C · HS 250300",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "월 5,000",
+  "posted_on": "2026-12-18",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-19",
+  "keywords": "Turkey Turkiye",
+  "translations": {
+   "en": {
+    "area": "Türkiye",
+    "title": "Türkiye · Industrial granular sulphur · monthly 5,000 MT · CIF",
+    "summary": "Buyer location|Türkiye\nQuantity|monthly 5,000 MT × 12 months, total 60,000 MT\nDestination|Türkiye\nDelivery and payment|CIF · L/C · HS 250300"
+   },
+   "ar": {
+    "area": "تركيا",
+    "title": "تركيا · كبريت حبيبي صناعي · شهرياً 5,000 MT · CIF",
+    "summary": "موقع المشتري|تركيا\nالكمية|شهرياً 5,000 MT × 12 شهراً، الإجمالي 60,000 MT\nالوجهة|تركيا\nالتسليم والدفع|CIF · L/C · HS 250300"
+   },
+   "zh": {
+    "area": "土耳其",
+    "title": "土耳其 · 工业用颗粒硫磺 · 每月5,000 MT · CIF",
+    "summary": "买方所在地|土耳其\n数量|每月5,000 MT × 12个月，共60,000 MT\n目的地|土耳其\n交付及付款|CIF · L/C · HS 250300"
+   },
+   "ko": {
+    "area": "튀르키예",
+    "title": "튀르키예 · 산업용 과립형 유황 · 월 5,000 MT · CIF",
+    "summary": "구매자 소재지|튀르키예\n물량|월 5,000 MT × 12개월, 총 60,000 MT\n목적지|튀르키예\n인도·결제|CIF · L/C · HS 250300"
+   }
+  }
+ },
+ {
+  "id": 1035,
+  "source": "EximNext",
+  "title": "말레이시아 · 아시아 · 유럽 · 비료용 과립형 유황 · 2,000 MT · FOB",
+  "area": "말레이시아 · 아시아 · 유럽",
+  "summary": "구매자 소재지|말레이시아\n물량|2,000 MT\n목적지|아시아·유럽·ASWP(원문 표기)\n인도·결제|FOB · L/C · HS 250300",
+  "side": 0,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "2,000",
+  "posted_on": "2026-12-18",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-19",
+  "keywords": "Malaysia Asia Europe ASWP",
+  "translations": {
+   "en": {
+    "area": "Malaysia · Asia · Europe",
+    "title": "Malaysia · Asia · Europe · Granular sulphur for fertilizer · 2,000 MT · FOB",
+    "summary": "Buyer location|Malaysia\nQuantity|2,000 MT\nDestination|Asia, Europe, ASWP as listed\nDelivery and payment|FOB · L/C · HS 250300"
+   },
+   "ar": {
+    "area": "ماليزيا · آسيا · أوروبا",
+    "title": "ماليزيا · آسيا · أوروبا · كبريت حبيبي للأسمدة · 2,000 MT · FOB",
+    "summary": "موقع المشتري|ماليزيا\nالكمية|2,000 MT\nالوجهة|آسيا وأوروبا وASWP كما ورد\nالتسليم والدفع|FOB · L/C · HS 250300"
+   },
+   "zh": {
+    "area": "马来西亚 · 亚洲 · 欧洲",
+    "title": "马来西亚 · 亚洲 · 欧洲 · 肥料用颗粒硫磺 · 2,000 MT · FOB",
+    "summary": "买方所在地|马来西亚\n数量|2,000 MT\n目的地|亚洲、欧洲、ASWP（原文）\n交付及付款|FOB · L/C · HS 250300"
+   },
+   "ko": {
+    "area": "말레이시아 · 아시아 · 유럽",
+    "title": "말레이시아 · 아시아 · 유럽 · 비료용 과립형 유황 · 2,000 MT · FOB",
+    "summary": "구매자 소재지|말레이시아\n물량|2,000 MT\n목적지|아시아·유럽·ASWP(원문 표기)\n인도·결제|FOB · L/C · HS 250300"
+   }
+  }
+ },
+ {
+  "id": 1036,
+  "source": "EximNext",
+  "title": "요르단 · 이집트 · 비료용 과립형 유황 · 50,000톤 · CIF",
+  "area": "요르단 · 이집트",
+  "summary": "구매자 소재지|요르단\n물량|50,000톤\n목적지|이집트 알렉산드리아항, 순도 99.95%\n인도·결제|CIF · L/C · HS 250300",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "50,000",
+  "posted_on": "2026-12-18",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-19",
+  "keywords": "Jordan Egypt Alexandria",
+  "translations": {
+   "en": {
+    "area": "Jordan · Egypt",
+    "title": "Jordan · Egypt · Granular sulphur for fertilizer · 50,000 tons · CIF",
+    "summary": "Buyer location|Jordan\nQuantity|50,000 tons\nDestination|Alexandria, Egypt, purity 99.95%\nDelivery and payment|CIF · L/C · HS 250300"
+   },
+   "ar": {
+    "area": "الأردن · مصر",
+    "title": "الأردن · مصر · كبريت حبيبي للأسمدة · 50,000 طن · CIF",
+    "summary": "موقع المشتري|الأردن\nالكمية|50,000 طن\nالوجهة|الإسكندرية بمصر، النقاء 99.95%\nالتسليم والدفع|CIF · L/C · HS 250300"
+   },
+   "zh": {
+    "area": "约旦 · 埃及",
+    "title": "约旦 · 埃及 · 肥料用颗粒硫磺 · 50,000吨 · CIF",
+    "summary": "买方所在地|约旦\n数量|50,000吨\n目的地|埃及亚历山大港，纯度99.95%\n交付及付款|CIF · L/C · HS 250300"
+   },
+   "ko": {
+    "area": "요르단 · 이집트",
+    "title": "요르단 · 이집트 · 비료용 과립형 유황 · 50,000톤 · CIF",
+    "summary": "구매자 소재지|요르단\n물량|50,000톤\n목적지|이집트 알렉산드리아항, 순도 99.95%\n인도·결제|CIF · L/C · HS 250300"
+   }
+  }
+ },
+ {
+  "id": 1037,
+  "source": "EximNext",
+  "title": "아랍에미리트 · 비료용 과립형 유황 · 10,000 MT · CIF",
+  "area": "아랍에미리트",
+  "summary": "구매자 소재지|아랍에미리트\n물량|10,000 MT\n목적지|원문에 Sukhna Port, United Arab Emirates로 표기, 항구와 국가 조합 미확인\n인도·결제|CIF · L/C · HS 250300",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "10,000",
+  "posted_on": "2026-12-18",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-19",
+  "keywords": "UAE Sukhna",
+  "translations": {
+   "en": {
+    "area": "United Arab Emirates",
+    "title": "United Arab Emirates · Granular sulphur for fertilizer · 10,000 MT · CIF",
+    "summary": "Buyer location|United Arab Emirates\nQuantity|10,000 MT\nDestination|Listed as Sukhna Port, United Arab Emirates. Port and country pairing unconfirmed\nDelivery and payment|CIF · L/C · HS 250300"
+   },
+   "ar": {
+    "area": "الإمارات العربية المتحدة",
+    "title": "الإمارات العربية المتحدة · كبريت حبيبي للأسمدة · 10,000 MT · CIF",
+    "summary": "موقع المشتري|الإمارات العربية المتحدة\nالكمية|10,000 MT\nالوجهة|ورد Sukhna Port, United Arab Emirates ولم يتأكد تطابق الميناء والدولة\nالتسليم والدفع|CIF · L/C · HS 250300"
+   },
+   "zh": {
+    "area": "阿联酋",
+    "title": "阿联酋 · 肥料用颗粒硫磺 · 10,000 MT · CIF",
+    "summary": "买方所在地|阿联酋\n数量|10,000 MT\n目的地|原文为Sukhna Port, United Arab Emirates，港口与国家对应关系未核实\n交付及付款|CIF · L/C · HS 250300"
+   },
+   "ko": {
+    "area": "아랍에미리트",
+    "title": "아랍에미리트 · 비료용 과립형 유황 · 10,000 MT · CIF",
+    "summary": "구매자 소재지|아랍에미리트\n물량|10,000 MT\n목적지|원문에 Sukhna Port, United Arab Emirates로 표기, 항구와 국가 조합 미확인\n인도·결제|CIF · L/C · HS 250300"
+   }
+  }
  }
 ]
