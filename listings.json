@@ -2316,5 +2316,119 @@
     "summary": "구매자 소재지|아랍에미리트\n물량|10,000 MT\n목적지|원문에 Sukhna Port, United Arab Emirates로 표기, 항구와 국가 조합 미확인\n인도·결제|CIF · L/C · HS 250300"
    }
   }
+ },
+ {
+  "id": 1038,
+  "source": "LinkedIn",
+  "title": "과립형 유황 CFR 오만 · USD 445/MT",
+  "area": "오만",
+  "summary": "공급|EXPORT PORT, 점보백 포장. 사양서·COA·추가 거래 조건은 요청 시 제공.\n결제|30% 선지급, 70% 인도 시 지급. 아랍에미리트 환전업체를 통해 정산.",
+  "side": 1,
+  "kind": "과립",
+  "term": "CFR",
+  "quantity": "",
+  "posted_on": "2026-12-20",
+  "published_at": "2026-12-19T22:11:49.276Z",
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "Oman Export Port",
+  "translations": {
+   "en": {
+    "area": "Oman",
+    "title": "Granular sulphur CFR Oman · USD 445/MT",
+    "summary": "Offer|EXPORT PORT, jumbo bags. Specifications, COA and further terms on request.\nPayment|30% advance and 70% on delivery, settled through a UAE exchange house."
+   },
+   "ar": {
+    "area": "عُمان",
+    "title": "كبريت حبيبي CFR عُمان · 445 دولاراً للطن المتري",
+    "summary": "العرض|EXPORT PORT، أكياس جامبو. المواصفات وشهادة التحليل COA والشروط الإضافية عند الطلب.\nالسداد|30% مقدماً و70% عند التسليم عبر شركة صرافة في الإمارات."
+   },
+   "zh": {
+    "area": "阿曼",
+    "title": "颗粒硫磺 CFR 阿曼 · 445美元/公吨",
+    "summary": "供应|EXPORT PORT，大袋包装。可按要求提供规格、COA及其他交易条件。\n付款|预付30%，交货时付70%，通过阿联酋兑换机构结算。"
+   },
+   "ko": {
+    "area": "오만",
+    "title": "과립형 유황 CFR 오만 · USD 445/MT",
+    "summary": "공급|EXPORT PORT, 점보백 포장. 사양서·COA·추가 거래 조건은 요청 시 제공.\n결제|30% 선지급, 70% 인도 시 지급. 아랍에미리트 환전업체를 통해 정산."
+   }
+  }
+ },
+ {
+  "id": 1039,
+  "source": "LinkedIn",
+  "title": "순도 99.95% 과립형 유황 · 선박 인수 가능",
+  "area": "지역 미기재",
+  "summary": "판매자 안내|TETE GENERAL TRADING-TGT는 구매자의 선박 인수가 가능하다고 명시.\n절차|LOI → SPA → 자금증명 POF(MT799 또는 BG). 중개인 커미션 USD 5, 산정 단위 미기재.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "",
+  "posted_on": "2026-12-20",
+  "published_at": "2026-12-19T15:43:53.035Z",
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "TETE GENERAL TRADING",
+  "translations": {
+   "en": {
+    "area": "Unspecified",
+    "title": "99.95% granular sulphur · vessel takeover possible",
+    "summary": "Offer|TETE GENERAL TRADING-TGT says the buyer may take over the vessel.\nProcedure|LOI → SPA → proof of funds (POF via MT799 or BG). Broker commission USD 5, unit unspecified."
+   },
+   "ar": {
+    "area": "غير محدد",
+    "title": "كبريت حبيبي بنقاء 99.95% مع إمكانية استلام السفينة",
+    "summary": "العرض|تذكر TETE GENERAL TRADING-TGT أن المشتري يستطيع استلام السفينة.\nالإجراءات|خطاب LOI ثم SPA ثم إثبات الأموال POF عبر MT799 أو BG. عمولة الوسطاء 5 دولارات دون تحديد وحدة الاحتساب."
+   },
+   "zh": {
+    "area": "未注明",
+    "title": "纯度99.95%颗粒硫磺 · 可接船",
+    "summary": "供应|TETE GENERAL TRADING-TGT 表示买方可接船。\n流程|LOI → SPA → 资金证明POF（MT799或BG）。中介佣金5美元，未说明计费单位。"
+   },
+   "ko": {
+    "area": "지역 미기재",
+    "title": "순도 99.95% 과립형 유황 · 선박 인수 가능",
+    "summary": "판매자 안내|TETE GENERAL TRADING-TGT는 구매자의 선박 인수가 가능하다고 명시.\n절차|LOI → SPA → 자금증명 POF(MT799 또는 BG). 중개인 커미션 USD 5, 산정 단위 미기재."
+   }
+  }
+ },
+ {
+  "id": 1040,
+  "source": "LinkedIn",
+  "title": "오만 창고 과립형 유황 100,000 MT 공급",
+  "area": "오만",
+  "summary": "재고|Geetanjali Enterprises가 오만 창고 보유분으로 제시.\n거래 조건|선착순, 가격 협상 가능. 계약 및 최종 합의 조건이며 목표 가격·희망 물량·일정 제시 요청.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "100,000",
+  "posted_on": "2026-12-20",
+  "published_at": "2026-12-19T15:18:17.951Z",
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "Oman Geetanjali Enterprises",
+  "translations": {
+   "en": {
+    "area": "Oman",
+    "title": "100,000 MT granular sulphur from an Oman warehouse",
+    "summary": "Stock|Geetanjali Enterprises reports stock in an Oman warehouse.\nTerms|First come, first served. Price negotiable, subject to contract and final agreement. Buyers are asked for target price, volume and timeline."
+   },
+   "ar": {
+    "area": "عُمان",
+    "title": "عرض 100,000 طن متري من الكبريت الحبيبي من مستودع في عُمان",
+    "summary": "المخزون|تعلن Geetanjali Enterprises توفر البضاعة في مستودع بعُمان.\nالشروط|الأولوية حسب أسبقية الطلب والسعر قابل للتفاوض ورهن العقد والاتفاق النهائي. يطلب تحديد السعر المستهدف والكمية والجدول الزمني."
+   },
+   "zh": {
+    "area": "阿曼",
+    "title": "阿曼仓库供应100,000公吨颗粒硫磺",
+    "summary": "库存|Geetanjali Enterprises称货物存于阿曼仓库。\n条件|先到先得，价格可议，以合同和最终协议为准。请提供目标价、数量及时间安排。"
+   },
+   "ko": {
+    "area": "오만",
+    "title": "오만 창고 과립형 유황 100,000 MT 공급",
+    "summary": "재고|Geetanjali Enterprises가 오만 창고 보유분으로 제시.\n거래 조건|선착순, 가격 협상 가능. 계약 및 최종 합의 조건이며 목표 가격·희망 물량·일정 제시 요청."
+   }
+  }
  }
 ]
