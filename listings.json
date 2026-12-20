@@ -2430,5 +2430,119 @@
     "summary": "재고|Geetanjali Enterprises가 오만 창고 보유분으로 제시.\n거래 조건|선착순, 가격 협상 가능. 계약 및 최종 합의 조건이며 목표 가격·희망 물량·일정 제시 요청."
    }
   }
+ },
+ {
+  "id": 1041,
+  "source": "LinkedIn",
+  "title": "이란산 과립형 유황 수출 공급 · 대량·장기 계약 문의",
+  "area": "이란",
+  "summary": "공급 조건|해외 구매자, 수입사 및 무역사 대상. 제품 사양, 가격, 대량 주문 및 장기 공급 조건은 직접 문의. 구체적인 수량과 선적항은 미기재.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "",
+  "posted_on": "2026-12-19",
+  "published_at": "2026-12-18T19:57:37.564Z",
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "Iran",
+  "translations": {
+   "en": {
+    "area": "Iran",
+    "title": "Iranian granular sulphur for export · bulk and long-term supply",
+    "summary": "Terms|International buyers, importers and traders can request specifications, pricing, bulk orders and long-term supply terms directly. No volume or loading port specified."
+   },
+   "ar": {
+    "area": "إيران",
+    "title": "كبريت حبيبي إيراني للتصدير بكميات كبيرة وعقود طويلة الأجل",
+    "summary": "الشروط|يمكن للمشترين الدوليين والمستوردين والتجار الاستفسار مباشرة عن المواصفات والأسعار والكميات الكبيرة والتوريد طويل الأجل. لم تحدد الكمية أو ميناء التحميل."
+   },
+   "zh": {
+    "area": "伊朗",
+    "title": "伊朗颗粒硫磺出口供应 · 大宗及长期供货",
+    "summary": "条件|面向海外买家、进口商及贸易商。规格、价格、大宗订购及长期供货条件需直接询问。未注明具体数量或装运港。"
+   },
+   "ko": {
+    "area": "이란",
+    "title": "이란산 과립형 유황 수출 공급 · 대량·장기 계약 문의",
+    "summary": "공급 조건|해외 구매자, 수입사 및 무역사 대상. 제품 사양, 가격, 대량 주문 및 장기 공급 조건은 직접 문의. 구체적인 수량과 선적항은 미기재."
+   }
+  }
+ },
+ {
+  "id": 1042,
+  "source": "LinkedIn",
+  "title": "산업·농업용 과립형 유황 USD 460/MT · CIF / FOB",
+  "area": "지역 미기재",
+  "summary": "공급|Yashkalash Exim 소속 게시자가 비료·화학 제조사, 농업체, 수입사 및 무역사에 제안. 원산지·항구·수량 미기재.\n결제|LC, DLC, SBLC 또는 에스크로. 세부 거래 조건은 별도 문의.",
+  "side": 1,
+  "kind": "과립",
+  "term": "CIF / FOB",
+  "quantity": "",
+  "posted_on": "2026-12-19",
+  "published_at": "2026-12-18T15:21:20.234Z",
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "Yashkalash Exim",
+  "translations": {
+   "en": {
+    "area": "Unspecified",
+    "title": "Industrial and agricultural granular sulphur USD 460/MT · CIF / FOB",
+    "summary": "Supply|Posted by a representative of Yashkalash Exim for fertilizer makers, agricultural businesses, chemical manufacturers, importers and traders. Origin, ports and volume unspecified.\nPayment|LC, DLC, SBLC or escrow. Further terms on request."
+   },
+   "ar": {
+    "area": "غير محدد",
+    "title": "كبريت حبيبي صناعي وزراعي بسعر 460 دولاراً للطن المتري · CIF / FOB",
+    "summary": "العرض|من ممثل Yashkalash Exim لمصانع الأسمدة والكيماويات والشركات الزراعية والمستوردين والتجار. لم يحدد المنشأ أو الموانئ أو الكمية.\nالدفع|LC أو DLC أو SBLC أو حساب ضمان. التفاصيل عند الطلب."
+   },
+   "zh": {
+    "area": "未注明",
+    "title": "工农业用颗粒硫磺460美元/公吨 · CIF / FOB",
+    "summary": "供应|Yashkalash Exim相关人员面向化肥厂、农业企业、化工厂、进口商及贸易商发布。未注明原产地、港口或数量。\n付款|LC、DLC、SBLC或第三方托管。其他条款另询。"
+   },
+   "ko": {
+    "area": "지역 미기재",
+    "title": "산업·농업용 과립형 유황 USD 460/MT · CIF / FOB",
+    "summary": "공급|Yashkalash Exim 소속 게시자가 비료·화학 제조사, 농업체, 수입사 및 무역사에 제안. 원산지·항구·수량 미기재.\n결제|LC, DLC, SBLC 또는 에스크로. 세부 거래 조건은 별도 문의."
+   }
+  }
+ },
+ {
+  "id": 1043,
+  "source": "LinkedIn",
+  "title": "오만산 과립형 유황 35,000 MT · CFR 소하르 · USD 610/MT",
+  "area": "오만",
+  "summary": "공급|Naseem Hormuz TRD LLC의 선상 벌크 화물. 최종 재고 확인 조건. 오퍼 유효기간 24시간, 연장 여부 미확인.\n검사·결제|소하르 선상 검사(IPL Sohar) 후 MT103으로 100% 결제. 선보증금 및 터미널·제삼자 수수료 선납 없음.\n품질|중량 기준 순도 99.5% 이상, 수분 0.5% 이하, 회분 0.05% 이하, 산도 0.02% 이하. 유기물 상한은 첨부표 숫자 일부가 불명확함.\n물성|벌크 밀도 1.1–1.2 g/cm³, 압괴 강도 최소 2 kg. 중량 기준 2–7 mm 최소 90%, 7 mm 초과와 2 mm 미만 각각 최대 10%.",
+  "side": 1,
+  "kind": "과립",
+  "term": "CFR",
+  "quantity": "35,000",
+  "posted_on": "2026-12-19",
+  "published_at": "2026-12-19T08:06:16.724Z",
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "Oman Sohar Naseem Hormuz",
+  "translations": {
+   "en": {
+    "area": "Oman",
+    "title": "Omani granular sulphur 35,000 MT · CFR Sohar · USD 610/MT",
+    "summary": "Supply|Naseem Hormuz TRD LLC, bulk cargo on board, subject to final availability. Offer valid for 24 hours. Extension unconfirmed.\nInspection and payment|On-board inspection at Sohar (IPL Sohar), followed by 100% MT103. No advance deposit or upfront terminal or third-party fees.\nQuality|By weight, purity at least 99.5%, moisture at most 0.5%, ash at most 0.05%, acidity at most 0.02%. Organic limit partly illegible in the attachment.\nPhysical properties|Bulk density 1.1–1.2 g/cm³, crush strength at least 2 kg. By weight, 2–7 mm at least 90%, above 7 mm and below 2 mm each at most 10%."
+   },
+   "ar": {
+    "area": "عُمان",
+    "title": "كبريت حبيبي عُماني 35,000 طن متري · CFR صحار · 610 دولارات للطن المتري",
+    "summary": "العرض|شحنة سائبة على السفينة من Naseem Hormuz TRD LLC رهناً بتأكيد التوفر. صلاحية العرض 24 ساعة ولم يتأكد التمديد.\nالفحص والدفع|فحص على السفينة في صحار (IPL Sohar) ثم دفع 100% عبر MT103. لا وديعة مسبقة ولا رسوم مقدمة للمحطة أو لأطراف ثالثة.\nالجودة|وزناً، النقاء 99.5% على الأقل، والحد الأقصى للرطوبة 0.5% والرماد 0.05% والحموضة 0.02%. حد المواد العضوية غير واضح بالكامل في المرفق.\nالخصائص|الكثافة الظاهرية 1.1–1.2 غ/سم³ ومقاومة السحق 2 كغ على الأقل. وزناً، مقاس 2–7 مم لا يقل عن 90%، وأكثر من 7 مم وأقل من 2 مم بحد أقصى 10% لكل منهما."
+   },
+   "zh": {
+    "area": "阿曼",
+    "title": "阿曼颗粒硫磺35,000公吨 · CFR苏哈尔 · 610美元/公吨",
+    "summary": "供应|Naseem Hormuz TRD LLC船上散货，以最终货源确认为准。报价有效期24小时，是否延长未经确认。\n检验及付款|在苏哈尔船上检验（IPL Sohar）后以MT103支付100%。无需预付押金、码头费或第三方费用。\n质量|按重量计，纯度至少99.5%，水分最高0.5%，灰分最高0.05%，酸度最高0.02%。附件中有机物上限部分数字不清。\n物性|堆积密度1.1–1.2 g/cm³，抗压强度至少2 kg。按重量计，2–7 mm至少90%，大于7 mm和小于2 mm各不超过10%。"
+   },
+   "ko": {
+    "area": "오만",
+    "title": "오만산 과립형 유황 35,000 MT · CFR 소하르 · USD 610/MT",
+    "summary": "공급|Naseem Hormuz TRD LLC의 선상 벌크 화물. 최종 재고 확인 조건. 오퍼 유효기간 24시간, 연장 여부 미확인.\n검사·결제|소하르 선상 검사(IPL Sohar) 후 MT103으로 100% 결제. 선보증금 및 터미널·제삼자 수수료 선납 없음.\n품질|중량 기준 순도 99.5% 이상, 수분 0.5% 이하, 회분 0.05% 이하, 산도 0.02% 이하. 유기물 상한은 첨부표 숫자 일부가 불명확함.\n물성|벌크 밀도 1.1–1.2 g/cm³, 압괴 강도 최소 2 kg. 중량 기준 2–7 mm 최소 90%, 7 mm 초과와 2 mm 미만 각각 최대 10%."
+   }
+  }
  }
 ]
