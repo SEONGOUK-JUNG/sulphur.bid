@@ -2544,5 +2544,119 @@
     "summary": "공급|Naseem Hormuz TRD LLC의 선상 벌크 화물. 최종 재고 확인 조건. 오퍼 유효기간 24시간, 연장 여부 미확인.\n검사·결제|소하르 선상 검사(IPL Sohar) 후 MT103으로 100% 결제. 선보증금 및 터미널·제삼자 수수료 선납 없음.\n품질|중량 기준 순도 99.5% 이상, 수분 0.5% 이하, 회분 0.05% 이하, 산도 0.02% 이하. 유기물 상한은 첨부표 숫자 일부가 불명확함.\n물성|벌크 밀도 1.1–1.2 g/cm³, 압괴 강도 최소 2 kg. 중량 기준 2–7 mm 최소 90%, 7 mm 초과와 2 mm 미만 각각 최대 10%."
    }
   }
+ },
+ {
+  "id": 1044,
+  "source": "LinkedIn",
+  "title": "과립형 유황 50,000 MT 현물 공급 · FOB 칭다오 또는 상하이",
+  "area": "중국",
+  "summary": "가격·품질|가격은 USD 5××/MT로만 공개. CCIC 참고 순도 99.95%. 선적항에서 SGS 또는 CCIC 독립 검사.\n절차|구매자가 ICPO와 CIS 제출, 판매자가 SPA 발행, 양측 서명 후 판매자가 POP 제공. 구매자가 독립 검사를 주선하고 선적서류 원본과 상환해 MT103 또는 TT로 결제.\n대상|최종 구매자·수입사·무역회사 직접 문의. SCO와 세부 조건은 별도 요청.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "50,000",
+  "posted_on": "2026-12-20",
+  "published_at": "2026-12-20T03:11:24.218Z",
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "China Qingdao Shanghai",
+  "translations": {
+   "en": {
+    "area": "China",
+    "title": "Spot granular sulphur 50,000 MT · FOB Qingdao or Shanghai",
+    "summary": "Price and quality|Only USD 5××/MT disclosed. Reference CCIC purity 99.95%. Independent SGS or CCIC inspection at loading port.\nProcedure|Buyer submits ICPO and CIS. Seller issues SPA and both sign. Seller provides POP. Buyer arranges independent inspection and pays by MT103 or TT against original shipping documents.\nBuyers|Direct enquiries from end buyers, importers and trading firms. SCO and details on request."
+   },
+   "ar": {
+    "area": "الصين",
+    "title": "كبريت حبيبي فوري 50,000 طن متري · FOB تشينغداو أو شنغهاي",
+    "summary": "السعر والجودة|السعر المنشور فقط 5×× دولار للطن المتري. النقاء المرجعي وفق CCIC هو 99.95%. فحص مستقل من SGS أو CCIC بميناء التحميل.\nالإجراءات|يقدم المشتري ICPO وCIS ويصدر البائع SPA ويوقع الطرفان ثم يقدم البائع POP. يرتب المشتري الفحص المستقل ويدفع عبر MT103 أو TT مقابل مستندات الشحن الأصلية.\nالمشترون|استفسارات مباشرة من المشترين النهائيين والمستوردين والشركات التجارية. SCO والتفاصيل عند الطلب."
+   },
+   "zh": {
+    "area": "中国",
+    "title": "颗粒硫磺现货50,000公吨 · FOB青岛或上海",
+    "summary": "价格与质量|仅公布5××美元/公吨。CCIC参考纯度99.95%。装运港由SGS或CCIC独立检验。\n流程|买方提交ICPO和CIS，卖方出具SPA，双方签署后卖方提供POP。买方安排独立检验，凭正本装运单据通过MT103或TT付款。\n对象|终端买家、进口商和贸易公司直接询价。SCO和详情可另索。"
+   },
+   "ko": {
+    "area": "중국",
+    "title": "과립형 유황 50,000 MT 현물 공급 · FOB 칭다오 또는 상하이",
+    "summary": "가격·품질|가격은 USD 5××/MT로만 공개. CCIC 참고 순도 99.95%. 선적항에서 SGS 또는 CCIC 독립 검사.\n절차|구매자가 ICPO와 CIS 제출, 판매자가 SPA 발행, 양측 서명 후 판매자가 POP 제공. 구매자가 독립 검사를 주선하고 선적서류 원본과 상환해 MT103 또는 TT로 결제.\n대상|최종 구매자·수입사·무역회사 직접 문의. SCO와 세부 조건은 별도 요청."
+   }
+  }
+ },
+ {
+  "id": 1045,
+  "source": "LinkedIn",
+  "title": "오만산 과립형 유황 벌크 공급 문의 · Barwako Commodities",
+  "area": "오만",
+  "summary": "공급|Barwako Commodities Limited는 해외 수입사·유통사·산업체의 대량 문의를 받음. 제품 사양, 공급 가능 여부와 견적은 별도 요청.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "",
+  "posted_on": "2026-12-20",
+  "published_at": "2026-12-20T01:31:55.768Z",
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "Oman Barwako",
+  "translations": {
+   "en": {
+    "area": "Oman",
+    "title": "Omani bulk granular sulphur · Barwako Commodities",
+    "summary": "Supply|Barwako Commodities Limited invites bulk enquiries from international importers, distributors and industrial buyers. Specifications, availability and quotation on request."
+   },
+   "ar": {
+    "area": "عُمان",
+    "title": "كبريت حبيبي عُماني سائب · Barwako Commodities",
+    "summary": "العرض|تستقبل Barwako Commodities Limited استفسارات الكميات الكبيرة من المستوردين والموزعين والمشترين الصناعيين الدوليين. المواصفات والتوفر وعرض السعر عند الطلب."
+   },
+   "zh": {
+    "area": "阿曼",
+    "title": "阿曼散装颗粒硫磺 · Barwako Commodities",
+    "summary": "供应|Barwako Commodities Limited接受海外进口商、分销商和工业买家大宗询价。规格、可供货量及报价另询。"
+   },
+   "ko": {
+    "area": "오만",
+    "title": "오만산 과립형 유황 벌크 공급 문의 · Barwako Commodities",
+    "summary": "공급|Barwako Commodities Limited는 해외 수입사·유통사·산업체의 대량 문의를 받음. 제품 사양, 공급 가능 여부와 견적은 별도 요청."
+   }
+  }
+ },
+ {
+  "id": 1046,
+  "source": "LinkedIn",
+  "title": "산업용 과립형 유황 100,000 MT 공급",
+  "area": "지역 미기재",
+  "summary": "용도·조건|비료·화학·석유 산업용 벌크 직접 공급. 세부 거래 조건은 WhatsApp으로 문의. 수치로 된 순도와 인도지는 미기재.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "100,000",
+  "posted_on": "2026-12-20",
+  "published_at": "2026-12-19T23:37:45.969Z",
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "Industrial",
+  "translations": {
+   "en": {
+    "area": "Unspecified",
+    "title": "Industrial granular sulphur supply · 100,000 MT",
+    "summary": "Uses and terms|Direct bulk supply for fertilizer, chemical and petroleum applications. Commercial details via WhatsApp. No numerical purity or delivery point specified."
+   },
+   "ar": {
+    "area": "غير محدد",
+    "title": "عرض كبريت حبيبي صناعي 100,000 طن متري",
+    "summary": "الاستخدام والشروط|توريد مباشر بكميات كبيرة لصناعات الأسمدة والكيماويات والنفط. التفاصيل التجارية عبر WhatsApp. لم تحدد نسبة النقاء أو مكان التسليم."
+   },
+   "zh": {
+    "area": "未注明",
+    "title": "工业级颗粒硫磺供应100,000公吨",
+    "summary": "用途与条件|大宗直供化肥、化工和石油行业。通过WhatsApp咨询交易细节。未注明具体纯度及交货地点。"
+   },
+   "ko": {
+    "area": "지역 미기재",
+    "title": "산업용 과립형 유황 100,000 MT 공급",
+    "summary": "용도·조건|비료·화학·석유 산업용 벌크 직접 공급. 세부 거래 조건은 WhatsApp으로 문의. 수치로 된 순도와 인도지는 미기재."
+   }
+  }
  }
 ]
