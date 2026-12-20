@@ -2658,5 +2658,233 @@
     "summary": "용도·조건|비료·화학·석유 산업용 벌크 직접 공급. 세부 거래 조건은 WhatsApp으로 문의. 수치로 된 순도와 인도지는 미기재."
    }
   }
+ },
+ {
+  "id": 1047,
+  "source": "go4WorldBusiness",
+  "title": "미국 구매자, 비료용 과립형 유황 월 50,000 MT · CIF",
+  "area": "미국 · 아랍에미리트",
+  "summary": "구매 조건|전 세계 공급사 대상 비료 생산용 벌크 구매. 가격 협의, LC 결제. HS 250300.\n도착지|상단은 미국, 본문 도착항은 UAE 내 ASWP 등으로 기재. 구체적인 항구 확인 필요.",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "월 50,000",
+  "posted_on": "2026-12-15",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "USA UAE ASWP",
+  "translations": {
+   "en": {
+    "area": "United States · United Arab Emirates",
+    "title": "US buyer seeks 50,000 MT monthly of granular sulphur for fertilizer · CIF",
+    "summary": "Terms|Bulk purchases for fertilizer production from worldwide suppliers. Negotiable price, LC payment. HS 250300.\nDestination|The header lists the US, while the port field mentions ASWP in the UAE and other locations. Specific port unconfirmed."
+   },
+   "ar": {
+    "area": "الولايات المتحدة · الإمارات",
+    "title": "مشترٍ أمريكي يطلب 50,000 طن متري شهرياً من الكبريت الحبيبي للأسمدة · CIF",
+    "summary": "الشروط|شراء سائب لإنتاج الأسمدة من موردين حول العالم. السعر قابل للتفاوض والدفع LC. الرمز HS 250300.\nالوجهة|العنوان يذكر الولايات المتحدة وحقل الميناء يذكر ASWP في الإمارات وغيرها. الميناء المحدد غير مؤكد."
+   },
+   "zh": {
+    "area": "美国 · 阿联酋",
+    "title": "美国买家每月采购50,000公吨肥料用颗粒硫磺 · CIF",
+    "summary": "条件|向全球供应商采购散装原料用于化肥生产。价格可议，LC付款。HS 250300。\n目的地|页首为美国，目的港栏列阿联酋ASWP等，具体港口待确认。"
+   },
+   "ko": {
+    "area": "미국 · 아랍에미리트",
+    "title": "미국 구매자, 비료용 과립형 유황 월 50,000 MT · CIF",
+    "summary": "구매 조건|전 세계 공급사 대상 비료 생산용 벌크 구매. 가격 협의, LC 결제. HS 250300.\n도착지|상단은 미국, 본문 도착항은 UAE 내 ASWP 등으로 기재. 구체적인 항구 확인 필요."
+   }
+  }
+ },
+ {
+  "id": 1048,
+  "source": "go4WorldBusiness",
+  "title": "홍콩향 표준 과립형 유황 50,000–100,000 MT · FOB",
+  "area": "홍콩",
+  "summary": "조건|홍콩 구매자가 아시아 공급사와 트레이더에 수출용 벌크 최선가 견적 요청. 가격 협의, LC 결제. HS 250300. 선적항 미기재.",
+  "side": 0,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "50,000–100,000",
+  "posted_on": "2026-12-15",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "Hong Kong Asia",
+  "translations": {
+   "en": {
+    "area": "Hong Kong",
+    "title": "Standard granular sulphur for Hong Kong, 50,000–100,000 MT · FOB",
+    "summary": "Terms|Hong Kong buyer requests best offers from Asian suppliers and traders for bulk export. Price negotiable, payment by LC. HS 250300. Loading port unspecified."
+   },
+   "ar": {
+    "area": "هونغ كونغ",
+    "title": "كبريت حبيبي قياسي لهونغ كونغ 50,000–100,000 طن متري · FOB",
+    "summary": "الشروط|يطلب مشترٍ من هونغ كونغ أفضل عرض للتصدير السائب من الموردين والتجار في آسيا. السعر قابل للتفاوض والدفع LC. الرمز HS 250300. ميناء التحميل غير محدد."
+   },
+   "zh": {
+    "area": "香港",
+    "title": "香港采购标准颗粒硫磺50,000–100,000公吨 · FOB",
+    "summary": "条件|香港买家向亚洲供应商和贸易商征集散装出口最优报价。价格可议，LC付款。HS 250300。未指定装货港。"
+   },
+   "ko": {
+    "area": "홍콩",
+    "title": "홍콩향 표준 과립형 유황 50,000–100,000 MT · FOB",
+    "summary": "조건|홍콩 구매자가 아시아 공급사와 트레이더에 수출용 벌크 최선가 견적 요청. 가격 협의, LC 결제. HS 250300. 선적항 미기재."
+   }
+  }
+ },
+ {
+  "id": 1049,
+  "source": "go4WorldBusiness",
+  "title": "인도 구매자, 산업용 과립형 유황 주 1,000 MT · FOB · 목적지 포티",
+  "area": "인도 · 조지아",
+  "summary": "조건|전 세계 수출사에 균일한 산업용 품질의 벌크 공급가와 선적 일정 등 요청. 가격 협의, LC 결제. HS 250300.\n항구|원문은 조지아 포티를 목적지로 표시하고 FOB를 요구함. 선적항 별도 미기재.",
+  "side": 0,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "주 1,000",
+  "posted_on": "2026-12-17",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "India Georgia Poti",
+  "translations": {
+   "en": {
+    "area": "India · Georgia",
+    "title": "Indian buyer seeks industrial granular sulphur, 1,000 MT weekly · FOB, Poti listed",
+    "summary": "Terms|Worldwide exporters asked for bulk pricing and shipping details with consistent industrial quality. Negotiable price, LC payment. HS 250300.\nPort|Poti, Georgia is listed as destination with FOB terms. No separate loading port stated."
+   },
+   "ar": {
+    "area": "الهند · جورجيا",
+    "title": "مشترٍ هندي يطلب كبريتاً حبيبياً صناعياً 1,000 طن متري أسبوعياً · FOB، بوتي",
+    "summary": "الشروط|طلب أسعار وتفاصيل الشحن السائب بجودة صناعية ثابتة من المصدرين حول العالم. السعر قابل للتفاوض والدفع LC. الرمز HS 250300.\nالميناء|وردت بوتي بجورجيا كوجهة مع شرط FOB ولم يحدد ميناء تحميل منفصل."
+   },
+   "zh": {
+    "area": "印度 · 格鲁吉亚",
+    "title": "印度买家每周采购工业级颗粒硫磺1,000公吨 · FOB，列明波季",
+    "summary": "条件|向全球出口商征集质量稳定的工业级散货报价及装运详情。价格可议，LC付款。HS 250300。\n港口|原文列格鲁吉亚波季为目的地，采用FOB，未另列装运港。"
+   },
+   "ko": {
+    "area": "인도 · 조지아",
+    "title": "인도 구매자, 산업용 과립형 유황 주 1,000 MT · FOB · 목적지 포티",
+    "summary": "조건|전 세계 수출사에 균일한 산업용 품질의 벌크 공급가와 선적 일정 등 요청. 가격 협의, LC 결제. HS 250300.\n항구|원문은 조지아 포티를 목적지로 표시하고 FOB를 요구함. 선적항 별도 미기재."
+   }
+  }
+ },
+ {
+  "id": 1050,
+  "source": "LinkedIn",
+  "title": "산업용 과립형 유황·괴상 유황 공급 · CIF / CFR",
+  "area": "아프리카 · 전 세계",
+  "summary": "사양|비료·화학·광업용 밝은 황색, 과립 2–6 mm 또는 괴상. 건조 기준 최소 순도는 원문에 99.5–99.9%로 표기. 수분 최대 0.5%, 회분 0.05%, 산도(H2SO4) 0.02%, 유기물 0.05% 이하.\n물류|1 MT 점보백(FIBC) 또는 벌크선. 아프리카 및 세계 주요 항구, 선적항 SGS 또는 Bureau Veritas 검사.\n결제|우량은행의 취소불능 DLC MT700 또는 SBLC MT760. 현금 선납 수수료 없음. SCO 별도 문의.",
+  "side": 1,
+  "kind": "과립",
+  "term": "CIF / CFR",
+  "quantity": "",
+  "posted_on": "2026-12-20",
+  "published_at": "2026-12-20T12:04:48.116Z",
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "Africa worldwide lump",
+  "translations": {
+   "en": {
+    "area": "Africa · Worldwide",
+    "title": "Industrial granular and lump sulphur · CIF / CFR",
+    "summary": "Specification|Bright yellow for fertilizers, chemicals and mining. Granules 2–6 mm or lumps. Minimum dry purity quoted as 99.5–99.9%. Maximum moisture 0.5%, ash 0.05%, acidity (H2SO4) 0.02%, organic matter 0.05%.\nLogistics|1 MT jumbo bags (FIBC) or bulk vessel. Major African and global ports. SGS or Bureau Veritas at loading.\nPayment|Irrevocable DLC MT700 or SBLC MT760 from a prime bank. No upfront cash fees. SCO on request."
+   },
+   "ar": {
+    "area": "أفريقيا · العالم",
+    "title": "كبريت صناعي حبيبي وكتل · CIF / CFR",
+    "summary": "المواصفات|أصفر ساطع للأسمدة والكيماويات والتعدين، حبيبات 2–6 مم أو كتل. الحد الأدنى للنقاء الجاف مذكور بنطاق 99.5–99.9%. الحدود القصوى للرطوبة 0.5% والرماد 0.05% والحموضة (H2SO4) 0.02% والمواد العضوية 0.05%.\nالشحن|أكياس FIBC سعة 1 طن متري أو سفينة صب للموانئ الرئيسية في أفريقيا والعالم. فحص SGS أو Bureau Veritas عند التحميل.\nالدفع|DLC MT700 غير قابل للإلغاء أو SBLC MT760 من بنك ممتاز. لا رسوم نقدية مقدمة. SCO عند الطلب."
+   },
+   "zh": {
+    "area": "非洲 · 全球",
+    "title": "工业颗粒硫磺及块状硫磺 · CIF / CFR",
+    "summary": "规格|亮黄色，供化肥、化工及采矿使用。颗粒2–6毫米或块状。原文将干基最低纯度列为99.5–99.9%。上限为水分0.5%、灰分0.05%、酸度（H2SO4）0.02%、有机物0.05%。\n物流|1公吨吨袋（FIBC）或散货船，面向非洲及全球主要港口。装运港由SGS或Bureau Veritas检验。\n付款|一流银行不可撤销DLC MT700或SBLC MT760。无预付现金手续费。SCO另询。"
+   },
+   "ko": {
+    "area": "아프리카 · 전 세계",
+    "title": "산업용 과립형 유황·괴상 유황 공급 · CIF / CFR",
+    "summary": "사양|비료·화학·광업용 밝은 황색, 과립 2–6 mm 또는 괴상. 건조 기준 최소 순도는 원문에 99.5–99.9%로 표기. 수분 최대 0.5%, 회분 0.05%, 산도(H2SO4) 0.02%, 유기물 0.05% 이하.\n물류|1 MT 점보백(FIBC) 또는 벌크선. 아프리카 및 세계 주요 항구, 선적항 SGS 또는 Bureau Veritas 검사.\n결제|우량은행의 취소불능 DLC MT700 또는 SBLC MT760. 현금 선납 수수료 없음. SCO 별도 문의."
+   }
+  }
+ },
+ {
+  "id": 1051,
+  "source": "LinkedIn",
+  "title": "과립형 유황 USD 510/MT부터 · CIF",
+  "area": "카자흐스탄 · 아제르바이잔 · 오만",
+  "summary": "결제|MT103, T/T, SBLC, DLC, USDT 열거. CIF 절차에는 도착항 품질·수량 검사 후 MT103 결제로 명시.\n절차|LOI 또는 ICPO로 협의. ICPO와 회사 소개 제출 후 SPA 서명, PPOP 제공, 선적 준비, 도착항 검사 및 지급. 정유소 방문 일정은 거래 진행 중 별도 통지.",
+  "side": 1,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "",
+  "posted_on": "2026-12-20",
+  "published_at": "2026-12-20T07:57:34.241Z",
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "Kazakhstan Azerbaijan Oman",
+  "translations": {
+   "en": {
+    "area": "Kazakhstan · Azerbaijan · Oman",
+    "title": "Granular sulphur from USD 510/MT · CIF",
+    "summary": "Payment|MT103, T/T, SBLC, DLC and USDT listed. CIF procedure specifies MT103 after quality and quantity inspection at destination.\nSteps|LOI or ICPO for discussions. ICPO and company profile, SPA signing, PPOP, shipment arrangements, destination inspection and settlement. Refinery visit arrangements to follow during the transaction."
+   },
+   "ar": {
+    "area": "كازاخستان · أذربيجان · عُمان",
+    "title": "كبريت حبيبي من 510 دولارات للطن المتري · CIF",
+    "summary": "الدفع|الخيارات المذكورة MT103 وT/T وSBLC وDLC وUSDT. تحدد إجراءات CIF دفع MT103 بعد فحص الجودة والكمية في ميناء الوصول.\nالخطوات|LOI أو ICPO للنقاش. تقديم ICPO ونبذة الشركة ثم توقيع SPA وتقديم PPOP وترتيب الشحن وفحص الوصول والسداد. ترتيبات زيارة المصفاة تعلن لاحقاً."
+   },
+   "zh": {
+    "area": "哈萨克斯坦 · 阿塞拜疆 · 阿曼",
+    "title": "颗粒硫磺每公吨510美元起 · CIF",
+    "summary": "付款|列有MT103、T/T、SBLC、DLC及USDT。CIF流程指定目的港质量及数量检验后以MT103付款。\n流程|提供LOI或ICPO洽谈。提交ICPO及公司简介，签署SPA，提供PPOP，安排装运，到港检验后付款。炼厂参观安排另行通知。"
+   },
+   "ko": {
+    "area": "카자흐스탄 · 아제르바이잔 · 오만",
+    "title": "과립형 유황 USD 510/MT부터 · CIF",
+    "summary": "결제|MT103, T/T, SBLC, DLC, USDT 열거. CIF 절차에는 도착항 품질·수량 검사 후 MT103 결제로 명시.\n절차|LOI 또는 ICPO로 협의. ICPO와 회사 소개 제출 후 SPA 서명, PPOP 제공, 선적 준비, 도착항 검사 및 지급. 정유소 방문 일정은 거래 진행 중 별도 통지."
+   }
+  }
+ },
+ {
+  "id": 1052,
+  "source": "LinkedIn",
+  "title": "이란산 과립형 유황 최소 1,000 MT · FOB / FCA",
+  "area": "이란",
+  "summary": "사양·물량|순도 최소 98.9%, 월 최대 20,000 MT 공급 가능.\n견적|비료·황산·화학 생산용. 수량과 목적지 제출 시 사양 및 견적 제공. 관련 제재 및 무역 규정 적용.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB / FCA",
+  "quantity": "최소 1,000",
+  "posted_on": "2026-12-20",
+  "published_at": "2026-12-20T12:51:46.525Z",
+  "relative_label": null,
+  "collected": "2026-12-20",
+  "keywords": "Iran",
+  "translations": {
+   "en": {
+    "area": "Iran",
+    "title": "Iranian granular sulphur, minimum 1,000 MT · FOB / FCA",
+    "summary": "Quality and volume|Minimum purity 98.9%, capacity up to 20,000 MT monthly.\nQuotation|For fertilizer, sulphuric acid and chemical production. Specify quantity and destination for specifications and pricing. Subject to applicable sanctions and trade rules."
+   },
+   "ar": {
+    "area": "إيران",
+    "title": "كبريت حبيبي إيراني بحد أدنى 1,000 طن متري · FOB / FCA",
+    "summary": "الجودة والكمية|النقاء 98.9% على الأقل والطاقة حتى 20,000 طن متري شهرياً.\nالتسعير|للأسمدة وحمض الكبريتيك والكيماويات. تحديد الكمية والوجهة للحصول على المواصفات والسعر. تخضع المعاملة للعقوبات والقواعد التجارية السارية."
+   },
+   "zh": {
+    "area": "伊朗",
+    "title": "伊朗颗粒硫磺最低1,000公吨 · FOB / FCA",
+    "summary": "质量及数量|纯度至少98.9%，月供应能力最多20,000公吨。\n报价|用于化肥、硫酸及化工生产。提供数量及目的地获取规格和报价。受适用制裁和贸易规定约束。"
+   },
+   "ko": {
+    "area": "이란",
+    "title": "이란산 과립형 유황 최소 1,000 MT · FOB / FCA",
+    "summary": "사양·물량|순도 최소 98.9%, 월 최대 20,000 MT 공급 가능.\n견적|비료·황산·화학 생산용. 수량과 목적지 제출 시 사양 및 견적 제공. 관련 제재 및 무역 규정 적용."
+   }
+  }
  }
 ]
