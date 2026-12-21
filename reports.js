@@ -2,6 +2,14 @@ const reports = [
   {
     "date": "2026-12-21",
     "topic": "China",
+    "media": "SunSirs via Sina Finance",
+    "title": "China’s sulphur benchmark edges up CNY 12.50 from Friday",
+    "body": "SunSirs put its sulphur benchmark at CNY 3,714.25 per tonne on 21 December, up from CNY 3,701.75 on 18 December. Despite the rebound, the figure remained 27.45% below the start of the month.",
+    "url": "https://finance.sina.cn/futuremarket/nyshzx/2026-12-21/detail-inkevxux7728835.d.html?cid=76594&node_id=76594&vt=4"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "China",
     "media": "FineChem.net",
     "title": "Yangtze port granular sulphur quotes fall CNY 850 in a week",
     "body": "Kaiyuan Securities put the 17 December quote at CNY 3,600 per tonne. Over the same week, the average price of 98% sulphuric acid in China fell 12.1% to CNY 903 per tonne, according to figures reported by FineChem.net.",
