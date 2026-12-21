@@ -3494,5 +3494,385 @@
     "summary": "조건|카자흐스탄산 99.95–99.98%, 매월 선적 가능. 일람불 LC.\n절차|구매자 서류부터 판매자 오퍼, 계약 서명, 물품 증빙 확인 및 신용장 발행까지 LOI + CIS + POF → FCO → SPA → MT705 → POP → MT700 → 선적."
    }
   }
+ },
+ {
+  "id": 1069,
+  "source": "Tradewheel",
+  "title": "가나 구매자, 폴란드향 과립형 유황 견적 요청",
+  "area": "가나 · 폴란드",
+  "summary": "물량|요소 46과 함께 12,500 MT 기재. 유황 단독 수량 미확인.\n견적|톤당 CIF 및 FOB 가격, 결제 조건과 납기 요청.",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF / FOB",
+  "quantity": "",
+  "posted_on": "2026-12-21",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Ghana Poland",
+  "translations": {
+   "en": {
+    "area": "Ghana · Poland",
+    "title": "Ghanaian buyer seeks granular sulphur quotes for Poland",
+    "summary": "Volume|The request lists 12,500 MT alongside urea 46. The sulphur share is unspecified.\nQuote|Provide CIF and FOB prices per tonne, payment terms and lead times."
+   },
+   "ar": {
+    "area": "غانا · بولندا",
+    "title": "مشتري من غانا يطلب عروض كبريت محبب إلى بولندا",
+    "summary": "الكمية|وردت كمية 12,500 MT مع اليوريا 46 دون تحديد حصة الكبريت.\nالعرض|أسعار CIF وFOB للطن وشروط الدفع ومهل التسليم."
+   },
+   "zh": {
+    "area": "加纳 · 波兰",
+    "title": "加纳买家询购运往波兰的颗粒硫磺",
+    "summary": "数量|询价同时列有尿素 46 和 12,500 MT，未单列硫磺数量。\n报价|请提供每吨 CIF 和 FOB 价格、付款条件及交期。"
+   },
+   "ko": {
+    "area": "가나 · 폴란드",
+    "title": "가나 구매자, 폴란드향 과립형 유황 견적 요청",
+    "summary": "물량|요소 46과 함께 12,500 MT 기재. 유황 단독 수량 미확인.\n견적|톤당 CIF 및 FOB 가격, 결제 조건과 납기 요청."
+   }
+  }
+ },
+ {
+  "id": 1070,
+  "source": "LinkedIn",
+  "title": "바투미 보세창고 과립형 유황 50,000 MT",
+  "area": "카자흐스탄 · 조지아",
+  "summary": "조건|카자흐스탄산 순도 최소 99.8%, 최초 10,000 MT. FOB 바투미 Incoterms 2020. 실사 후 최종 판매자와 직접 ICPO 및 SPA 진행. 구매자 방문 및 SGS/Intertek 독립 검사 후 양도 불가 일람불 DLC 발행. B/L 및 선적서류 상환 지급. 회사 소개와 구매 조건 요청.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "50,000",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-21T19:01:26.756Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Kazakhstan Georgia Batumi",
+  "translations": {
+   "en": {
+    "area": "Kazakhstan · Georgia",
+    "title": "50,000 MT of granular sulphur in a Batumi bonded warehouse",
+    "summary": "Terms|Kazakh origin, minimum 99.8%, initial 10,000 MT. FOB Batumi Incoterms 2020. Direct ICPO and SPA with the end seller after due diligence. Buyer visit and independent SGS/Intertek inspection before issuing a non-transferable sight DLC. Payment against B/L and shipping documents. Company profile and requirements requested."
+   },
+   "ar": {
+    "area": "كازاخستان · جورجيا",
+    "title": "كبريت محبب في مستودع جمركي بباتومي 50,000 MT",
+    "summary": "الشروط|منشأ كازاخستاني بنقاء أدنى 99.8% وشراء أولي 10,000 MT. FOB باتومي Incoterms 2020. إجراءات ICPO وSPA مباشرة مع البائع النهائي بعد التحقق. زيارة المشتري وفحص مستقل SGS/Intertek قبل إصدار DLC فوري غير قابل للتحويل. الدفع مقابل B/L ووثائق الشحن. مطلوب نبذة عن الشركة واحتياجاتها."
+   },
+   "zh": {
+    "area": "哈萨克斯坦 · 格鲁吉亚",
+    "title": "巴统保税仓颗粒硫磺 50,000 MT",
+    "summary": "条件|哈萨克斯坦产，纯度至少 99.8%，首购 10,000 MT。FOB 巴统 Incoterms 2020。尽调后直接与最终卖方办理 ICPO 和 SPA。买方到访并经 SGS/Intertek 独立检验后开立不可转让即期 DLC。凭 B/L 和装运单据付款。请提供公司简介和采购需求。"
+   },
+   "ko": {
+    "area": "카자흐스탄 · 조지아",
+    "title": "바투미 보세창고 과립형 유황 50,000 MT",
+    "summary": "조건|카자흐스탄산 순도 최소 99.8%, 최초 10,000 MT. FOB 바투미 Incoterms 2020. 실사 후 최종 판매자와 직접 ICPO 및 SPA 진행. 구매자 방문 및 SGS/Intertek 독립 검사 후 양도 불가 일람불 DLC 발행. B/L 및 선적서류 상환 지급. 회사 소개와 구매 조건 요청."
+   }
+  }
+ },
+ {
+  "id": 1071,
+  "source": "LinkedIn",
+  "title": "이라크산 과립형 유황 25,000 MT · 소하르 STS",
+  "area": "이라크 · 오만",
+  "summary": "조건|밝은 황색, 최소 99.95%. 오만 소하르 선박 간 환적. LC 또는 DLC, SGS 검사. 최종 구매자·직접 위임 대리인에게 회사명, LOI, 목표가 요청. 재고와 최종 계약에 따름.",
+  "side": 1,
+  "kind": "과립",
+  "term": "STS",
+  "quantity": "25,000",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-21T18:57:29.406Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Iraq Oman Sohar",
+  "translations": {
+   "en": {
+    "area": "Iraq · Oman",
+    "title": "Iraqi granular sulphur 25,000 MT · Sohar STS",
+    "summary": "Terms|Bright yellow, minimum 99.95%. Ship-to-ship transfer at Sohar, Oman. LC or DLC, SGS inspection. End buyers or direct mandates should provide company name, LOI and target price. Subject to availability and final contract."
+   },
+   "ar": {
+    "area": "العراق · عُمان",
+    "title": "كبريت عراقي محبب 25,000 MT · STS صحار",
+    "summary": "الشروط|أصفر فاقع بنقاء أدنى 99.95%. نقل بين السفن في صحار بعُمان. LC أو DLC وفحص SGS. مطلوب اسم الشركة وLOI والسعر المستهدف من المشترين النهائيين أو المفوضين المباشرين. رهن التوافر والعقد النهائي."
+   },
+   "zh": {
+    "area": "伊拉克 · 阿曼",
+    "title": "伊拉克颗粒硫磺 25,000 MT · 苏哈尔 STS",
+    "summary": "条件|亮黄色，纯度至少 99.95%。阿曼苏哈尔船对船过驳。LC 或 DLC，SGS 检验。终端买家或直接授权代表需提供公司名、LOI 和目标价。以可供量及最终合同为准。"
+   },
+   "ko": {
+    "area": "이라크 · 오만",
+    "title": "이라크산 과립형 유황 25,000 MT · 소하르 STS",
+    "summary": "조건|밝은 황색, 최소 99.95%. 오만 소하르 선박 간 환적. LC 또는 DLC, SGS 검사. 최종 구매자·직접 위임 대리인에게 회사명, LOI, 목표가 요청. 재고와 최종 계약에 따름."
+   }
+  }
+ },
+ {
+  "id": 1072,
+  "source": "LinkedIn",
+  "title": "카자흐스탄산 과립형 유황 구매",
+  "area": "카자흐스탄",
+  "summary": "요청|실제 공급 가능한 업체 모집. 물량과 인도 조건 미기재.",
+  "side": 0,
+  "kind": "과립",
+  "term": "",
+  "quantity": "",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-21T17:35:16.241Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Kazakhstan",
+  "translations": {
+   "en": {
+    "area": "Kazakhstan",
+    "title": "Kazakh granular sulphur wanted",
+    "summary": "Request|Seeking an actual supplier. Volume and terms unspecified."
+   },
+   "ar": {
+    "area": "كازاخستان",
+    "title": "مطلوب كبريت محبب كازاخستاني",
+    "summary": "الطلب|البحث عن مورد فعلي. لم تحدد الكمية أو شروط التسليم."
+   },
+   "zh": {
+    "area": "哈萨克斯坦",
+    "title": "求购哈萨克斯坦产颗粒硫磺",
+    "summary": "需求|寻找实际供货商，未注明数量及交货条件。"
+   },
+   "ko": {
+    "area": "카자흐스탄",
+    "title": "카자흐스탄산 과립형 유황 구매",
+    "summary": "요청|실제 공급 가능한 업체 모집. 물량과 인도 조건 미기재."
+   }
+  }
+ },
+ {
+  "id": 1073,
+  "source": "LinkedIn",
+  "title": "과립형 유황 99.95% 선박 벌크 공급",
+  "area": "전 세계",
+  "summary": "조건|AIF Trading. 월 50,000으로 표기, 단위 미기재. 비료·화학·석유화학·산업체 및 수입·유통·무역사 대상. 사양·수량·가격·인도 조건 직접 문의.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-21T16:01:26.203Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Worldwide",
+  "translations": {
+   "en": {
+    "area": "Worldwide",
+    "title": "Granular sulphur 99.95% in bulk by vessel",
+    "summary": "Terms|AIF Trading lists 50,000 monthly without a unit. Fertiliser, chemical, petrochemical and industrial buyers, importers, distributors and traders may request specifications, quantities, pricing and delivery terms directly."
+   },
+   "ar": {
+    "area": "العالم",
+    "title": "كبريت محبب 99.95% سائب بالسفن",
+    "summary": "الشروط|تذكر AIF Trading كمية شهرية 50,000 دون وحدة. لقطاعات الأسمدة والكيميائيات والبتروكيماويات والصناعة والمستوردين والموزعين والتجار. المواصفات والكميات والأسعار والتسليم بالاستفسار المباشر."
+   },
+   "zh": {
+    "area": "全球",
+    "title": "颗粒硫磺 99.95% 散装船运",
+    "summary": "条件|AIF Trading 列明每月 50,000，未注明单位。面向化肥、化工、石化、工业买家和进口商、经销商及贸易商。规格、数量、价格及交付条件直接洽询。"
+   },
+   "ko": {
+    "area": "전 세계",
+    "title": "과립형 유황 99.95% 선박 벌크 공급",
+    "summary": "조건|AIF Trading. 월 50,000으로 표기, 단위 미기재. 비료·화학·석유화학·산업체 및 수입·유통·무역사 대상. 사양·수량·가격·인도 조건 직접 문의."
+   }
+  }
+ },
+ {
+  "id": 1074,
+  "source": "LinkedIn",
+  "title": "소하르항 과립형 유황 21,100 MT",
+  "area": "오만",
+  "summary": "공급|Prime Gate Exports LLC. 적격 구매자와 위임받은 조달 담당자의 공식 문의 요청. 공급 가능량과 상업 조건 최종 확인 필요.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "21,100",
+  "posted_on": "2026-12-21",
+  "published_at": "2026-12-21T13:38:01.895Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Oman Sohar",
+  "translations": {
+   "en": {
+    "area": "Oman",
+    "title": "Sohar port granular sulphur 21,100 MT",
+    "summary": "Supply|Prime Gate Exports LLC invites formal enquiries from qualified buyers and authorised procurement representatives. Availability and commercial terms require final confirmation."
+   },
+   "ar": {
+    "area": "عُمان",
+    "title": "كبريت محبب في ميناء صحار 21,100 MT",
+    "summary": "العرض|تطلب Prime Gate Exports LLC استفسارات رسمية من المشترين المؤهلين وممثلي الشراء المفوضين. التوافر والشروط التجارية رهن التأكيد النهائي."
+   },
+   "zh": {
+    "area": "阿曼",
+    "title": "苏哈尔港颗粒硫磺 21,100 MT",
+    "summary": "供应|Prime Gate Exports LLC 接受合格买家及授权采购代表的正式询盘。可供量及商务条款待最终确认。"
+   },
+   "ko": {
+    "area": "오만",
+    "title": "소하르항 과립형 유황 21,100 MT",
+    "summary": "공급|Prime Gate Exports LLC. 적격 구매자와 위임받은 조달 담당자의 공식 문의 요청. 공급 가능량과 상업 조건 최종 확인 필요."
+   }
+  }
+ },
+ {
+  "id": 1075,
+  "source": "LinkedIn",
+  "title": "과립형 유황 50,000 MT · CIF 나바셰바",
+  "area": "투르크메니스탄 · 아프가니스탄 · 인도",
+  "summary": "조건|Spectrom Flavors. 투르크메니스탄산, 아프가니스탄 경유 인도 JNPT. 건조 기준 최소 99.8%. 최소 25,000 MT(1척). 비료·황산·화학·수입·무역사 및 조달사 장기 거래 대상. 적격 구매자에게 사양, 투르크메니스탄 SGS 서류 및 거래 조건 제공.",
+  "side": 1,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "50,000",
+  "posted_on": "2026-12-21",
+  "published_at": "2026-12-21T13:22:01.145Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Turkmenistan Afghanistan India Nhava Sheva",
+  "translations": {
+   "en": {
+    "area": "Turkmenistan · Afghanistan · India",
+    "title": "Granular sulphur 50,000 MT · CIF Nhava Sheva",
+    "summary": "Terms|Spectrom Flavors offers Turkmen material via Afghanistan to JNPT, India. Dry basis minimum 99.8%. Minimum order 25,000 MT (1 vessel). Long-term enquiries from fertiliser, sulphuric acid and chemical producers, importers, traders and procurement firms. Qualified buyers receive specifications, Turkmenistan SGS documents and commercial terms."
+   },
+   "ar": {
+    "area": "تركمانستان · أفغانستان · الهند",
+    "title": "كبريت محبب 50,000 MT · CIF نافا شيفا",
+    "summary": "الشروط|Spectrom Flavors، منشأ تركماني عبر أفغانستان إلى JNPT الهند. النقاء الجاف الأدنى 99.8%. أقل طلب 25,000 MT (1 سفينة). للتعامل طويل الأجل مع منتجي الأسمدة وحمض الكبريتيك والكيماويات والمستوردين والتجار وشركات الشراء. للمؤهلين مواصفات ووثائق SGS من تركمانستان وشروط تجارية."
+   },
+   "zh": {
+    "area": "土库曼斯坦 · 阿富汗 · 印度",
+    "title": "颗粒硫磺 50,000 MT · CIF 那瓦舍瓦",
+    "summary": "条件|Spectrom Flavors 供应土库曼斯坦货，经阿富汗至印度 JNPT。干基纯度至少 99.8%。最低订单 25,000 MT（1 船）。面向化肥、硫酸、化工企业、进口商、贸易商和采购公司长期合作。向合格买家提供规格、土库曼斯坦 SGS 文件及商务条件。"
+   },
+   "ko": {
+    "area": "투르크메니스탄 · 아프가니스탄 · 인도",
+    "title": "과립형 유황 50,000 MT · CIF 나바셰바",
+    "summary": "조건|Spectrom Flavors. 투르크메니스탄산, 아프가니스탄 경유 인도 JNPT. 건조 기준 최소 99.8%. 최소 25,000 MT(1척). 비료·황산·화학·수입·무역사 및 조달사 장기 거래 대상. 적격 구매자에게 사양, 투르크메니스탄 SGS 서류 및 거래 조건 제공."
+   }
+  }
+ },
+ {
+  "id": 1076,
+  "source": "LinkedIn",
+  "title": "과립형 유황 99.95% · FOB USD 670/MT",
+  "area": "전 세계",
+  "summary": "계약|12개월, 월 최소 30,000 MT 및 연 최소 360,000 MT. 비료 제조사·산업 수요처·무역사·수입사 대상. 구매 능력 확인 가능하고 LOI와 CIS를 제출하는 구매자만 대상.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "월 최소 30,000",
+  "posted_on": "2026-12-21",
+  "published_at": "2026-12-21T09:02:27.374Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Worldwide",
+  "translations": {
+   "en": {
+    "area": "Worldwide",
+    "title": "Granular sulphur 99.95% · FOB USD 670/MT",
+    "summary": "Contract|12 months, minimum 30,000 MT monthly and 360,000 MT annually. Fertiliser producers, industrial users, traders and importers must have verifiable buying capacity and submit LOI and CIS."
+   },
+   "ar": {
+    "area": "العالم",
+    "title": "كبريت محبب 99.95% · FOB USD 670/MT",
+    "summary": "العقد|12 شهراً بحد أدنى 30,000 MT شهرياً و360,000 MT سنوياً. يشترط على مصنعي الأسمدة والمستهلكين الصناعيين والتجار والمستوردين إثبات القدرة الشرائية وتقديم LOI وCIS."
+   },
+   "zh": {
+    "area": "全球",
+    "title": "颗粒硫磺 99.95% · FOB USD 670/MT",
+    "summary": "合同|12 个月，月购至少 30,000 MT，年购至少 360,000 MT。化肥厂、工业用户、贸易商和进口商须具备可核实的采购能力并提交 LOI 和 CIS。"
+   },
+   "ko": {
+    "area": "전 세계",
+    "title": "과립형 유황 99.95% · FOB USD 670/MT",
+    "summary": "계약|12개월, 월 최소 30,000 MT 및 연 최소 360,000 MT. 비료 제조사·산업 수요처·무역사·수입사 대상. 구매 능력 확인 가능하고 LOI와 CIS를 제출하는 구매자만 대상."
+   }
+  }
+ },
+ {
+  "id": 1077,
+  "source": "LinkedIn",
+  "title": "다헤지 과립형 유황 1,000 MT",
+  "area": "인도",
+  "summary": "조건|Satvik Chemtech. 구자라트주 다헤지 출고, INR 68,000/MT.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "1,000",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-21T19:16:16.683Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "India Gujarat Dahej",
+  "translations": {
+   "en": {
+    "area": "India",
+    "title": "Granular sulphur 1,000 MT at Dahej",
+    "summary": "Terms|Satvik Chemtech. Ex Dahej, Gujarat, INR 68,000/MT."
+   },
+   "ar": {
+    "area": "الهند",
+    "title": "كبريت محبب 1,000 MT في داهيج",
+    "summary": "الشروط|Satvik Chemtech. التسليم من داهيج بولاية غوجارات، INR 68,000/MT."
+   },
+   "zh": {
+    "area": "印度",
+    "title": "达赫杰颗粒硫磺 1,000 MT",
+    "summary": "条件|Satvik Chemtech。古吉拉特邦达赫杰提货，INR 68,000/MT。"
+   },
+   "ko": {
+    "area": "인도",
+    "title": "다헤지 과립형 유황 1,000 MT",
+    "summary": "조건|Satvik Chemtech. 구자라트주 다헤지 출고, INR 68,000/MT."
+   }
+  }
+ },
+ {
+  "id": 1078,
+  "source": "LinkedIn",
+  "title": "소하르 앞바다 과립형 유황 50,000 MT",
+  "area": "오만",
+  "summary": "공급|선박에 적재된 화물, USD 650/MT.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "50,000",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-21T19:06:24.353Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Oman Sohar",
+  "translations": {
+   "en": {
+    "area": "Oman",
+    "title": "Granular sulphur 50,000 MT off Sohar",
+    "summary": "Supply|Cargo aboard a vessel, USD 650/MT."
+   },
+   "ar": {
+    "area": "عُمان",
+    "title": "كبريت محبب 50,000 MT قبالة صحار",
+    "summary": "العرض|شحنة على متن سفينة بسعر USD 650/MT."
+   },
+   "zh": {
+    "area": "阿曼",
+    "title": "苏哈尔近海颗粒硫磺 50,000 MT",
+    "summary": "供应|货物已装船，USD 650/MT。"
+   },
+   "ko": {
+    "area": "오만",
+    "title": "소하르 앞바다 과립형 유황 50,000 MT",
+    "summary": "공급|선박에 적재된 화물, USD 650/MT."
+   }
+  }
  }
 ]
