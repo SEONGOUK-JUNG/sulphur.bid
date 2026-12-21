@@ -3228,5 +3228,81 @@
     "summary": "문의|직접 구매자 또는 정식 구매 대리인이 가용 물량, 사양 및 거래 조건을 별도 문의."
    }
   }
+ },
+ {
+  "id": 1062,
+  "source": "Tradewheel",
+  "title": "남아공 구매자, 과립형 유황 대량 구매",
+  "area": "남아프리카공화국",
+  "summary": "요청|과립형 유황 대량 공급사 모집. 요청 번호 1040631.",
+  "side": 0,
+  "kind": "과립",
+  "term": "",
+  "quantity": "",
+  "posted_on": "2026-12-21",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-21",
+  "keywords": "South Africa",
+  "translations": {
+   "en": {
+    "area": "South Africa",
+    "title": "South African buyer seeks bulk granular sulphur",
+    "summary": "Request|Seeking a supplier for bulk quantities of granular sulphur. RFQ 1040631."
+   },
+   "ar": {
+    "area": "جنوب أفريقيا",
+    "title": "مشتري من جنوب أفريقيا يطلب كميات كبيرة من الكبريت المحبب",
+    "summary": "الطلب|مطلوب مورد للكبريت المحبب بكميات كبيرة. رقم الطلب 1040631."
+   },
+   "zh": {
+    "area": "南非",
+    "title": "南非买家求购大批颗粒硫磺",
+    "summary": "需求|寻找可大批量供应颗粒硫磺的供应商。询价编号 1040631。"
+   },
+   "ko": {
+    "area": "남아프리카공화국",
+    "title": "남아공 구매자, 과립형 유황 대량 구매",
+    "summary": "요청|과립형 유황 대량 공급사 모집. 요청 번호 1040631."
+   }
+  }
+ },
+ {
+  "id": 1063,
+  "source": "go4WorldBusiness",
+  "title": "인도 구매자, 중국향 농업용 과립형 유황 · CIF",
+  "area": "인도 · 중국",
+  "summary": "물량|수량란 50,000 MT, 본문 50,000 MT 초과. HS 250300.\n조건|전 세계 공급사 대상. 중국 CIF, 가격 협의, 양도 불가 DLC.",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "50,000",
+  "posted_on": "2026-12-21",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-21",
+  "keywords": "India China",
+  "translations": {
+   "en": {
+    "area": "India · China",
+    "title": "Indian buyer seeks agricultural granular sulphur CIF China",
+    "summary": "Volume|Quantity field lists 50,000 MT. Description specifies over 50,000 MT. HS 250300.\nTerms|Worldwide suppliers. CIF China, negotiable price, non-transferable DLC."
+   },
+   "ar": {
+    "area": "الهند · الصين",
+    "title": "مشتري هندي يطلب كبريتاً محبباً للزراعة CIF الصين",
+    "summary": "الكمية|الخانة تذكر 50,000 MT والوصف يطلب أكثر من 50,000 MT. HS 250300.\nالشروط|موردون من جميع الدول. CIF الصين، السعر قابل للتفاوض، DLC غير قابل للتحويل."
+   },
+   "zh": {
+    "area": "印度 · 中国",
+    "title": "印度买家求购农用颗粒硫磺，CIF 中国",
+    "summary": "数量|数量栏为 50,000 MT，正文要求超过 50,000 MT。HS 250300。\n条款|面向全球供应商，CIF 中国，价格可议，不可转让 DLC。"
+   },
+   "ko": {
+    "area": "인도 · 중국",
+    "title": "인도 구매자, 중국향 농업용 과립형 유황 · CIF",
+    "summary": "물량|수량란 50,000 MT, 본문 50,000 MT 초과. HS 250300.\n조건|전 세계 공급사 대상. 중국 CIF, 가격 협의, 양도 불가 DLC."
+   }
+  }
  }
 ]
