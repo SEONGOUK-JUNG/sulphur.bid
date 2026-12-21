@@ -1,5 +1,45 @@
 const reports = [
   {
+    "date": "2026-12-21",
+    "topic": "China",
+    "media": "FineChem.net",
+    "title": "Yangtze port granular sulphur quotes fall CNY 850 in a week",
+    "body": "Kaiyuan Securities put the 17 December quote at CNY 3,600 per tonne. Over the same week, the average price of 98% sulphuric acid in China fell 12.1% to CNY 903 per tonne, according to figures reported by FineChem.net.",
+    "url": "https://finechem.net/news/sulfur-and-sulfuric-acid-prices-extend-declines-in-china"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "South and Southeast Asia",
+    "media": "ChemPriceHub",
+    "title": "India and Indonesia see sulphur import prices converge at $445–455 CFR",
+    "body": "In its 17 December market review, ChemPriceHub put import prices in both markets at $445–455 per tonne including freight. A week earlier, India stood at $510–520 and Indonesia at $505–515. In India, lump and crushed sulphur traded at a discount, with reported prices of $425–435 per tonne CFR.",
+    "url": "https://chempricehub.com/news/detail-key-highlights-of-the-international-sulfur-market-on-december-17-2026-59fclnc3.html"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "Port prices",
+    "media": "Xinhua Index",
+    "title": "Shandong port sulphur spot price falls 2.96% in one day",
+    "body": "The Xinhua–Shandong port spot price fell CNY 91.83 to CNY 3,014.25 per tonne on 18 December. Xinhua calculates the indicator from transactions on the Shandong commodity exchange.",
+    "url": "https://www.cnfin.com/zs-lb/detail/20261218/4511192_1.html"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "Export markets",
+    "media": "Sulfur Wire",
+    "title": "Vancouver sulphur carries a $70 premium over Middle East spot prices",
+    "body": "For the week ending 10 December, Sulfur Wire cited indicative FOB prices of about $470 per tonne in Vancouver and $400 in the Middle East excluding Iran. The Middle East assessment had fallen about $110 in a week. Both figures exclude ocean freight.",
+    "url": "https://sulfurwire.com/news/sw-intel-20261218-01/"
+  },
+  {
+    "date": "2026-12-18",
+    "topic": "China",
+    "media": "SunSirs via Sina Finance",
+    "title": "Chinese sulphur benchmark drops 27.69% since early December",
+    "body": "SunSirs reported a benchmark of CNY 3,701.75 per tonne on 18 December, down from CNY 5,119.25 at the start of the month. The figure tracks the SunSirs domestic benchmark, which differs from individual port transaction prices.",
+    "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-18/doc-inkepahy0745886.shtml"
+  },
+  {
     "date": "2026-12-17",
     "topic": "China",
     "media": "Mysteel",
