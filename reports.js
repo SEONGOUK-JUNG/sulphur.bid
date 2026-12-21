@@ -1,6 +1,22 @@
 const reports = [
   {
     "date": "2026-12-21",
+    "topic": "Port stocks",
+    "media": "Mysteel",
+    "title": "China’s port sulphur stocks rise slightly but remain 49.24% below last year",
+    "body": "Chinese ports held 1,064,300 tonnes of sulphur on 21 December, up 0.05% from the previous survey. Mysteel also reported that the vessel Sulfur Brave was scheduled to berth at Longkou with about 4,200 tonnes of liquid sulphur.",
+    "url": "https://nenghua.mysteel.com/a/26122117/36DA931D23B90CAD.html"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "China",
+    "media": "Xinhua Index",
+    "title": "Shandong port sulphur rebounds 1.39% after Friday’s decline",
+    "body": "The Xinhua–Shandong port spot price rose CNY 41.75 to CNY 3,056 per tonne on 21 December. The increase recovered less than half of the CNY 91.83 decline recorded on 18 December.",
+    "url": "https://www.cnfin.com/dz-lb/detail/20261221/4512020_1.html"
+  },
+  {
+    "date": "2026-12-21",
     "topic": "China",
     "media": "SunSirs via Sina Finance",
     "title": "China’s sulphur benchmark edges up CNY 12.50 from Friday",
