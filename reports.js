@@ -2,6 +2,14 @@ const reports = [
   {
     "date": "2026-12-22",
     "topic": "China",
+    "media": "SunSirs via Sina Finance",
+    "title": "China’s sulphur benchmark gives back Monday’s gain",
+    "body": "The SunSirs benchmark fell CNY 12.50 per tonne on 22 December to CNY 3,701.75, matching its 18 December level. The price was 27.69% below the CNY 5,119.25 recorded at the start of December.",
+    "url": "https://finance.sina.cn/futuremarket/nyshzx/2026-12-22/detail-inkeyhzv7227983.d.html?cid=76594&node_id=76594&vt=4"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "China",
     "media": "OilChem via Mysteel",
     "title": "Imported granular sulphur slips to CNY 3,500 per tonne in the Yangtze region",
     "body": "OilChem reported a CNY 30 per tonne decline on 21 December, equivalent to 0.85%. Spot activity was subdued as traders watched Chinese sulphur supply measures and sulphuric acid export policy. In Shandong, independent refiners auctioned liquid sulphur at CNY 3,450–3,630 per tonne.",
