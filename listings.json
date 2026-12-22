@@ -3874,5 +3874,233 @@
     "summary": "공급|선박에 적재된 화물, USD 650/MT."
    }
   }
+ },
+ {
+  "id": 1079,
+  "source": "go4WorldBusiness",
+  "title": "산업용 과립형 유황 · CIF 칸들라",
+  "area": "인도",
+  "summary": "물량|25,000–100,000 MT 범위, 본문 요청 50,000 MT. HS 250300.\n조건|구자라트주 칸들라항, 일람불 L/C. 전 세계 공급사 대상. 가격 협의, 최선의 가격과 선적 세부사항 요청.",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "25,000–100,000",
+  "posted_on": "2026-12-22",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "India Gujarat Kandla",
+  "translations": {
+   "en": {
+    "area": "India",
+    "title": "Industrial granular sulphur · CIF Kandla",
+    "summary": "Volume|25,000–100,000 MT range, with 50,000 MT requested in the description. HS 250300.\nTerms|Kandla port, Gujarat. Sight L/C. Worldwide suppliers invited to quote their best price and shipping details. Price negotiable."
+   },
+   "ar": {
+    "area": "الهند",
+    "title": "كبريت محبب صناعي · CIF كاندلا",
+    "summary": "الكمية|النطاق 25,000–100,000 MT والكمية المطلوبة في الوصف 50,000 MT. HS 250300.\nالشروط|ميناء كاندلا بولاية غوجارات. L/C عند الاطلاع. السعر قابل للتفاوض. مطلوب أفضل سعر وتفاصيل الشحن من الموردين حول العالم."
+   },
+   "zh": {
+    "area": "印度",
+    "title": "工业级颗粒硫磺 · CIF 坎德拉",
+    "summary": "数量|范围 25,000–100,000 MT，正文求购 50,000 MT。HS 250300。\n条件|古吉拉特邦坎德拉港，即期 L/C。价格可议，向全球供应商征求最优报价及装运详情。"
+   },
+   "ko": {
+    "area": "인도",
+    "title": "산업용 과립형 유황 · CIF 칸들라",
+    "summary": "물량|25,000–100,000 MT 범위, 본문 요청 50,000 MT. HS 250300.\n조건|구자라트주 칸들라항, 일람불 L/C. 전 세계 공급사 대상. 가격 협의, 최선의 가격과 선적 세부사항 요청."
+   }
+  }
+ },
+ {
+  "id": 1080,
+  "source": "LinkedIn",
+  "title": "오만 창고 과립형 유황 재고 35,000 MT",
+  "area": "오만",
+  "summary": "공급|StrataWorld Exim Private Limited. USD 560/MT, 즉시 구매 가능. 산업 수요처·비료 제조사·무역사 등 대상.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "35,000",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-22T06:00:06.582Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Oman",
+  "translations": {
+   "en": {
+    "area": "Oman",
+    "title": "Granular sulphur in an Omani warehouse · 35,000 MT",
+    "summary": "Supply|StrataWorld Exim Private Limited offers immediate purchase at USD 560/MT to industrial users, fertiliser makers, traders and other buyers."
+   },
+   "ar": {
+    "area": "عُمان",
+    "title": "مخزون كبريت محبب في مستودع بعُمان 35,000 MT",
+    "summary": "العرض|تتيح StrataWorld Exim Private Limited الشراء الفوري بسعر USD 560/MT للمستهلكين الصناعيين ومصنعي الأسمدة والتجار وغيرهم."
+   },
+   "zh": {
+    "area": "阿曼",
+    "title": "阿曼仓库颗粒硫磺现货 35,000 MT",
+    "summary": "供应|StrataWorld Exim Private Limited 报价 USD 560/MT，可立即采购，面向工业用户、化肥厂及贸易商等。"
+   },
+   "ko": {
+    "area": "오만",
+    "title": "오만 창고 과립형 유황 재고 35,000 MT",
+    "summary": "공급|StrataWorld Exim Private Limited. USD 560/MT, 즉시 구매 가능. 산업 수요처·비료 제조사·무역사 등 대상."
+   }
+  }
+ },
+ {
+  "id": 1081,
+  "source": "LinkedIn",
+  "title": "리처즈베이 황색 과립형 유황 20,000 MT",
+  "area": "남아프리카공화국",
+  "summary": "조건|OXYCOM GROUP AFRICA. 순도 99.8%, USD 835/MT. 에스크로만 허용. 회당 최소 1,700 MT, 약 50대분. 잔여 재고와 일정에 따라 분할 인수 가능.\n절차|요건 충족 구매자만 직접 신청. KYC 서류 → 은행 확인서(BCL) → ICPO → 구매자 검증·검사·시험 → 에스크로 설정 → SPA 체결 → 약정 이행 후 즉시 인수.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "20,000",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-22T04:19:19.137Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "South Africa Richards Bay",
+  "translations": {
+   "en": {
+    "area": "South Africa",
+    "title": "Yellow granular sulphur at Richards Bay · 20,000 MT",
+    "summary": "Terms|OXYCOM GROUP AFRICA. Purity 99.8%, USD 835/MT. Escrow only. Minimum 1,700 MT per tranche, about 50 truckloads. Repeat collections depend on stock and scheduling.\nProcedure|Qualified direct buyers only. Submit KYC, bank comfort letter (BCL) and ICPO. Buyer verifies, inspects and tests the material before escrow setup and SPA signing. Immediate collection once arrangements are complete."
+   },
+   "ar": {
+    "area": "جنوب أفريقيا",
+    "title": "كبريت أصفر محبب في ريتشاردز باي 20,000 MT",
+    "summary": "الشروط|OXYCOM GROUP AFRICA. النقاء 99.8% والسعر USD 835/MT. حساب ضمان فقط. الحد الأدنى 1,700 MT للدفعة، نحو 50 شاحنة. تعدد الدفعات حسب المخزون والجدول.\nالإجراءات|للمشترين المؤهلين مباشرة فقط. تقديم KYC وخطاب طمأنة مصرفي (BCL) وICPO ثم تحقق المشتري وفحصه واختباره للمنتج ثم إنشاء حساب ضمان وتوقيع SPA والاستلام الفوري بعد استكمال الترتيبات."
+   },
+   "zh": {
+    "area": "南非",
+    "title": "理查兹湾黄色颗粒硫磺 20,000 MT",
+    "summary": "条件|OXYCOM GROUP AFRICA。纯度 99.8%，USD 835/MT。仅接受第三方托管。每批至少 1,700 MT，约 50 车。可按库存和排期分批提货。\n流程|仅接受符合要求的买家直接申请。提交 KYC、银行安慰函 (BCL) 及 ICPO，由买方核验、检验和测试，设立托管账户，签署 SPA。完成约定后可立即提货。"
+   },
+   "ko": {
+    "area": "남아프리카공화국",
+    "title": "리처즈베이 황색 과립형 유황 20,000 MT",
+    "summary": "조건|OXYCOM GROUP AFRICA. 순도 99.8%, USD 835/MT. 에스크로만 허용. 회당 최소 1,700 MT, 약 50대분. 잔여 재고와 일정에 따라 분할 인수 가능.\n절차|요건 충족 구매자만 직접 신청. KYC 서류 → 은행 확인서(BCL) → ICPO → 구매자 검증·검사·시험 → 에스크로 설정 → SPA 체결 → 약정 이행 후 즉시 인수."
+   }
+  }
+ },
+ {
+  "id": 1082,
+  "source": "LinkedIn",
+  "title": "산업·비료용 과립형 유황 FOB 공급",
+  "area": "전 세계",
+  "summary": "사양|Kemet Gateway. 순도 최소 99.50%, 입도 2–6 mm. 즉시 인도 가능. 선적항 미기재.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-22T02:33:43.495Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Worldwide",
+  "translations": {
+   "en": {
+    "area": "Worldwide",
+    "title": "Industrial and fertiliser grade granular sulphur FOB",
+    "summary": "Specifications|Kemet Gateway. Minimum purity 99.50%, grain size 2–6 mm. Immediate delivery. Loading port unspecified."
+   },
+   "ar": {
+    "area": "العالم",
+    "title": "كبريت محبب للصناعة والأسمدة FOB",
+    "summary": "المواصفات|Kemet Gateway. نقاء أدنى 99.50% وحجم 2–6 mm. تسليم فوري. ميناء الشحن غير مذكور."
+   },
+   "zh": {
+    "area": "全球",
+    "title": "工业及肥料级颗粒硫磺 FOB 供应",
+    "summary": "规格|Kemet Gateway。纯度至少 99.50%，粒径 2–6 mm。可立即交货，未注明装港。"
+   },
+   "ko": {
+    "area": "전 세계",
+    "title": "산업·비료용 과립형 유황 FOB 공급",
+    "summary": "사양|Kemet Gateway. 순도 최소 99.50%, 입도 2–6 mm. 즉시 인도 가능. 선적항 미기재."
+   }
+  }
+ },
+ {
+  "id": 1083,
+  "source": "LinkedIn",
+  "title": "정유소 직공급 과립형 유황 매월 구매 · 건당 최소 20,000 MT",
+  "area": "전 세계",
+  "summary": "조건|Somnia Consults Limited. 정유소 또는 공식 위임 대리인과 직접 거래. 브레이크벌크 선적.\n요청|정유소명·위치, 제품 사양 및 최근 COA, 월 생산·공급 가능량, 예상 가격과 거래 조건, 선적항·선적 준비 상태, 정유소 소유권 또는 공급 위임 증빙.",
+  "side": 0,
+  "kind": "과립",
+  "term": "",
+  "quantity": "최소 20,000",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-22T00:39:35.757Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Worldwide",
+  "translations": {
+   "en": {
+    "area": "Worldwide",
+    "title": "Monthly granular sulphur demand · minimum 20,000 MT per order",
+    "summary": "Terms|Somnia Consults Limited requires direct refinery supply through a refinery or its authorised representative. Breakbulk shipment.\nRequested|Refinery name and location, specifications, recent COA, monthly production and supply capacity, indicative price and terms, loading port and shipment readiness, proof of refinery ownership or supply mandate."
+   },
+   "ar": {
+    "area": "العالم",
+    "title": "طلب شهري للكبريت المحبب بحد أدنى 20,000 MT للطلب",
+    "summary": "الشروط|تطلب Somnia Consults Limited توريداً مباشراً من المصفاة أو ممثلها المفوض. الشحن بنظام البضائع العامة غير المحواة.\nالمطلوب|اسم المصفاة وموقعها والمواصفات وشهادة COA حديثة وطاقة الإنتاج والتوريد الشهرية والسعر الاسترشادي والشروط وميناء التحميل والجاهزية وإثبات ملكية المصفاة أو تفويض التوريد."
+   },
+   "zh": {
+    "area": "全球",
+    "title": "每月采购颗粒硫磺，每单至少 20,000 MT",
+    "summary": "条件|Somnia Consults Limited 要求炼厂直供，仅与炼厂或其授权代表直接交易。件杂货运输。\n所需资料|炼厂名称和地点、规格、近期 COA、月产能及供应能力、参考报价及条款、装港及备货情况、炼厂所有权或供货授权证明。"
+   },
+   "ko": {
+    "area": "전 세계",
+    "title": "정유소 직공급 과립형 유황 매월 구매 · 건당 최소 20,000 MT",
+    "summary": "조건|Somnia Consults Limited. 정유소 또는 공식 위임 대리인과 직접 거래. 브레이크벌크 선적.\n요청|정유소명·위치, 제품 사양 및 최근 COA, 월 생산·공급 가능량, 예상 가격과 거래 조건, 선적항·선적 준비 상태, 정유소 소유권 또는 공급 위임 증빙."
+   }
+  }
+ },
+ {
+  "id": 1084,
+  "source": "LinkedIn",
+  "title": "이스켄데룬 과립형 유황 재고 공급",
+  "area": "튀르키예",
+  "summary": "품목|이스켄데룬에 과립형 유황과 플레이크형(파쇄) 유황 재고 보유.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "",
+  "posted_on": "2026-12-21",
+  "published_at": "2026-12-21T13:09:13.554Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Turkey Iskenderun",
+  "translations": {
+   "en": {
+    "area": "Türkiye",
+    "title": "Granulated sulphur available in Iskenderun",
+    "summary": "Products|The supplier also offers flake (crushed) sulphur from its Iskenderun stock."
+   },
+   "ar": {
+    "area": "تركيا",
+    "title": "كبريت محبب متوفر في إسكندرون",
+    "summary": "المنتجات|يشمل مخزون إسكندرون أيضاً رقائق الكبريت المكسرة."
+   },
+   "zh": {
+    "area": "土耳其",
+    "title": "伊斯肯德伦颗粒硫磺现货",
+    "summary": "产品|当地库存另有片状（破碎）硫磺。"
+   },
+   "ko": {
+    "area": "튀르키예",
+    "title": "이스켄데룬 과립형 유황 재고 공급",
+    "summary": "품목|이스켄데룬에 과립형 유황과 플레이크형(파쇄) 유황 재고 보유."
+   }
+  }
  }
 ]
