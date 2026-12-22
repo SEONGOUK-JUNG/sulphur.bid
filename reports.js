@@ -2,6 +2,14 @@ const reports = [
   {
     "date": "2026-12-22",
     "topic": "China",
+    "media": "Xinhua Index",
+    "title": "Shandong port sulphur spot price slips 0.13% after Monday’s rebound",
+    "body": "Xinhua reported a spot price of CNY 3,052.14 per tonne at Shandong ports on 22 December. The decline of CNY 3.86 erased only part of the previous session’s CNY 41.75 gain.",
+    "url": "https://www.cnfin.com/dz-lb/detail/20261222/4512491_1.html"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "China",
     "media": "SunSirs via Sina Finance",
     "title": "China’s sulphur benchmark gives back Monday’s gain",
     "body": "The SunSirs benchmark fell CNY 12.50 per tonne on 22 December to CNY 3,701.75, matching its 18 December level. The price was 27.69% below the CNY 5,119.25 recorded at the start of December.",
