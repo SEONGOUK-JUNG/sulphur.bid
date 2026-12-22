@@ -1,5 +1,13 @@
 const reports = [
   {
+    "date": "2026-12-22",
+    "topic": "China",
+    "media": "OilChem via Mysteel",
+    "title": "Imported granular sulphur slips to CNY 3,500 per tonne in the Yangtze region",
+    "body": "OilChem reported a CNY 30 per tonne decline on 21 December, equivalent to 0.85%. Spot activity was subdued as traders watched Chinese sulphur supply measures and sulphuric acid export policy. In Shandong, independent refiners auctioned liquid sulphur at CNY 3,450–3,630 per tonne.",
+    "url": "https://nenghua.mysteel.com/a/26122208/81996A237D428AB8.html"
+  },
+  {
     "date": "2026-12-21",
     "topic": "Port stocks",
     "media": "Mysteel",
