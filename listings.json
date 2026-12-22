@@ -4102,5 +4102,423 @@
     "summary": "품목|이스켄데룬에 과립형 유황과 플레이크형(파쇄) 유황 재고 보유."
    }
   }
+ },
+ {
+  "id": 1085,
+  "source": "Tradewheel",
+  "title": "과립형 유황 99.5%–99.95% 구매",
+  "area": "아랍에미리트",
+  "summary": "물량|아랍에미리트 구매자, 약 100,000톤 요청. 목적지 미기재.",
+  "side": 0,
+  "kind": "과립",
+  "term": "",
+  "quantity": "100,000",
+  "posted_on": "2026-12-22",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "United Arab Emirates",
+  "translations": {
+   "en": {
+    "area": "United Arab Emirates",
+    "title": "Granular sulphur wanted · 99.5%–99.95%",
+    "summary": "Volume|UAE buyer seeks about 100,000 tons. Destination unspecified."
+   },
+   "ar": {
+    "area": "الإمارات العربية المتحدة",
+    "title": "مطلوب كبريت محبب 99.5%–99.95%",
+    "summary": "الكمية|مشتري إماراتي يطلب نحو 100,000 طن. الوجهة غير محددة."
+   },
+   "zh": {
+    "area": "阿联酋",
+    "title": "求购颗粒硫磺 99.5%–99.95%",
+    "summary": "数量|阿联酋买家求购约 100,000 吨，未注明目的地。"
+   },
+   "ko": {
+    "area": "아랍에미리트",
+    "title": "과립형 유황 99.5%–99.95% 구매",
+    "summary": "물량|아랍에미리트 구매자, 약 100,000톤 요청. 목적지 미기재."
+   }
+  }
+ },
+ {
+  "id": 1086,
+  "source": "go4WorldBusiness",
+  "title": "태국 구매자, 산업용 과립형 유황 5,000톤 구매",
+  "area": "태국 · 인도",
+  "summary": "조건|인도 또는 태국 CIF. LC 결제, 가격 협의. 전 세계 공급사에 최선의 가격, 공급 세부사항 및 가용량 요청. HS 250300.",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "5,000",
+  "posted_on": "2026-12-22",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Thailand India",
+  "translations": {
+   "en": {
+    "area": "Thailand · India",
+    "title": "Thai buyer seeks 5,000 tons of industrial granular sulphur",
+    "summary": "Terms|CIF India or Thailand. LC, negotiable price. Worldwide suppliers invited to provide their best offer, supply details and availability. HS 250300."
+   },
+   "ar": {
+    "area": "تايلاند · الهند",
+    "title": "مشتري تايلاندي يطلب 5,000 طن كبريت محبب صناعي",
+    "summary": "الشروط|CIF الهند أو تايلاند. الدفع LC والسعر قابل للتفاوض. مطلوب أفضل عرض وتفاصيل التوريد والتوافر من الموردين عالمياً. HS 250300."
+   },
+   "zh": {
+    "area": "泰国 · 印度",
+    "title": "泰国买家求购工业级颗粒硫磺 5,000 吨",
+    "summary": "条件|CIF 印度或泰国。LC 付款，价格可议。向全球供应商征求最优报价、供应详情及可供量。HS 250300。"
+   },
+   "ko": {
+    "area": "태국 · 인도",
+    "title": "태국 구매자, 산업용 과립형 유황 5,000톤 구매",
+    "summary": "조건|인도 또는 태국 CIF. LC 결제, 가격 협의. 전 세계 공급사에 최선의 가격, 공급 세부사항 및 가용량 요청. HS 250300."
+   }
+  }
+ },
+ {
+  "id": 1087,
+  "source": "go4WorldBusiness",
+  "title": "말레이시아 구매자, 산업용 과립형 유황 50,000 MT 구매",
+  "area": "말레이시아 · 중국",
+  "summary": "조건|중국 또는 말레이시아 CIF. SBLC / DLC / MT 103. 전 세계 벌크 공급사 대상, 가격 협의. HS 250300.",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "50,000",
+  "posted_on": "2026-12-22",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Malaysia China",
+  "translations": {
+   "en": {
+    "area": "Malaysia · China",
+    "title": "Malaysian buyer seeks 50,000 MT of industrial granular sulphur",
+    "summary": "Terms|CIF China or Malaysia. SBLC / DLC / MT 103. Bulk offers invited worldwide, price negotiable. HS 250300."
+   },
+   "ar": {
+    "area": "ماليزيا · الصين",
+    "title": "مشتري ماليزي يطلب 50,000 MT من الكبريت المحبب الصناعي",
+    "summary": "الشروط|CIF الصين أو ماليزيا. SBLC / DLC / MT 103. عروض توريد بكميات كبيرة من جميع الدول والسعر قابل للتفاوض. HS 250300."
+   },
+   "zh": {
+    "area": "马来西亚 · 中国",
+    "title": "马来西亚买家求购工业级颗粒硫磺 50,000 MT",
+    "summary": "条件|CIF 中国或马来西亚。SBLC / DLC / MT 103。向全球征求大宗供应报价，价格可议。HS 250300。"
+   },
+   "ko": {
+    "area": "말레이시아 · 중국",
+    "title": "말레이시아 구매자, 산업용 과립형 유황 50,000 MT 구매",
+    "summary": "조건|중국 또는 말레이시아 CIF. SBLC / DLC / MT 103. 전 세계 벌크 공급사 대상, 가격 협의. HS 250300."
+   }
+  }
+ },
+ {
+  "id": 1088,
+  "source": "LinkedIn",
+  "title": "과립형 유황 연간 구매 · 항구별 월 50,000 MT",
+  "area": "튀르키예 · 이집트 · 모로코",
+  "summary": "조건|KGN Global. CIF 목표가 USD 600/MT 미만. DLC만 가능. 활성화 전 구매자 대리인의 현장 재고 확인 필수.",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "월 50,000",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-22T12:00:05.913Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Turkey Egypt Morocco",
+  "translations": {
+   "en": {
+    "area": "Türkiye · Egypt · Morocco",
+    "title": "Annual granular sulphur requirement · 50,000 MT monthly per port",
+    "summary": "Terms|KGN Global targets below USD 600/MT CIF. DLC only. Buyer representative must verify stock on site before DLC activation."
+   },
+   "ar": {
+    "area": "تركيا · مصر · المغرب",
+    "title": "طلب سنوي لكبريت محبب بواقع 50,000 MT شهرياً لكل ميناء",
+    "summary": "الشروط|تستهدف KGN Global أقل من USD 600/MT CIF. الدفع عبر DLC فقط. يجب أن يتحقق ممثل المشتري من المخزون ميدانياً قبل تفعيل DLC."
+   },
+   "zh": {
+    "area": "土耳其 · 埃及 · 摩洛哥",
+    "title": "颗粒硫磺年度采购，每港每月 50,000 MT",
+    "summary": "条件|KGN Global 目标 CIF 价低于 USD 600/MT。仅接受 DLC，激活前买方代表必须到现场核查库存。"
+   },
+   "ko": {
+    "area": "튀르키예 · 이집트 · 모로코",
+    "title": "과립형 유황 연간 구매 · 항구별 월 50,000 MT",
+    "summary": "조건|KGN Global. CIF 목표가 USD 600/MT 미만. DLC만 가능. 활성화 전 구매자 대리인의 현장 재고 확인 필수."
+   }
+  }
+ },
+ {
+  "id": 1089,
+  "source": "LinkedIn",
+  "title": "투르크메니스탄산 과립형 유황 · FOB / CFR",
+  "area": "투르크메니스탄",
+  "summary": "공급|점보백 포장, 즉시 선적 가능. 가격·기술 사양·선적 예약 문의.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB / CFR",
+  "quantity": "",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-22T10:45:08.254Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Turkmenistan",
+  "translations": {
+   "en": {
+    "area": "Turkmenistan",
+    "title": "Turkmen granular sulphur · FOB / CFR",
+    "summary": "Supply|Jumbo bags, ready for immediate shipment. Pricing, technical specifications and shipment bookings on request."
+   },
+   "ar": {
+    "area": "تركمانستان",
+    "title": "كبريت محبب تركماني · FOB / CFR",
+    "summary": "العرض|أكياس جامبو جاهزة للشحن الفوري. الأسعار والمواصفات الفنية وحجز الشحن عند الطلب."
+   },
+   "zh": {
+    "area": "土库曼斯坦",
+    "title": "土库曼斯坦产颗粒硫磺 · FOB / CFR",
+    "summary": "供应|吨袋包装，可立即装运。价格、技术规格及订舱事宜另询。"
+   },
+   "ko": {
+    "area": "투르크메니스탄",
+    "title": "투르크메니스탄산 과립형 유황 · FOB / CFR",
+    "summary": "공급|점보백 포장, 즉시 선적 가능. 가격·기술 사양·선적 예약 문의."
+   }
+  }
+ },
+ {
+  "id": 1090,
+  "source": "LinkedIn",
+  "title": "리처즈베이 과립형 유황 · 휴일 임시 인수 조건",
+  "area": "남아프리카공화국",
+  "summary": "공급|OXYCOM GROUP AFRICA. EXW 황색 99.8% 이상, 20,000 MT. USD 835/MT 부가세 별도, 남아공 랜드 결제도 가능.\n변경|성탄절 에스크로 개설 중단 기간에 한해 구매자가 트럭을 보내 적재·계량한 후 검증된 계량표로 결제. 입금 확인 후 출차. 차량과 일정에 따라 하루 약 340–680 MT. 구매자 검증, 서류 및 합의된 결제 절차 적용.",
+  "side": 1,
+  "kind": "과립",
+  "term": "EXW",
+  "quantity": "20,000",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-22T09:52:22.760Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "South Africa Richards Bay",
+  "translations": {
+   "en": {
+    "area": "South Africa",
+    "title": "Richards Bay granular sulphur · temporary holiday collection terms",
+    "summary": "Supply|OXYCOM GROUP AFRICA. EXW yellow grade 99.8% minimum, 20,000 MT. USD 835/MT excluding VAT. South African rand also accepted.\nChange|While escrow setup is unavailable over Christmas, buyers send trucks for loading and weighing, then pay against verified weighbridge slips. Trucks leave after payment confirmation. About 340–680 MT daily depending on trucks and schedules. Buyer checks, documentation and agreed payment procedures apply."
+   },
+   "ar": {
+    "area": "جنوب أفريقيا",
+    "title": "كبريت محبب في ريتشاردز باي · ترتيبات استلام مؤقتة للعطلة",
+    "summary": "العرض|OXYCOM GROUP AFRICA. أصفر EXW بنقاء أدنى 99.8%، كمية 20,000 MT وسعر USD 835/MT دون ضريبة القيمة المضافة. يقبل الراند أيضاً.\nالتغيير|عند تعذر فتح حساب ضمان خلال عيد الميلاد يرسل المشتري شاحناته للتحميل والوزن ويدفع مقابل إيصال وزن موثق. الخروج بعد تأكيد الدفع. نحو 340–680 MT يومياً حسب الشاحنات والجدول. يخضع للتحقق من المشتري والوثائق وإجراءات الدفع المتفق عليها."
+   },
+   "zh": {
+    "area": "南非",
+    "title": "理查兹湾颗粒硫磺 · 节日期间临时提货安排",
+    "summary": "供应|OXYCOM GROUP AFRICA。EXW 黄色，纯度至少 99.8%，20,000 MT。USD 835/MT，不含增值税，也接受南非兰特。\n变更|圣诞假期无法开设托管账户期间，买方派车装货称重，凭核实的地磅单付款，确认收款后放行。视车辆及排期每日约 340–680 MT。仍须核验买方、提供文件并遵守约定付款流程。"
+   },
+   "ko": {
+    "area": "남아프리카공화국",
+    "title": "리처즈베이 과립형 유황 · 휴일 임시 인수 조건",
+    "summary": "공급|OXYCOM GROUP AFRICA. EXW 황색 99.8% 이상, 20,000 MT. USD 835/MT 부가세 별도, 남아공 랜드 결제도 가능.\n변경|성탄절 에스크로 개설 중단 기간에 한해 구매자가 트럭을 보내 적재·계량한 후 검증된 계량표로 결제. 입금 확인 후 출차. 차량과 일정에 따라 하루 약 340–680 MT. 구매자 검증, 서류 및 합의된 결제 절차 적용."
+   }
+  }
+ },
+ {
+  "id": 1091,
+  "source": "LinkedIn",
+  "title": "오만 내 과립형 유황 현물 30,000–35,000 MT 즉시 구매",
+  "area": "오만",
+  "summary": "사양|순도 최소 99.5%, 수분 최대 0.5%, 회분 최대 0.05%.\n조건|오만 항구 FOB, 항구명 명시 요청. MT103 송금 시점은 계약에서 합의. 이미 오만에 있는 재고만 가능. 입항 예정·운송 중·향후 생산·배정 물량 불가.",
+  "side": 0,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "30,000–35,000",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-22T09:03:11.652Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Oman",
+  "translations": {
+   "en": {
+    "area": "Oman",
+    "title": "Immediate purchase of 30,000–35,000 MT of granular sulphur in Oman",
+    "summary": "Specifications|Minimum purity 99.5%, maximum moisture 0.5%, maximum ash 0.05%.\nTerms|FOB Oman, specify port. MT103 wire timing to be agreed in contract. Only stock already in Oman. Incoming cargo, goods in transit, future production and future allocations excluded."
+   },
+   "ar": {
+    "area": "عُمان",
+    "title": "شراء فوري لكبريت محبب في عُمان 30,000–35,000 MT",
+    "summary": "المواصفات|النقاء الأدنى 99.5% والرطوبة القصوى 0.5% والرماد الأقصى 0.05%.\nالشروط|FOB عُمان مع تحديد الميناء. توقيت تحويل MT103 يحدد بالعقد. فقط مخزون موجود في عُمان. لا تقبل الشحنات القادمة أو العابرة ولا الإنتاج أو التخصيص المستقبلي."
+   },
+   "zh": {
+    "area": "阿曼",
+    "title": "即购阿曼境内颗粒硫磺 30,000–35,000 MT",
+    "summary": "规格|纯度至少 99.5%，水分最高 0.5%，灰分最高 0.05%。\n条件|FOB 阿曼，须注明港口。MT103 电汇时间在合同中商定。仅接受已在阿曼的库存，拒绝待到港、在途、未来生产及未来配额。"
+   },
+   "ko": {
+    "area": "오만",
+    "title": "오만 내 과립형 유황 현물 30,000–35,000 MT 즉시 구매",
+    "summary": "사양|순도 최소 99.5%, 수분 최대 0.5%, 회분 최대 0.05%.\n조건|오만 항구 FOB, 항구명 명시 요청. MT103 송금 시점은 계약에서 합의. 이미 오만에 있는 재고만 가능. 입항 예정·운송 중·향후 생산·배정 물량 불가."
+   }
+  }
+ },
+ {
+  "id": 1092,
+  "source": "LinkedIn",
+  "title": "과립형 유황 정기 공급 · FOB",
+  "area": "오만 · 조지아",
+  "summary": "선적|오만 항구 또는 조지아 포티. 장기 거래 희망 구매자·대리인·무역사 대상. 가격·사양·선적 세부사항 문의.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-22T06:11:43.876Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Oman Georgia Poti",
+  "translations": {
+   "en": {
+    "area": "Oman · Georgia",
+    "title": "Regular granular sulphur supply · FOB",
+    "summary": "Loading|Omani port or Poti, Georgia. Long-term buyers, mandates and trading firms invited to request prices, specifications and shipping details."
+   },
+   "ar": {
+    "area": "عُمان · جورجيا",
+    "title": "توريد منتظم لكبريت محبب · FOB",
+    "summary": "الشحن|ميناء عُماني أو بوتي بجورجيا. الأسعار والمواصفات والشحن بطلب المشترين والمفوضين والشركات الراغبة في تعامل طويل الأمد."
+   },
+   "zh": {
+    "area": "阿曼 · 格鲁吉亚",
+    "title": "定期供应颗粒硫磺 · FOB",
+    "summary": "装港|阿曼港口或格鲁吉亚波季港。面向长期合作的买家、授权代表和贸易商。价格、规格和装运详情另询。"
+   },
+   "ko": {
+    "area": "오만 · 조지아",
+    "title": "과립형 유황 정기 공급 · FOB",
+    "summary": "선적|오만 항구 또는 조지아 포티. 장기 거래 희망 구매자·대리인·무역사 대상. 가격·사양·선적 세부사항 문의."
+   }
+  }
+ },
+ {
+  "id": 1093,
+  "source": "LinkedIn",
+  "title": "두바이 과립형 유황 60,000 MT 견적 요청",
+  "area": "아랍에미리트",
+  "summary": "조건|구매자 직속 대리인. 두바이 CIF 또는 DDP 협의 확정. 황색, TDS 127.2-93 / GOST 127.2-93.\n사양|순도 최소 99.92%, 목표 99.95% 이상. 최대 회분 0.05%, 유기물 0.02%, 산도(H2SO4) 0.010%, 수분 3.0%. 벌크 밀도 1.04–1.2 g/cm³.",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF / DDP",
+  "quantity": "60,000",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-22T09:12:31.048Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "UAE Dubai",
+  "translations": {
+   "en": {
+    "area": "United Arab Emirates",
+    "title": "Dubai RFQ for 60,000 MT of granular sulphur",
+    "summary": "Terms|Direct buyer mandate. CIF or DDP Dubai by agreement. Yellow, TDS 127.2-93 / GOST 127.2-93.\nSpecifications|Minimum purity 99.92%, target at least 99.95%. Maximum ash 0.05%, organics 0.02%, acidity as H2SO4 0.010%, moisture 3.0%. Bulk density 1.04–1.2 g/cm³."
+   },
+   "ar": {
+    "area": "الإمارات العربية المتحدة",
+    "title": "طلب عرض سعر لكبريت محبب إلى دبي 60,000 MT",
+    "summary": "الشروط|مفوض مباشر للمشتري. CIF أو DDP دبي بالاتفاق. أصفر وفق TDS 127.2-93 / GOST 127.2-93.\nالمواصفات|نقاء أدنى 99.92% والمستهدف 99.95% فأكثر. الحدود القصوى للرماد 0.05% والمواد العضوية 0.02% والحموضة بصيغة H2SO4 بنسبة 0.010% والرطوبة 3.0%. الكثافة الظاهرية 1.04–1.2 g/cm³."
+   },
+   "zh": {
+    "area": "阿联酋",
+    "title": "迪拜颗粒硫磺询价 60,000 MT",
+    "summary": "条件|买方直接授权代表。CIF 或 DDP 迪拜，双方商定。黄色，TDS 127.2-93 / GOST 127.2-93。\n规格|纯度至少 99.92%，目标不低于 99.95%。上限为灰分 0.05%、有机物 0.02%、酸度（以 H2SO4 计）0.010%、水分 3.0%。堆积密度 1.04–1.2 g/cm³。"
+   },
+   "ko": {
+    "area": "아랍에미리트",
+    "title": "두바이 과립형 유황 60,000 MT 견적 요청",
+    "summary": "조건|구매자 직속 대리인. 두바이 CIF 또는 DDP 협의 확정. 황색, TDS 127.2-93 / GOST 127.2-93.\n사양|순도 최소 99.92%, 목표 99.95% 이상. 최대 회분 0.05%, 유기물 0.02%, 산도(H2SO4) 0.010%, 수분 3.0%. 벌크 밀도 1.04–1.2 g/cm³."
+   }
+  }
+ },
+ {
+  "id": 1094,
+  "source": "LinkedIn",
+  "title": "문드라항 과립형 유황 99.96% 긴급 구매",
+  "area": "인도 · 오만",
+  "summary": "조건|오만산 선호. 초도 40,000 MT, 월 최대 50,000 MT, 12개월. CIF 인도 문드라. 100% 취소불능 일람불 LC(MT700), 선적항 SGS 또는 동급 검사.",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "40,000",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-22T08:54:44.554Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "India Mundra Oman",
+  "translations": {
+   "en": {
+    "area": "India · Oman",
+    "title": "Urgent demand for 99.96% granular sulphur at Mundra",
+    "summary": "Terms|Omani origin preferred. Initial 40,000 MT, up to 50,000 MT monthly for 12 months. CIF Mundra, India. 100% irrevocable sight LC (MT700). SGS or equivalent inspection at loading port."
+   },
+   "ar": {
+    "area": "الهند · عُمان",
+    "title": "طلب عاجل لكبريت محبب 99.96% في موندرا",
+    "summary": "الشروط|يفضل المنشأ العُماني. أول طلب 40,000 MT وحتى 50,000 MT شهرياً لمدة 12 شهراً. CIF موندرا بالهند. LC فوري غير قابل للإلغاء بنسبة 100% (MT700). فحص SGS أو ما يعادله في ميناء التحميل."
+   },
+   "zh": {
+    "area": "印度 · 阿曼",
+    "title": "蒙德拉港急购颗粒硫磺 99.96%",
+    "summary": "条件|优先阿曼产。首批 40,000 MT，每月最多 50,000 MT，合同期 12 个月。CIF 印度蒙德拉。100% 不可撤销即期 LC (MT700)，装港 SGS 或同等检验。"
+   },
+   "ko": {
+    "area": "인도 · 오만",
+    "title": "문드라항 과립형 유황 99.96% 긴급 구매",
+    "summary": "조건|오만산 선호. 초도 40,000 MT, 월 최대 50,000 MT, 12개월. CIF 인도 문드라. 100% 취소불능 일람불 LC(MT700), 선적항 SGS 또는 동급 검사."
+   }
+  }
+ },
+ {
+  "id": 1095,
+  "source": "LinkedIn",
+  "title": "오만산 괴상 유황 · FOB 소하르",
+  "area": "오만",
+  "summary": "조건|SULPHEX, 최종 구매자 직접 문의. 파스틸형도 문의 가능. 서면 견적에 회사명·품목·사양·초도량·예상 월 물량·도착항·목표 월 필요. 매 선적 재고 및 조건 합의 전제. 결제 전 검사 협의 가능.",
+  "side": 1,
+  "kind": "덩어리",
+  "term": "FOB",
+  "quantity": "",
+  "posted_on": "2026-12-22",
+  "published_at": "2026-12-22T06:30:22.563Z",
+  "relative_label": null,
+  "collected": "2026-12-22",
+  "keywords": "Oman Sohar",
+  "translations": {
+   "en": {
+    "area": "Oman",
+    "title": "Omani lump sulphur · FOB Sohar",
+    "summary": "Terms|SULPHEX invites direct end buyers. Pastilles on request. For a written offer provide company, product, specification, initial volume, expected monthly demand, destination port and target month. Each shipment requires confirmed availability and agreed terms. Inspection before payment is negotiable."
+   },
+   "ar": {
+    "area": "عُمان",
+    "title": "كبريت عُماني كتل · FOB صحار",
+    "summary": "الشروط|تستقبل SULPHEX طلبات المستخدم النهائي مباشرة وتوفر الأقراص عند الاستفسار. للعرض المكتوب يلزم اسم الشركة والمنتج والمواصفات والكمية الأولى والطلب الشهري المتوقع وميناء الوصول والشهر المستهدف. كل شحنة رهن التوافر والاتفاق. الفحص قبل الدفع قابل للنقاش."
+   },
+   "zh": {
+    "area": "阿曼",
+    "title": "阿曼产块状硫磺 · FOB 苏哈尔",
+    "summary": "条件|SULPHEX 接受终端买家直接询盘，片粒状产品可另询。书面报价须提供公司名、产品、规格、首批数量、预计月需求、目的港和目标月份。每批须确认可供量并商定条款，可协商付款前检验。"
+   },
+   "ko": {
+    "area": "오만",
+    "title": "오만산 괴상 유황 · FOB 소하르",
+    "summary": "조건|SULPHEX, 최종 구매자 직접 문의. 파스틸형도 문의 가능. 서면 견적에 회사명·품목·사양·초도량·예상 월 물량·도착항·목표 월 필요. 매 선적 재고 및 조건 합의 전제. 결제 전 검사 협의 가능."
+   }
+  }
  }
 ]
