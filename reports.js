@@ -1,5 +1,13 @@
 const reports = [
   {
+    "date": "2026-12-23",
+    "topic": "China",
+    "media": "Xinhua Index",
+    "title": "Shandong port sulphur drops 3.25% to below CNY 3,000 per tonne",
+    "body": "Spot sulphur at Shandong ports fell CNY 99.21 to CNY 2,952.93 per tonne on 23 December, according to Xinhua. The previous session closed at CNY 3,052.14.",
+    "url": "https://www.cnfin.com/zs-lb/detail/20261223/4512993_1.html"
+  },
+  {
     "date": "2026-12-22",
     "topic": "China",
     "media": "Xinhua Index",
