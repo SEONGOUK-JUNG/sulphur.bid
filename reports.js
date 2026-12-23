@@ -24,6 +24,14 @@ const reports = [
     "url": "https://nenghua.mysteel.com/a/26122208/81996A237D428AB8.html"
   },
   {
+    "date": "2026-12-22",
+    "topic": "China",
+    "media": "OilChem via Mysteel",
+    "title": "Imported granular sulphur falls to CNY 3,470 per tonne in China",
+    "body": "OilChem put the reference price for imported granular sulphur at CNY 3,470 per tonne on 22 December, down CNY 30 or 0.86% from the previous assessment.",
+    "url": "https://nenghua.mysteel.com/a/26122217/49DCB953E1706FDB.html"
+  },
+  {
     "date": "2026-12-21",
     "topic": "Port stocks",
     "media": "Mysteel",
@@ -54,6 +62,14 @@ const reports = [
     "title": "Yangtze port granular sulphur quotes fall CNY 850 in a week",
     "body": "Kaiyuan Securities put the 17 December quote at CNY 3,600 per tonne. Over the same week, the average price of 98% sulphuric acid in China fell 12.1% to CNY 903 per tonne, according to figures reported by FineChem.net.",
     "url": "https://finechem.net/news/sulfur-and-sulfuric-acid-prices-extend-declines-in-china"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "China",
+    "media": "Shanghai Metals Market",
+    "title": "China’s November sulphur imports fall 53.6% from October",
+    "body": "China imported 121,500 tonnes of sulphur in November, down 75.1% year on year. South Korea supplied 56,800 tonnes, or 46.7% of the total, as East Asia overtook the Middle East as the leading source, according to SMM.",
+    "url": "https://news.smm.cn/news/ZTPRQG3W3HKZRPJAGEG3Q3CPCG5PSBOZ2QHN5BI"
   },
   {
     "date": "2026-12-18",
