@@ -1,6 +1,14 @@
 const reports = [
   {
     "date": "2026-12-23",
+    "topic": "Russia",
+    "media": "Interfax",
+    "title": "Russia extends technical sulphur export restrictions through 31 March 2027",
+    "body": "Interfax reports that the extension covers liquid, granular and lump sulphur. Exceptions include shipments to Eurasian Economic Union members and international transit. Lower-grade sulphur can also be exported with confirmation from the industry ministry.",
+    "url": "https://www.interfax.ru/russia/1138382"
+  },
+  {
+    "date": "2026-12-23",
     "topic": "China",
     "media": "Xinhua Index",
     "title": "Shandong port sulphur drops 3.25% to below CNY 3,000 per tonne",
