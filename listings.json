@@ -4596,5 +4596,43 @@
     "summary": "장소|포티·바투미·튀르키예 항구, 배송 제외\n절차|구매자 CIS → 판매자 CIS 및 SPA → 게시일 다음 날 창고 실물 확인 → SGS 및 POP → MT 103 결제\n가격|$520부터, 단위 미기재"
    }
   }
+ },
+ {
+  "id": 1098,
+  "source": "Tradewheel",
+  "title": "인도향 과립형 유황 월 50,000 MT 구매",
+  "area": "인도 · 캐나다",
+  "summary": "구매자|캐나다 밴쿠버 Maser Global Impex, 실제 생산자·공급자만. 선금성 수수료·등록비·서류비 지급 불가\n품목|밝은 황색 벌크 과립형 원료 유황 정기 공급. 괴상·분말 제외. 제목과 본문은 유황이나 품목란은 ICUMSA 45 설탕으로 상이\n사양|건조 기준 순도 ≥99.50%, 회분·탄소 각각 ≤0.05%, 수분 ≤3.00% (0.50% 초과분 송장 중량 비례 차감), 산도 ≤0.02%, 비소·셀레늄·텔루륨 상업적 무함유\n입도|+1 mm ≥95%, +5 mm ≤5%, 0.5–1.0 mm ≤5%, 0.5 mm 미만 없음\n견적|인도 양하항 미정 CFR/CIF 및 선적지 FOB 가능하면 둘 다. MT당 가격·원산지/생산자·선적항·일정·벌크 포장·CoA/SDS·선적 시 SGS 또는 동등 검사·LC 조건·유효기간 요청",
+  "side": 0,
+  "kind": "과립",
+  "term": "CFR / CIF / FOB",
+  "quantity": "월 50,000",
+  "posted_on": "2026-12-23",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-23",
+  "keywords": "India Canada Vancouver",
+  "translations": {
+   "en": {
+    "area": "India · Canada",
+    "title": "Monthly purchase of 50,000 MT granular sulphur for India",
+    "summary": "Buyer|Maser Global Impex, Vancouver, Canada. Actual producers or suppliers only. No advance, registration or document fees\nProduct|Regular bulk shipments of bright yellow granular crude sulphur only, no lump or powder. Title and brief specify sulphur but the product field says ICUMSA 45 sugar\nSpecifications|Dry purity ≥99.50%, ash and carbon each ≤0.05%, moisture ≤3.00% with proportional invoice weight deduction above 0.50%, acidity ≤0.02%, commercially free of arsenic, selenium and tellurium\nSize|+1 mm ≥95%, +5 mm ≤5%, 0.5–1.0 mm ≤5%, none below 0.5 mm\nQuote|Both CFR/CIF India (discharge port pending) and FOB loading point if possible. Include price per MT, origin/producer, loading port, schedule, bulk packing, CoA/SDS, SGS or equivalent at loading, LC terms and validity"
+   },
+   "ar": {
+    "area": "الهند · كندا",
+    "title": "شراء 50,000 MT من الكبريت الحبيبي شهرياً للهند",
+    "summary": "المشتري|Maser Global Impex في فانكوفر بكندا. المنتجون أو الموردون الفعليون فقط. لا رسوم مسبقة أو تسجيل أو مستندات\nالمنتج|توريد منتظم للكبريت الخام الأصفر الزاهي السائب حبيبات فقط، دون كتل أو مسحوق. العنوان والتفاصيل للكبريت لكن خانة المنتج تشير إلى سكر ICUMSA 45\nالمواصفات|النقاء الجاف 99.50% على الأقل، الرماد والكربون لكل منهما 0.05% كحد أقصى، الرطوبة حتى 3.00% مع خصم نسبي من وزن الفاتورة لما يتجاوز 0.50%، الحموضة حتى 0.02%، خال تجارياً من الزرنيخ والسيلينيوم والتيلوريوم\nالحجم|+1 mm بحد أدنى 95%، +5 mm بحد أقصى 5%، 0.5–1.0 mm حتى 5%، لا حبيبات أقل من 0.5 mm\nالعرض|يفضل تقديم CFR/CIF لميناء هندي يحدد لاحقا وFOB لنقطة التحميل مع سعر MT والمنشأ والمنتج وميناء التحميل والجدول والتعبئة السائبة وCoA/SDS وفحص SGS أو ما يعادله عند التحميل وشروط LC وصلاحية العرض"
+   },
+   "zh": {
+    "area": "印度 · 加拿大",
+    "title": "每月求购运往印度的颗粒硫磺 50,000 MT",
+    "summary": "买方|加拿大温哥华 Maser Global Impex，仅限实际生产商或供货商，不支付预付手续费、入围费或文件费\n产品|长期供应散装亮黄色颗粒原硫，不接受块状或粉状。标题和正文为硫磺，产品栏却标注 ICUMSA 45 白糖\n规格|干基纯度 ≥99.50%，灰分和碳各 ≤0.05%，水分 ≤3.00%（超过 0.50% 部分按比例扣减开票重量），酸度 ≤0.02%，商业标准无砷、硒、碲\n粒度|+1 mm ≥95%，+5 mm ≤5%，0.5–1.0 mm ≤5%，不得含小于 0.5 mm 的颗粒\n报价|尽可能同时提供印度卸港（待定）CFR/CIF和装货地FOB报价，列明每MT价格、产地/生产商、装港、船期、散装、CoA/SDS、装港SGS或同等检验、LC条款及有效期"
+   },
+   "ko": {
+    "area": "인도 · 캐나다",
+    "title": "인도향 과립형 유황 월 50,000 MT 구매",
+    "summary": "구매자|캐나다 밴쿠버 Maser Global Impex, 실제 생산자·공급자만. 선금성 수수료·등록비·서류비 지급 불가\n품목|밝은 황색 벌크 과립형 원료 유황 정기 공급. 괴상·분말 제외. 제목과 본문은 유황이나 품목란은 ICUMSA 45 설탕으로 상이\n사양|건조 기준 순도 ≥99.50%, 회분·탄소 각각 ≤0.05%, 수분 ≤3.00% (0.50% 초과분 송장 중량 비례 차감), 산도 ≤0.02%, 비소·셀레늄·텔루륨 상업적 무함유\n입도|+1 mm ≥95%, +5 mm ≤5%, 0.5–1.0 mm ≤5%, 0.5 mm 미만 없음\n견적|인도 양하항 미정 CFR/CIF 및 선적지 FOB 가능하면 둘 다. MT당 가격·원산지/생산자·선적항·일정·벌크 포장·CoA/SDS·선적 시 SGS 또는 동등 검사·LC 조건·유효기간 요청"
+   }
+  }
  }
 ]
