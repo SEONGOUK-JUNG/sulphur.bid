@@ -1,6 +1,14 @@
 const reports = [
   {
     "date": "2026-12-23",
+    "topic": "China",
+    "media": "OilChem via Mysteel",
+    "title": "China’s imported granular sulphur falls to CNY 3,430 per tonne",
+    "body": "OilChem reported a CNY 40 decline in the reference price for imported granular sulphur on 23 December, down 1.15%. Liquid sulphur moved higher in Shandong, where independent refinery auctions cleared at CNY 3,940–4,015 per tonne.",
+    "url": "https://www.mysteel.com/oilchem/a/26122317/D546D41D3540DD0A.html"
+  },
+  {
+    "date": "2026-12-23",
     "topic": "Russia",
     "media": "Interfax",
     "title": "Russia extends technical sulphur export restrictions through 31 March 2027",
