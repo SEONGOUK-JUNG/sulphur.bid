@@ -1,5 +1,13 @@
 const reports = [
   {
+    "date": "2026-12-24",
+    "topic": "China",
+    "media": "Xinhua Index",
+    "title": "Shandong port sulphur rebounds 3.70% to CNY 3,062.08 per tonne",
+    "body": "Xinhua reported a CNY 109.15 rise in the Shandong port spot price on 24 December. The increase more than reversed the previous session’s CNY 99.21 decline.",
+    "url": "https://www.cnfin.com/zs-lb/detail/20261224/4513541_1.html"
+  },
+  {
     "date": "2026-12-23",
     "topic": "China",
     "media": "OilChem via Mysteel",
