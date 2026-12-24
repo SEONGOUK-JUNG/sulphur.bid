@@ -8,6 +8,14 @@ const reports = [
     "url": "https://www.cnfin.com/zs-lb/detail/20261224/4513541_1.html"
   },
   {
+    "date": "2026-12-24",
+    "topic": "China",
+    "media": "Mysteel / OilChem",
+    "title": "Granular sulphur at Zhenjiang slips to CNY 3,415 per tonne",
+    "body": "OilChem put the port reference price CNY 15 below the previous session. Traders reported early deals near CNY 3,400 per tonne. More enquiries later in the day made lower-priced cargoes harder to find.",
+    "url": "https://nenghua.mysteel.com/a/26122416/207536C9923A57DF.html"
+  },
+  {
     "date": "2026-12-23",
     "topic": "China",
     "media": "OilChem via Mysteel",
@@ -62,6 +70,14 @@ const reports = [
     "title": "Imported granular sulphur falls to CNY 3,470 per tonne in China",
     "body": "OilChem put the reference price for imported granular sulphur at CNY 3,470 per tonne on 22 December, down CNY 30 or 0.86% from the previous assessment.",
     "url": "https://nenghua.mysteel.com/a/26122217/49DCB953E1706FDB.html"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "China",
+    "media": "S&P Global Energy",
+    "title": "Market participants expect China to resume sulphuric acid exports in January",
+    "body": "Producers and traders told Platts they expected shipments to resume on 1 January 2027. The date reflects market expectations. An analyst said domestic fertiliser demand would take priority, leaving only surplus acid available for export.",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/122226-china-likely-to-resume-sulfuric-acid-exports-in-january-2027-sources"
   },
   {
     "date": "2026-12-21",
