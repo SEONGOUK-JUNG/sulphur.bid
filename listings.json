@@ -5698,5 +5698,347 @@
     "summary": "공급|Lasith Lakhveer. 기술등급 순도 99.95%, 시험 50,000 MT 후 월 70,000 MT. 공증 전자 SPA 12개월 + R&E\n검사|구매자 지정 SGS가 터미널에서 Q&Q 검사. 출입 허가 비용 판매자 부담, SGS 전 선납 없음. 구매자별 식별코드와 날짜가 있는 화물 영상, Q&Q·COA·COO·SDS 제공\n결제·인수|SGS 확인 후 30%, 출항 전 B/L·수출·통관 서류 일체와 상환해 70%. 구매자 지정 국제 물류사로 인수 가능\n대상|거래 당사자 또는 검증된 수임인만. ICPO·CIS/KYC·POF 제출 준비 후 메시지나 SULFUR 댓글로 절차 요청"
    }
   }
+ },
+ {
+  "id": 1127,
+  "source": "Tradewheel",
+  "title": "체코 구매자 과립형 유황 15,000 MT 구매",
+  "area": "체코",
+  "summary": "견적 요청|Rostyslav Lizohubov. 회사 정보와 가격 견적 요청. 체코는 구매자 소재지이며 도착항 미기재",
+  "side": 0,
+  "kind": "과립",
+  "term": "",
+  "quantity": "15,000",
+  "posted_on": "2026-12-25",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-25",
+  "keywords": "Czech Republic",
+  "translations": {
+   "en": {
+    "area": "Czech Republic",
+    "title": "Czech buyer seeks 15,000 MT of granular sulphur",
+    "summary": "RFQ|Rostyslav Lizohubov requests company details and a price quote. Buyer based in Czechia, destination port unspecified"
+   },
+   "ar": {
+    "area": "التشيك",
+    "title": "مشترٍ في التشيك يطلب 15,000 MT من الكبريت المحبب",
+    "summary": "الطلب|يطلب Rostyslav Lizohubov بيانات الشركة وعرض سعر. التشيك مقر المشتري ولم يحدد ميناء الوصول"
+   },
+   "zh": {
+    "area": "捷克",
+    "title": "捷克买家求购15,000 MT颗粒硫磺",
+    "summary": "询价|Rostyslav Lizohubov要求提供公司资料及报价。捷克为买方所在地，未注明目的港"
+   },
+   "ko": {
+    "area": "체코",
+    "title": "체코 구매자 과립형 유황 15,000 MT 구매",
+    "summary": "견적 요청|Rostyslav Lizohubov. 회사 정보와 가격 견적 요청. 체코는 구매자 소재지이며 도착항 미기재"
+   }
+  }
+ },
+ {
+  "id": 1128,
+  "source": "Mercante",
+  "title": "히베이랑프레투 과립형 유황 99% 약 576톤 공급",
+  "area": "브라질",
+  "summary": "조건|상파울루주 히베이랑프레투 즉시 인수, 빅백. 최소 500톤, 톤당 R$ 6,450\n절차|계약용 SINTEGRA 제출, 서명 후 상차 일정 조율. 계좌 2개로 차량별 상차 전 선결제. 입금 확인 후 계약상 72시간 이내 상차, 통상 다음 날 상차 허용",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "약 576",
+  "posted_on": null,
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-25",
+  "keywords": "Brazil Ribeirao Preto",
+  "translations": {
+   "en": {
+    "area": "Brazil",
+    "title": "About 576 tonnes of 99% granular sulphur in Ribeirão Preto",
+    "summary": "Terms|Immediate pickup in Ribeirão Preto, São Paulo. Big bags, minimum 500 tonnes at R$ 6,450 per tonne\nProcess|Submit SINTEGRA for contract and schedule loading after signing. Payment into two accounts before each vehicle loads. Loading within 72 hours of payment confirmation under contract, usually cleared the next day"
+   },
+   "ar": {
+    "area": "البرازيل",
+    "title": "نحو 576 طناً من الكبريت المحبب بنقاء 99% في ريبيراو بريتو",
+    "summary": "الشروط|استلام فوري في ريبيراو بريتو بولاية ساو باولو. أكياس كبيرة وحد أدنى 500 طن بسعر R$ 6,450 للطن\nالإجراءات|تقديم SINTEGRA للعقد وجدولة التحميل بعد التوقيع. دفع مسبق إلى حسابين قبل تحميل كل مركبة. التحميل خلال 72 ساعة من تأكيد الدفع بموجب العقد وعادة يؤذن به في اليوم التالي"
+   },
+   "zh": {
+    "area": "巴西",
+    "title": "里贝朗普雷图供应约576吨99%颗粒硫磺",
+    "summary": "条件|圣保罗州里贝朗普雷图现货自提。大袋装，最低500吨，每吨R$ 6,450\n流程|提交SINTEGRA用于签约，签字后安排装车。分两个账户收款，每车装货前预付。合同规定确认到账后72小时内装车，通常次日放行"
+   },
+   "ko": {
+    "area": "브라질",
+    "title": "히베이랑프레투 과립형 유황 99% 약 576톤 공급",
+    "summary": "조건|상파울루주 히베이랑프레투 즉시 인수, 빅백. 최소 500톤, 톤당 R$ 6,450\n절차|계약용 SINTEGRA 제출, 서명 후 상차 일정 조율. 계좌 2개로 차량별 상차 전 선결제. 입금 확인 후 계약상 72시간 이내 상차, 통상 다음 날 상차 허용"
+   }
+  }
+ },
+ {
+  "id": 1129,
+  "source": "LinkedIn",
+  "title": "Khazean 보세창고 과립형 유황 8,000 MT 공급",
+  "area": "오만",
+  "summary": "재고|Deepak. 소하르항에서 약 180 km 거리\n결제|검사 후 결제. 제시가 $470, 가격 단위 미기재",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "8,000",
+  "posted_on": "2026-12-25",
+  "published_at": "2026-12-25T08:28:07.800Z",
+  "relative_label": null,
+  "collected": "2026-12-25",
+  "keywords": "Oman Sohar",
+  "translations": {
+   "en": {
+    "area": "Oman",
+    "title": "8,000 MT granular sulphur in Khazean bonded warehouse",
+    "summary": "Stock|Deepak. About 180 km from Sohar port\nPayment|After inspection. Quoted $470 without a pricing unit"
+   },
+   "ar": {
+    "area": "عُمان",
+    "title": "عرض 8,000 MT كبريت محبب في مستودع Khazean الجمركي",
+    "summary": "المخزون|Deepak. على بعد نحو 180 كم من ميناء صحار\nالدفع|بعد الفحص. السعر $470 دون تحديد وحدة التسعير"
+   },
+   "zh": {
+    "area": "阿曼",
+    "title": "Khazean保税仓供应8,000 MT颗粒硫磺",
+    "summary": "库存|Deepak。距苏哈尔港约180公里\n付款|检验后付款。报价$470，未注明计价单位"
+   },
+   "ko": {
+    "area": "오만",
+    "title": "Khazean 보세창고 과립형 유황 8,000 MT 공급",
+    "summary": "재고|Deepak. 소하르항에서 약 180 km 거리\n결제|검사 후 결제. 제시가 $470, 가격 단위 미기재"
+   }
+  }
+ },
+ {
+  "id": 1130,
+  "source": "LinkedIn",
+  "title": "중국 Zhengjiang항 과립형 유황 20,000 MT 구매",
+  "area": "중국",
+  "summary": "요청|Adela Le가 Freshdi 중국 구매자를 대신해 공급사 모집. 항구명은 원문 표기. 빅백, 중량 25 kg 초과\n조건|CFR, CIF 또는 FOB. L/C 또는 T/T. 댓글·메시지로 회신",
+  "side": 0,
+  "kind": "과립",
+  "term": "CFR / CIF / FOB",
+  "quantity": "20,000",
+  "posted_on": "2026-12-25",
+  "published_at": "2026-12-25T06:45:00.031Z",
+  "relative_label": null,
+  "collected": "2026-12-25",
+  "keywords": "China Zhengjiang",
+  "translations": {
+   "en": {
+    "area": "China",
+    "title": "20,000 MT granular sulphur sought for Zhengjiang Port, China",
+    "summary": "Request|Adela Le seeks suppliers for a Chinese buyer via Freshdi. Port as written. Big bags, weight over 25 kg\nTerms|CFR, CIF or FOB. L/C or T/T. Reply by comment or message"
+   },
+   "ar": {
+    "area": "الصين",
+    "title": "طلب 20,000 MT كبريت محبب لميناء Zhengjiang بالصين",
+    "summary": "الطلب|تبحث Adela Le عبر Freshdi عن موردين لمشترٍ صيني. اسم الميناء كما ورد. أكياس كبيرة بوزن يتجاوز 25 كغ\nالشروط|CFR أو CIF أو FOB والدفع L/C أو T/T. الرد بتعليق أو رسالة"
+   },
+   "zh": {
+    "area": "中国",
+    "title": "中国Zhengjiang港求购20,000 MT颗粒硫磺",
+    "summary": "需求|Adela Le通过Freshdi为中国买家征集供应商。港名按原文。大袋装，重量超过25公斤\n条件|CFR、CIF或FOB。L/C或T/T。评论或私信回复"
+   },
+   "ko": {
+    "area": "중국",
+    "title": "중국 Zhengjiang항 과립형 유황 20,000 MT 구매",
+    "summary": "요청|Adela Le가 Freshdi 중국 구매자를 대신해 공급사 모집. 항구명은 원문 표기. 빅백, 중량 25 kg 초과\n조건|CFR, CIF 또는 FOB. L/C 또는 T/T. 댓글·메시지로 회신"
+   }
+  }
+ },
+ {
+  "id": 1131,
+  "source": "LinkedIn",
+  "title": "오만·사우디아라비아산 괴상 유황 공급",
+  "area": "오만 · 사우디아라비아",
+  "summary": "결제|Deepak. 검사 후 지급 또는 일람불 신용장",
+  "side": 1,
+  "kind": "덩어리",
+  "term": "",
+  "quantity": "",
+  "posted_on": "2026-12-25",
+  "published_at": "2026-12-25T13:02:05.234Z",
+  "relative_label": null,
+  "collected": "2026-12-25",
+  "keywords": "Oman Saudi Arabia",
+  "translations": {
+   "en": {
+    "area": "Oman · Saudi Arabia",
+    "title": "Lump sulphur from Oman and Saudi Arabia",
+    "summary": "Payment|Deepak. Test and pay or sight LC"
+   },
+   "ar": {
+    "area": "عُمان · السعودية",
+    "title": "عرض كبريت كتل من عُمان والسعودية",
+    "summary": "الدفع|Deepak. الدفع بعد الاختبار أو اعتماد مستندي لدى الاطلاع"
+   },
+   "zh": {
+    "area": "阿曼 · 沙特阿拉伯",
+    "title": "供应阿曼及沙特阿拉伯产块状硫磺",
+    "summary": "付款|Deepak。检测后付款或即期信用证"
+   },
+   "ko": {
+    "area": "오만 · 사우디아라비아",
+    "title": "오만·사우디아라비아산 괴상 유황 공급",
+    "summary": "결제|Deepak. 검사 후 지급 또는 일람불 신용장"
+   }
+  }
+ },
+ {
+  "id": 1132,
+  "source": "LinkedIn",
+  "title": "과립형 유황 99.95% 월 50,000–100,000 MT CIF 공급",
+  "area": "지역 미기재",
+  "summary": "가격|Buket Onercan. 연말 제시가 USD 555/MT, 도착항·운송 거리에 따라 최종 가격 변동\n계약|12개월, 연 600,000–1,200,000 MT. 비료 제조사·산업 수요처·무역사·수입사 대상. 구매력 확인 및 LOI·CIS 제출 필수",
+  "side": 1,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "월 50,000–100,000",
+  "posted_on": "2026-12-25",
+  "published_at": "2026-12-25T08:05:20.694Z",
+  "relative_label": null,
+  "collected": "2026-12-25",
+  "keywords": "",
+  "translations": {
+   "en": {
+    "area": "Location unspecified",
+    "title": "99.95% granular sulphur, 50,000–100,000 MT monthly CIF",
+    "summary": "Price|Buket Onercan. Year-end indication USD 555/MT subject to destination port and shipping distance\nContract|12 months, 600,000–1,200,000 MT annually. Fertiliser producers, industrial users, traders and importers must have verifiable purchasing capacity and submit LOI and CIS"
+   },
+   "ar": {
+    "area": "الموقع غير محدد",
+    "title": "عرض كبريت محبب 99.95% بكمية 50,000–100,000 MT شهرياً CIF",
+    "summary": "السعر|Buket Onercan. سعر نهاية العام USD 555/MT يتغير حسب ميناء الوجهة ومسافة الشحن\nالعقد|12 شهراً، 600,000–1,200,000 MT سنوياً. لمصنعي الأسمدة والمستهلكين الصناعيين والتجار والمستوردين مع إثبات القدرة الشرائية وتقديم LOI وCIS"
+   },
+   "zh": {
+    "area": "地区未注明",
+    "title": "供应99.95%颗粒硫磺每月50,000–100,000 MT CIF",
+    "summary": "价格|Buket Onercan。年末报价USD 555/MT，最终价格随目的港及航程变化\n合同|12个月，年供应600,000–1,200,000 MT。面向化肥厂、工业用户、贸易商及进口商，须可核实采购能力并提交LOI和CIS"
+   },
+   "ko": {
+    "area": "지역 미기재",
+    "title": "과립형 유황 99.95% 월 50,000–100,000 MT CIF 공급",
+    "summary": "가격|Buket Onercan. 연말 제시가 USD 555/MT, 도착항·운송 거리에 따라 최종 가격 변동\n계약|12개월, 연 600,000–1,200,000 MT. 비료 제조사·산업 수요처·무역사·수입사 대상. 구매력 확인 및 LOI·CIS 제출 필수"
+   }
+  }
+ },
+ {
+  "id": 1133,
+  "source": "LinkedIn",
+  "title": "정유소 직공급 과립형 유황·괴상 유황 99.8% FOB",
+  "area": "지역 미기재",
+  "summary": "공급|Chemora Nex. 대량 공급, LC 또는 TT. 무역사·유통사·비료 제조사·산업 구매자 대상",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "",
+  "posted_on": "2026-12-25",
+  "published_at": "2026-12-25T07:48:11.026Z",
+  "relative_label": null,
+  "collected": "2026-12-25",
+  "keywords": "",
+  "translations": {
+   "en": {
+    "area": "Location unspecified",
+    "title": "99.8% granular and lump sulphur direct from refineries FOB",
+    "summary": "Supply|Chemora Nex. Bulk supply, LC or TT. Traders, distributors, fertiliser producers and industrial buyers invited"
+   },
+   "ar": {
+    "area": "الموقع غير محدد",
+    "title": "كبريت محبب وكتل بنقاء 99.8% مباشرة من المصافي FOB",
+    "summary": "العرض|Chemora Nex. كميات كبيرة والدفع LC أو TT. للتجار والموزعين ومصنعي الأسمدة والمشترين الصناعيين"
+   },
+   "zh": {
+    "area": "地区未注明",
+    "title": "炼厂直供99.8%颗粒硫磺及块状硫磺 FOB",
+    "summary": "供应|Chemora Nex。大批量供应，LC或TT。面向贸易商、分销商、化肥厂及工业买家"
+   },
+   "ko": {
+    "area": "지역 미기재",
+    "title": "정유소 직공급 과립형 유황·괴상 유황 99.8% FOB",
+    "summary": "공급|Chemora Nex. 대량 공급, LC 또는 TT. 무역사·유통사·비료 제조사·산업 구매자 대상"
+   }
+  }
+ },
+ {
+  "id": 1134,
+  "source": "LinkedIn",
+  "title": "인도 및 세계 각 항구로 과립형 유황·괴상 유황 공급",
+  "area": "인도 · 전 세계",
+  "summary": "공급|Shanthabai Exports. 정유소 및 화물 소유권자 연계. 인도 모든 항구 및 세계 안전항, 결제 조건 협의\n문의|구매자·무역사·소유권자는 등급·물량·도착항 제시",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "",
+  "posted_on": "2026-12-25",
+  "published_at": "2026-12-25T07:37:04.758Z",
+  "relative_label": null,
+  "collected": "2026-12-25",
+  "keywords": "India worldwide",
+  "translations": {
+   "en": {
+    "area": "India · Worldwide",
+    "title": "Granular and lump sulphur for India and worldwide ports",
+    "summary": "Supply|Shanthabai Exports via refineries and title holders. Any Indian port or safe port worldwide, flexible payment\nEnquiry|Buyers, traders and title holders to specify grade, volume and destination port"
+   },
+   "ar": {
+    "area": "الهند · العالم",
+    "title": "عرض كبريت محبب وكتل لموانئ الهند والعالم",
+    "summary": "العرض|Shanthabai Exports عبر المصافي وأصحاب الملكية. أي ميناء هندي أو ميناء آمن عالمياً ودفع مرن\nالاستفسار|يحدد المشترون والتجار وأصحاب الملكية الدرجة والكمية وميناء الوصول"
+   },
+   "zh": {
+    "area": "印度 · 全球",
+    "title": "向印度及全球港口供应颗粒硫磺和块状硫磺",
+    "summary": "供应|Shanthabai Exports通过炼厂及货权人供货，印度任何港口或全球安全港，付款方式可协商\n询价|买家、贸易商和货权人请提供等级、数量及目的港"
+   },
+   "ko": {
+    "area": "인도 · 전 세계",
+    "title": "인도 및 세계 각 항구로 과립형 유황·괴상 유황 공급",
+    "summary": "공급|Shanthabai Exports. 정유소 및 화물 소유권자 연계. 인도 모든 항구 및 세계 안전항, 결제 조건 협의\n문의|구매자·무역사·소유권자는 등급·물량·도착항 제시"
+   }
+  }
+ },
+ {
+  "id": 1135,
+  "source": "LinkedIn",
+  "title": "카자흐스탄산 과립형 유황 229 MT 포티항 FOB 현물",
+  "area": "카자흐스탄 · 조지아",
+  "summary": "재고|Mohamed Ramadan. 포티항 빅백 10컨테이너, 순도 97.15%, USD 490/MT. 즉시 선적 가능\n절차|구매자 LOI·CIS 제출 후 SWIFT MT199/799로 POF 제시. 판매자는 은행을 통해 POP와 위치 회신\n검사|계약 서명 및 은행 간 SWIFT MT199 자금 확인 후 항구 검사 허용. 절차에 따라 LOI·CIS 접수 후 2026년 12월 4일자 SGS 보고서 제공\n결제|검사 통과 후 100% 또는 일람불 DLC. 수입·유통·비료·황산·화학·무역 업체 대상",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "229",
+  "posted_on": "2026-12-25",
+  "published_at": "2026-12-25T11:45:07.663Z",
+  "relative_label": null,
+  "collected": "2026-12-25",
+  "keywords": "Kazakhstan Georgia Poti",
+  "translations": {
+   "en": {
+    "area": "Kazakhstan · Georgia",
+    "title": "229 MT Kazakh granular sulphur spot FOB Poti",
+    "summary": "Stock|Mohamed Ramadan. Big bags in 10 containers at Poti, 97.15% purity, USD 490/MT. Ready to ship\nProcedure|Buyer submits LOI and CIS then POF via SWIFT MT199/799. Seller returns POP and location through banks\nInspection|Port access after contract signature and bank-to-bank POF confirmation by SWIFT MT199. SGS report dated 4 December 2026 offered after LOI and CIS subject to procedure\nPayment|100% after successful inspection or sight DLC. For importers, distributors, fertiliser, sulphuric acid, chemical and trading firms"
+   },
+   "ar": {
+    "area": "كازاخستان · جورجيا",
+    "title": "عرض فوري 229 MT كبريت كازاخي محبب FOB بوتي",
+    "summary": "المخزون|Mohamed Ramadan. أكياس كبيرة في 10 حاويات بميناء بوتي، نقاء 97.15% وسعر USD 490/MT جاهز للشحن\nالإجراءات|يقدم المشتري LOI وCIS ثم POF عبر SWIFT MT199/799 ويرسل البائع POP والموقع عبر البنوك\nالفحص|في الميناء بعد توقيع العقد وتأكيد POF بين البنكين عبر SWIFT MT199. يتاح تقرير SGS بتاريخ 4 ديسمبر 2026 بعد LOI وCIS وفق الإجراءات\nالدفع|100% بعد نجاح الفحص أو DLC لدى الاطلاع. للمستوردين والموزعين وشركات الأسمدة وحمض الكبريتيك والكيماويات والتجارة"
+   },
+   "zh": {
+    "area": "哈萨克斯坦 · 格鲁吉亚",
+    "title": "哈萨克斯坦颗粒硫磺现货229 MT FOB波季港",
+    "summary": "库存|Mohamed Ramadan。波季港10个集装箱，大袋装，纯度97.15%，USD 490/MT，可立即发运\n流程|买方提交LOI和CIS后通过SWIFT MT199/799提供POF。卖方通过银行回复POP和货物位置\n检验|签约并由银行间通过SWIFT MT199确认POF后可在港口验货。按流程收到LOI和CIS后提供2026年12月4日的SGS报告\n付款|验货合格后付100%或即期DLC。面向进口商、分销商、化肥、硫酸、化工及贸易企业"
+   },
+   "ko": {
+    "area": "카자흐스탄 · 조지아",
+    "title": "카자흐스탄산 과립형 유황 229 MT 포티항 FOB 현물",
+    "summary": "재고|Mohamed Ramadan. 포티항 빅백 10컨테이너, 순도 97.15%, USD 490/MT. 즉시 선적 가능\n절차|구매자 LOI·CIS 제출 후 SWIFT MT199/799로 POF 제시. 판매자는 은행을 통해 POP와 위치 회신\n검사|계약 서명 및 은행 간 SWIFT MT199 자금 확인 후 항구 검사 허용. 절차에 따라 LOI·CIS 접수 후 2026년 12월 4일자 SGS 보고서 제공\n결제|검사 통과 후 100% 또는 일람불 DLC. 수입·유통·비료·황산·화학·무역 업체 대상"
+   }
+  }
  }
 ]
