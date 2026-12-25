@@ -1,5 +1,13 @@
 const reports = [
   {
+    "date": "2026-12-25",
+    "topic": "China",
+    "media": "Mysteel / OilChem",
+    "title": "Spot trade slows at Yangtze ports as granular sulphur buyers pull back",
+    "body": "OilChem reported that buyers looking for lower prices on the morning of 25 December found few willing sellers. Enquiries faded as buyers deferred purchases and cargo holders showed little urgency to sell.",
+    "url": "https://nenghua.mysteel.com/a/26122514/81ED72BBD3BB7837.html"
+  },
+  {
     "date": "2026-12-24",
     "topic": "China",
     "media": "Xinhua Index",
