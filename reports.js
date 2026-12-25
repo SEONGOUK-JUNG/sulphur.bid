@@ -80,6 +80,14 @@ const reports = [
     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/122226-china-likely-to-resume-sulfuric-acid-exports-in-january-2027-sources"
   },
   {
+    "date": "2026-12-22",
+    "topic": "Indonesia",
+    "media": "Shanghai Metals Market",
+    "title": "Five nickel and cobalt smelters account for over 60% of Indonesia’s sulphur import bill",
+    "body": "SMM identified 93 Indonesian sulphur importers in January–November 2026. Together they imported about $3.206 billion worth of sulphur. The five largest buyers by value were all nickel and cobalt smelters. Over the same period, 16 companies imported about $173 million worth of sulphuric acid.",
+    "url": "https://news.metal.com/id/newscontent/2C4LIGF5UONTTHHU73CQUNCQT6XQAIXACY7LG5Y-smm-analisis-sulfur-tinjauan-tahunan-rantai-industri-sulfur-2026-pertama-melipatgandakan-kemudian-menurun-setengahnya"
+  },
+  {
     "date": "2026-12-21",
     "topic": "Port stocks",
     "media": "Mysteel",
