@@ -3,6 +3,14 @@ const reports = [
     "date": "2026-12-25",
     "topic": "China",
     "media": "Mysteel / OilChem",
+    "title": "China’s port sulphur stocks fall to 1,064,900 tonnes",
+    "body": "OilChem reported that Chinese ports held 0.44% less sulphur than in the previous reporting period and 48.83% less than a year earlier. Its 25 December market review also noted that Longkou expected the Golden Wings to call with liquid sulphur.",
+    "url": "https://www.mysteel.com/oilchem/a/26122516/B3C06695C6034A95.html"
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "China",
+    "media": "Mysteel / OilChem",
     "title": "Spot trade slows at Yangtze ports as granular sulphur buyers pull back",
     "body": "OilChem reported that buyers looking for lower prices on the morning of 25 December found few willing sellers. Enquiries faded as buyers deferred purchases and cargo holders showed little urgency to sell.",
     "url": "https://nenghua.mysteel.com/a/26122514/81ED72BBD3BB7837.html"
