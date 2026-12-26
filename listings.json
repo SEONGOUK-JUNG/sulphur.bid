@@ -6306,5 +6306,43 @@
     "summary": "공급|NOVIA EXPORT가 해외 바이어와 공급자를 연결하며 장기 거래 문의 접수"
    }
   }
+ },
+ {
+  "id": 1143,
+  "source": "LinkedIn",
+  "title": "오만산 과립형 유황 공급",
+  "area": "오만",
+  "summary": "판매 제안|Linda Linda가 해외 구매자·수입사·유통사·최종 수요처를 대상으로 장기 거래를 희망합니다. 상세 조건은 직접 메시지로 협의합니다.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "",
+  "posted_on": "2026-12-26",
+  "published_at": "2026-12-26T04:04:57.167Z",
+  "relative_label": null,
+  "collected": "2026-12-26",
+  "keywords": "Oman",
+  "translations": {
+   "en": {
+    "area": "Oman",
+    "title": "Omani granular sulphur offered for export",
+    "summary": "Offer|Linda Linda invites international buyers, importers, distributors and end users to discuss commercial terms and long-term supply by direct message."
+   },
+   "ar": {
+    "area": "عُمان",
+    "title": "عرض كبريت محبب عُماني المنشأ للتصدير",
+    "summary": "العرض|تدعو Linda Linda المشترين الدوليين والمستوردين والموزعين والمستخدمين النهائيين إلى مناقشة الشروط التجارية والتوريد طويل الأجل عبر رسالة مباشرة."
+   },
+   "zh": {
+    "area": "阿曼",
+    "title": "供应阿曼产颗粒硫磺",
+    "summary": "供应|Linda Linda面向海外买家、进口商、分销商及终端用户寻求长期合作。具体商务条件通过私信洽谈。"
+   },
+   "ko": {
+    "area": "오만",
+    "title": "오만산 과립형 유황 공급",
+    "summary": "판매 제안|Linda Linda가 해외 구매자·수입사·유통사·최종 수요처를 대상으로 장기 거래를 희망합니다. 상세 조건은 직접 메시지로 협의합니다."
+   }
+  }
  }
 ]
