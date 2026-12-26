@@ -2,6 +2,14 @@ const reports = [
   {
     "date": "2026-12-25",
     "topic": "China",
+    "media": "Mysteel / OilChem",
+    "title": "Zhenjiang granular sulphur rebounds to CNY 3,450 per tonne",
+    "body": "OilChem raised its 25 December reference price by CNY 35 per tonne as cheaper cargoes became scarce at Zhenjiang. Prices at Dafeng followed the move despite limited evidence of local deals.",
+    "url": "https://nenghua.mysteel.com/a/26122516/F5D654882EFE9337.html"
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "China",
     "media": "Xinhua Index",
     "title": "Shandong port sulphur edges up 0.20% to CNY 3,068.06 per tonne",
     "body": "The Xinhua benchmark for spot sulphur at Shandong ports rose by CNY 5.98 per tonne on 25 December. The gain followed a 3.70% rebound the previous trading day.",
