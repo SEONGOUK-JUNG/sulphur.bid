@@ -2,6 +2,14 @@ const reports = [
   {
     "date": "2026-12-25",
     "topic": "China",
+    "media": "Xinhua Index",
+    "title": "Shandong port sulphur edges up 0.20% to CNY 3,068.06 per tonne",
+    "body": "The Xinhua benchmark for spot sulphur at Shandong ports rose by CNY 5.98 per tonne on 25 December. The gain followed a 3.70% rebound the previous trading day.",
+    "url": "https://www.cnfin.com/dz-lb/detail/20261225/4514044_1.html"
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "China",
     "media": "Mysteel / OilChem",
     "title": "China’s port sulphur stocks fall to 1,064,900 tonnes",
     "body": "OilChem reported that Chinese ports held 0.44% less sulphur than in the previous reporting period and 48.83% less than a year earlier. Its 25 December market review also noted that Longkou expected the Golden Wings to call with liquid sulphur.",
