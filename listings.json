@@ -6344,5 +6344,43 @@
     "summary": "판매 제안|Linda Linda가 해외 구매자·수입사·유통사·최종 수요처를 대상으로 장기 거래를 희망합니다. 상세 조건은 직접 메시지로 협의합니다."
    }
   }
+ },
+ {
+  "id": 1144,
+  "source": "LinkedIn",
+  "title": "파블로다르 FCA 과립형 유황 2,000톤 공급",
+  "area": "카자흐스탄",
+  "summary": "공급|Deepak. 인도 가능 물량 2,000톤. 제시 가격 470으로 통화와 가격 단위는 미기재\n결제|검사 후 T/T",
+  "side": 1,
+  "kind": "과립",
+  "term": "FCA",
+  "quantity": "2,000",
+  "posted_on": "2026-12-26",
+  "published_at": "2026-12-26T09:07:50.674Z",
+  "relative_label": null,
+  "collected": "2026-12-26",
+  "keywords": "Kazakhstan Pavlodar",
+  "translations": {
+   "en": {
+    "area": "Kazakhstan",
+    "title": "2,000 tons of granular sulphur available FCA Pavlodar",
+    "summary": "Offer|Deepak. Ready stock of 2,000 tons. Quoted price 470, currency and price unit unspecified\nPayment|T/T after inspection"
+   },
+   "ar": {
+    "area": "كازاخستان",
+    "title": "عرض 2,000 طن من الكبريت المحبب FCA بافلودار",
+    "summary": "العرض|Deepak. الكمية المتاحة 2,000 طن. السعر 470 دون تحديد العملة أو وحدة التسعير\nالدفع|تحويل T/T بعد الفحص"
+   },
+   "zh": {
+    "area": "哈萨克斯坦",
+    "title": "供应2,000吨颗粒硫磺 FCA巴甫洛达尔",
+    "summary": "供应|Deepak。现货2,000吨。报价470，未注明币种及计价单位\n付款|检验后T/T"
+   },
+   "ko": {
+    "area": "카자흐스탄",
+    "title": "파블로다르 FCA 과립형 유황 2,000톤 공급",
+    "summary": "공급|Deepak. 인도 가능 물량 2,000톤. 제시 가격 470으로 통화와 가격 단위는 미기재\n결제|검사 후 T/T"
+   }
+  }
  }
 ]
