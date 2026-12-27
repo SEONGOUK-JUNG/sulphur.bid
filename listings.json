@@ -6534,5 +6534,43 @@
     "summary": "공급|SPIDAN PETROLINK. 이란 내수 및 수출용, 농업·비료·화학 산업용\n인도 가격|마슈하드 USD 265 + 5/MT, 림단 USD 315/MT. 공급·인도는 확인 필요. 대량 주문 및 가격·인도 일정은 무역팀에 문의"
    }
   }
+ },
+ {
+  "id": 1149,
+  "source": "Tradewheel",
+  "title": "일본에서 중국향 과립형 유황 CIF 견적 요청",
+  "area": "일본 · 중국",
+  "summary": "구매 문의|일본 게시자가 중국의 잠재 구매자를 위해 산업용 과립형 유황 견적 요청\n순도|최소 99.95%\n목표가|중국 CIF USD 300/MT, 도착항 미기재\n수량|협의 예정\n회신 요청|목표가 공급 가능 여부, 최신 제품 사양서, 시험성적서(COA), 공급 가능 수량",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "",
+  "posted_on": "2026-12-27",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-27",
+  "keywords": "Japan China",
+  "translations": {
+   "en": {
+    "area": "Japan · China",
+    "title": "Japan enquiry for granular sulphur on CIF China terms",
+    "summary": "RFQ|A requester in Japan seeks industrial-grade granular sulphur for a prospective buyer in China.\nPurity|Minimum 99.95%\nTarget|USD 300/MT CIF China, port unspecified\nQuantity|To be negotiated\nRequested response|Confirm whether the target is achievable and provide current specifications, COA and available volume."
+   },
+   "ar": {
+    "area": "اليابان · الصين",
+    "title": "طلب من اليابان لتسعير الكبريت المحبب بشروط CIF الصين",
+    "summary": "الطلب|جهة في اليابان تبحث عن كبريت محبب من الدرجة الصناعية لمشترٍ محتمل في الصين\nالنقاء|99.95% على الأقل\nالسعر المستهدف|USD 300/MT بنظام CIF الصين دون تحديد الميناء\nالكمية|قيد التفاوض\nالمطلوب|تأكيد إمكانية التوريد بالسعر المستهدف وتقديم أحدث المواصفات وشهادة التحليل COA والكمية المتاحة"
+   },
+   "zh": {
+    "area": "日本 · 中国",
+    "title": "日本询购工业级颗粒硫磺，CIF 中国",
+    "summary": "询价|日本询价方为中国潜在买家采购工业级颗粒硫磺\n纯度|至少99.95%\n目标价|CIF 中国 USD 300/MT，未指定港口\n数量|待商议\n回复要求|确认能否按目标价供货，并提供最新产品规格、分析证书（COA）和可供数量。"
+   },
+   "ko": {
+    "area": "일본 · 중국",
+    "title": "일본에서 중국향 과립형 유황 CIF 견적 요청",
+    "summary": "구매 문의|일본 게시자가 중국의 잠재 구매자를 위해 산업용 과립형 유황 견적 요청\n순도|최소 99.95%\n목표가|중국 CIF USD 300/MT, 도착항 미기재\n수량|협의 예정\n회신 요청|목표가 공급 가능 여부, 최신 제품 사양서, 시험성적서(COA), 공급 가능 수량"
+   }
+  }
  }
 ]
