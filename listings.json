@@ -6572,5 +6572,271 @@
     "summary": "구매 문의|일본 게시자가 중국의 잠재 구매자를 위해 산업용 과립형 유황 견적 요청\n순도|최소 99.95%\n목표가|중국 CIF USD 300/MT, 도착항 미기재\n수량|협의 예정\n회신 요청|목표가 공급 가능 여부, 최신 제품 사양서, 시험성적서(COA), 공급 가능 수량"
    }
   }
+ },
+ {
+  "id": 1150,
+  "source": "LinkedIn",
+  "title": "오만 선적 완료 과립형 유황 63,000 MT 공급",
+  "area": "오만",
+  "summary": "게시자|T. M. Sebastian Munduvangan\n거래 조건|오만에 있는 선박에 이미 적재된 물량으로 구매자 문의 요청.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "63,000",
+  "posted_on": "2026-12-27",
+  "published_at": "2026-12-27T10:54:20.041Z",
+  "relative_label": null,
+  "collected": "2026-12-27",
+  "keywords": "Oman",
+  "translations": {
+   "en": {
+    "area": "Oman",
+    "title": "63,000 MT granular sulphur aboard a vessel in Oman",
+    "summary": "Posted by|T. M. Sebastian Munduvangan\nTerms|Cargo already loaded in Oman. Buyers invited to enquire."
+   },
+   "ar": {
+    "area": "عمان",
+    "title": "63,000 MT كبريت محبب على سفينة في عمان",
+    "summary": "الناشر|T. M. Sebastian Munduvangan\nالشروط|الشحنة محملة بالفعل على سفينة في عمان والمشترون مدعوون للاستفسار."
+   },
+   "zh": {
+    "area": "阿曼",
+    "title": "阿曼船上颗粒硫磺63,000 MT现货",
+    "summary": "发布者|T. M. Sebastian Munduvangan\n交易条件|货物已装船，船在阿曼，欢迎买方询价。"
+   },
+   "ko": {
+    "area": "오만",
+    "title": "오만 선적 완료 과립형 유황 63,000 MT 공급",
+    "summary": "게시자|T. M. Sebastian Munduvangan\n거래 조건|오만에 있는 선박에 이미 적재된 물량으로 구매자 문의 요청."
+   }
+  }
+ },
+ {
+  "id": 1151,
+  "source": "LinkedIn",
+  "title": "수출용 과립형 유황 재고 1,000 MT",
+  "area": "미기재",
+  "summary": "게시자|Majid Esmaeili\n거래 조건|창고 보유분으로 점보백 포장. 견적을 위해 필요 물량과 희망 인도 조건 요청.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "1,000",
+  "posted_on": "2026-12-27",
+  "published_at": "2026-12-27T10:01:44.979Z",
+  "relative_label": null,
+  "collected": "2026-12-27",
+  "keywords": "",
+  "translations": {
+   "en": {
+    "area": "Not specified",
+    "title": "1,000 MT granular sulphur for export",
+    "summary": "Posted by|Majid Esmaeili\nTerms|Warehouse stock in jumbo bags. Specify volume and preferred delivery terms for a quote."
+   },
+   "ar": {
+    "area": "غير محدد",
+    "title": "1,000 MT كبريت محبب للتصدير",
+    "summary": "الناشر|Majid Esmaeili\nالشروط|مخزون في أكياس جامبو بالمستودع. حدد الكمية وشروط التسليم المفضلة لعرض السعر."
+   },
+   "zh": {
+    "area": "未注明",
+    "title": "出口颗粒硫磺库存1,000 MT",
+    "summary": "发布者|Majid Esmaeili\n交易条件|仓库现货，吨袋包装。请提供所需数量和交货条件以获取报价。"
+   },
+   "ko": {
+    "area": "미기재",
+    "title": "수출용 과립형 유황 재고 1,000 MT",
+    "summary": "게시자|Majid Esmaeili\n거래 조건|창고 보유분으로 점보백 포장. 견적을 위해 필요 물량과 희망 인도 조건 요청."
+   }
+  }
+ },
+ {
+  "id": 1152,
+  "source": "LinkedIn",
+  "title": "오만 항구 한정 과립형 유황 CIF 공급",
+  "area": "오만",
+  "summary": "게시자|Parnian Shariatpoor\n거래 조건|적격 해외 구매자 및 위임 대리인 대상. 오만 항구만 가능. 금융수단 검증 및 계약 완료 후 10–15일 내 선적. SBLC, 일람불 LC 또는 BG. 장기 계약은 일 년 만기 SBLC 또는 BG와 월별 MT103 정산 협의 가능. 보증, 구매자 의무, 품질·분석 요건은 SPA에 명시.",
+  "side": 1,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "",
+  "posted_on": "2026-12-27",
+  "published_at": "2026-12-27T07:09:41.414Z",
+  "relative_label": null,
+  "collected": "2026-12-27",
+  "keywords": "Oman",
+  "translations": {
+   "en": {
+    "area": "Oman",
+    "title": "Granular sulphur available CIF Oman only",
+    "summary": "Posted by|Parnian Shariatpoor\nTerms|Qualified international buyers and mandates. Oman ports only. Ship 10–15 days after instrument verification and contract completion. SBLC, sight LC or BG. Long-term deals may use a one-year SBLC or BG with monthly MT103 settlement. SPA governs guarantees, buyer duties, quality and tests."
+   },
+   "ar": {
+    "area": "عمان",
+    "title": "كبريت محبب CIF لموانئ عمان فقط",
+    "summary": "الناشر|Parnian Shariatpoor\nالشروط|للمشترين الدوليين المؤهلين وممثليهم بموانئ عمان فقط. الشحن خلال 10–15 يوماً بعد التحقق من الأداة وإتمام العقد. SBLC أو LC عند الاطلاع أو BG. للعقود الطويلة يمكن بحث SBLC أو BG لسنة مع تسوية شهرية عبر MT103. يحدد SPA الضمانات والتزامات المشتري والجودة والفحوص."
+   },
+   "zh": {
+    "area": "阿曼",
+    "title": "颗粒硫磺仅供阿曼港口 CIF",
+    "summary": "发布者|Parnian Shariatpoor\n交易条件|仅限阿曼港口，面向合格国际买家及授权代表。金融工具核验及合同完成后10–15天装运。接受SBLC、即期LC或BG。长期可议一年期SBLC或BG，按月MT103结算。担保、买方义务、质量及化验按SPA约定。"
+   },
+   "ko": {
+    "area": "오만",
+    "title": "오만 항구 한정 과립형 유황 CIF 공급",
+    "summary": "게시자|Parnian Shariatpoor\n거래 조건|적격 해외 구매자 및 위임 대리인 대상. 오만 항구만 가능. 금융수단 검증 및 계약 완료 후 10–15일 내 선적. SBLC, 일람불 LC 또는 BG. 장기 계약은 일 년 만기 SBLC 또는 BG와 월별 MT103 정산 협의 가능. 보증, 구매자 의무, 품질·분석 요건은 SPA에 명시."
+   }
+  }
+ },
+ {
+  "id": 1153,
+  "source": "LinkedIn",
+  "title": "과립형 유황 최소 50,000 MT 직접 공급사 모집",
+  "area": "조지아 · 오만 · 튀르키예",
+  "summary": "게시자|Abylaikhan Mukhtar\n거래 조건|포티·소하르·메르신. 실물 재고 및 최근 SGS 보고서 필수. 중개인 및 다단계 중개 불가. 판매자에게 선지급 없음. 기타 결제 조건은 구매자와 협의. 판매자 부담 고정 수수료 USD 10/MT, 협상 불가.",
+  "side": 0,
+  "kind": "과립",
+  "term": "",
+  "quantity": "최소 50,000",
+  "posted_on": "2026-12-27",
+  "published_at": "2026-12-27T06:40:00.995Z",
+  "relative_label": null,
+  "collected": "2026-12-27",
+  "keywords": "Georgia Oman Turkey",
+  "translations": {
+   "en": {
+    "area": "Georgia · Oman · Türkiye",
+    "title": "Seeking direct granular sulphur suppliers, minimum 50,000 MT",
+    "summary": "Posted by|Abylaikhan Mukhtar\nTerms|Poti, Sohar or Mersin. Physical stock and recent SGS report required. No intermediaries or chains. No advance payment to seller. Other payment terms negotiable with buyer. Seller pays fixed USD 10/MT commission, non-negotiable."
+   },
+   "ar": {
+    "area": "جورجيا · عمان · تركيا",
+    "title": "مطلوب مورد مباشر للكبريت المحبب بحد أدنى 50,000 MT",
+    "summary": "الناشر|Abylaikhan Mukhtar\nالشروط|بوتي أو صحار أو مرسين. يشترط مخزون فعلي وتقرير SGS حديث. لا وسطاء ولا سلاسل ولا دفعة مقدمة للبائع. باقي شروط الدفع بالتفاوض مع المشتري. عمولة ثابتة على البائع USD 10/MT غير قابلة للتفاوض."
+   },
+   "zh": {
+    "area": "格鲁吉亚 · 阿曼 · 土耳其",
+    "title": "直采颗粒硫磺至少50,000 MT",
+    "summary": "发布者|Abylaikhan Mukhtar\n交易条件|波季、苏哈尔或梅尔辛。要求实际库存和近期SGS报告。拒绝中间商及多层转手。买方不预付，其他支付条件可与买方商议。卖方承担固定佣金USD 10/MT，不可议价。"
+   },
+   "ko": {
+    "area": "조지아 · 오만 · 튀르키예",
+    "title": "과립형 유황 최소 50,000 MT 직접 공급사 모집",
+    "summary": "게시자|Abylaikhan Mukhtar\n거래 조건|포티·소하르·메르신. 실물 재고 및 최근 SGS 보고서 필수. 중개인 및 다단계 중개 불가. 판매자에게 선지급 없음. 기타 결제 조건은 구매자와 협의. 판매자 부담 고정 수수료 USD 10/MT, 협상 불가."
+   }
+  }
+ },
+ {
+  "id": 1154,
+  "source": "LinkedIn",
+  "title": "전 세계 과립형 유황·괴상 유황 CIF 공급",
+  "area": "전 세계",
+  "summary": "게시자|Bilal Aftab\n거래 조건|적격 직접 구매자 및 조달팀과 생산자 연결. 산업용 또는 농업용. 시험 선적 및 장기 계약. 수량·도착항·기간에 따른 참고가 USD 480–550/MT. SBLC MT760 또는 2% TCF. SPA, 검증 가능한 PPOP, 선적·하역 시 SGS 검사, NCNDA/IMFPA 수수료 보호.",
+  "side": 1,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "",
+  "posted_on": "2026-12-27",
+  "published_at": "2026-12-27T09:00:26.138Z",
+  "relative_label": null,
+  "collected": "2026-12-27",
+  "keywords": "Worldwide",
+  "translations": {
+   "en": {
+    "area": "Worldwide",
+    "title": "Granular and lump sulphur CIF worldwide",
+    "summary": "Posted by|Bilal Aftab\nTerms|Connects qualified direct buyers and procurement teams with producers. Industrial or agricultural grades. Trial or long term. Indicative USD 480–550/MT by quantity, port and duration. SBLC MT760 or 2% TCF. SPA, verifiable PPOP, SGS at loading/discharge, NCNDA/IMFPA for commissions."
+   },
+   "ar": {
+    "area": "العالم",
+    "title": "كبريت محبب وكتل CIF عالمياً",
+    "summary": "الناشر|Bilal Aftab\nالشروط|يربط المشترين المباشرين المؤهلين وفرق الشراء بالمنتجين. درجات صناعية وزراعية للتجربة أو المدى الطويل. السعر الاسترشادي USD 480–550/MT حسب الكمية والميناء والمدة. SBLC MT760 أو 2% TCF. عقد SPA وإثبات PPOP قابل للتحقق وفحص SGS عند التحميل والتفريغ وحماية العمولات عبر NCNDA/IMFPA."
+   },
+   "zh": {
+    "area": "全球",
+    "title": "全球CIF颗粒及块状硫磺",
+    "summary": "发布者|Bilal Aftab\n交易条件|对接合格直接买家、采购团队与生产商。工业级或农业级，试单或长期。参考价USD 480–550/MT，视数量、目的港和期限而定。SBLC MT760或2% TCF。SPA、可核实的PPOP、装卸港SGS检验，NCNDA/IMFPA保障佣金。"
+   },
+   "ko": {
+    "area": "전 세계",
+    "title": "전 세계 과립형 유황·괴상 유황 CIF 공급",
+    "summary": "게시자|Bilal Aftab\n거래 조건|적격 직접 구매자 및 조달팀과 생산자 연결. 산업용 또는 농업용. 시험 선적 및 장기 계약. 수량·도착항·기간에 따른 참고가 USD 480–550/MT. SBLC MT760 또는 2% TCF. SPA, 검증 가능한 PPOP, 선적·하역 시 SGS 검사, NCNDA/IMFPA 수수료 보호."
+   }
+  }
+ },
+ {
+  "id": 1155,
+  "source": "LinkedIn",
+  "title": "중동 과립형 유황 및 요청 시 괴상 유황 최소 5,000 MT FOB/CFR",
+  "area": "카타르 · 사우디아라비아 · 바레인 · 오만",
+  "summary": "게시자|Khanyisa Mngwevu\n거래 조건|직접 구매자 및 위임자 대상. 표시 국가 중 한 곳이 원산지. 복수 정유소 물량을 확보한 공급사와 연계해 수량·사양 조정 및 하역항까지 운송 가능. 벌크 또는 PE 내피 점보백 1 또는 1.25 MT. 구매자 선택 FOB 또는 CFR. 선적항 SGS 또는 Bureau Veritas 검사. 취소불능 일람불 LC, TT 협의 가능. 대표 COA는 밝은 황색 제품의 최소 순도, 수분, 회분, 탄소, 산도, 불검출 불순물, 벌크 밀도 순.\nCOA|99.94% min · 0.004% (ISO 760:1978) · 0.03% · 0.01% (BS 4113) · 0.0078% (H₂SO₄) · As/Se/Te: none · 1.23 MT/m³",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB / CFR",
+  "quantity": "최소 5,000",
+  "posted_on": "2026-12-27",
+  "published_at": "2026-12-27T08:44:40.302Z",
+  "relative_label": null,
+  "collected": "2026-12-27",
+  "keywords": "Qatar Saudi Arabia Bahrain Oman",
+  "translations": {
+   "en": {
+    "area": "Qatar · Saudi Arabia · Bahrain · Oman",
+    "title": "Middle East granular sulphur, lump on request, minimum 5,000 MT FOB/CFR",
+    "summary": "Posted by|Khanyisa Mngwevu\nTerms|Direct buyers or mandates. Origin one of the listed countries. Multi-refinery supplier can tailor volume and specs and arrange discharge-port logistics. Bulk or PE-lined jumbo bags of 1 or 1.25 MT. Buyer chooses FOB or CFR. Loading inspection by SGS or Bureau Veritas. Irrevocable sight LC, TT negotiable. Typical COA in order: bright yellow purity minimum, moisture, ash, carbon, acidity, absent impurities, bulk density.\nCOA|99.94% min · 0.004% (ISO 760:1978) · 0.03% · 0.01% (BS 4113) · 0.0078% (H₂SO₄) · As/Se/Te: none · 1.23 MT/m³"
+   },
+   "ar": {
+    "area": "قطر · السعودية · البحرين · عمان",
+    "title": "كبريت محبب من الشرق الأوسط وكتل عند الطلب بحد أدنى 5,000 MT FOB/CFR",
+    "summary": "الناشر|Khanyisa Mngwevu\nالشروط|للمشترين المباشرين أو المفوضين. المنشأ إحدى الدول المذكورة. مورد من عدة مصاف يوفر كميات ومواصفات حسب الطلب ونقلاً لميناء التفريغ. سائب أو أكياس جامبو مبطنة PE بوزن 1 أو 1.25 MT. يختار المشتري FOB أو CFR. فحص SGS أو Bureau Veritas في ميناء التحميل. LC غير قابل للإلغاء عند الاطلاع وTT قابل للتفاوض. ترتيب COA النموذجي: الحد الأدنى لنقاء الأصفر الفاقع والرطوبة والرماد والكربون والحموضة والشوائب الغائبة والكثافة الظاهرية.\nCOA|99.94% min · 0.004% (ISO 760:1978) · 0.03% · 0.01% (BS 4113) · 0.0078% (H₂SO₄) · As/Se/Te: none · 1.23 MT/m³"
+   },
+   "zh": {
+    "area": "卡塔尔 · 沙特 · 巴林 · 阿曼",
+    "title": "中东颗粒硫磺，可供块状，最低5,000 MT FOB/CFR",
+    "summary": "发布者|Khanyisa Mngwevu\n交易条件|面向直接买家或授权代表，产地为所列国家之一。多炼厂供应，可定制数量规格及安排至卸港物流。散装或PE内衬1或1.25 MT吨袋。买方选FOB或CFR，装港SGS或Bureau Veritas检验。不可撤销即期LC，TT可议。典型COA依次为亮黄色产品最低纯度、水分、灰分、碳、酸度、不含杂质、堆密度。\nCOA|99.94% min · 0.004% (ISO 760:1978) · 0.03% · 0.01% (BS 4113) · 0.0078% (H₂SO₄) · As/Se/Te: none · 1.23 MT/m³"
+   },
+   "ko": {
+    "area": "카타르 · 사우디아라비아 · 바레인 · 오만",
+    "title": "중동 과립형 유황 및 요청 시 괴상 유황 최소 5,000 MT FOB/CFR",
+    "summary": "게시자|Khanyisa Mngwevu\n거래 조건|직접 구매자 및 위임자 대상. 표시 국가 중 한 곳이 원산지. 복수 정유소 물량을 확보한 공급사와 연계해 수량·사양 조정 및 하역항까지 운송 가능. 벌크 또는 PE 내피 점보백 1 또는 1.25 MT. 구매자 선택 FOB 또는 CFR. 선적항 SGS 또는 Bureau Veritas 검사. 취소불능 일람불 LC, TT 협의 가능. 대표 COA는 밝은 황색 제품의 최소 순도, 수분, 회분, 탄소, 산도, 불검출 불순물, 벌크 밀도 순.\nCOA|99.94% min · 0.004% (ISO 760:1978) · 0.03% · 0.01% (BS 4113) · 0.0078% (H₂SO₄) · As/Se/Te: none · 1.23 MT/m³"
+   }
+  }
+ },
+ {
+  "id": 1156,
+  "source": "LinkedIn",
+  "title": "카자흐스탄산 과립형 유황 USD 450/MT CIF 공급",
+  "area": "카자흐스탄",
+  "summary": "게시자|Pomegranate Consulting Group ANAR · Pomegroups · info@pomegroups.com\n거래 조건|순도 99.95%, 구매자 지정항 CIF. 구매자가 ICPO와 회사 소개서·등록증·여권 사본·은행 정보·수정하지 않은 판매 절차 제출. 판매자가 검토·서명용 SPA 발행 후 공급확약서·물량확인서·서명된 SPA 제공. 구매자는 7영업일 내 DLC MT700 개설, 판매자 은행은 2% 이행보증서 PB 발급. 미개설 시 2% 직접 지급 요구. 판매자가 중개인과 NCNDA/IMFPA 체결. 2% 확인 후 선적, 아래 서류 제공 및 지정항 출항. 도착 시 구매자가 선상 검사하고 48시간 내 지급. 이후 판매자가 24시간 내 수수료 정산.\nDocs|Fresh SGS report · Certificate of Origin · B/L · Commercial Invoice · CPA · Q88 · vessel documents",
+  "side": 1,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "",
+  "posted_on": "2026-12-27",
+  "published_at": "2026-12-27T08:55:39.056Z",
+  "relative_label": null,
+  "collected": "2026-12-27",
+  "keywords": "Kazakhstan",
+  "translations": {
+   "en": {
+    "area": "Kazakhstan",
+    "title": "Kazakh granular sulphur USD 450/MT CIF",
+    "summary": "Posted by|Pomegranate Consulting Group ANAR · Pomegroups · info@pomegroups.com\nTerms|99.95%, CIF buyer-nominated port. Buyer submits ICPO with company profile, registration, passport copy, bank details and unmodified seller procedure. Seller issues SPA for review and signature, then supply commitment, availability statement and signed SPA. Buyer issues DLC MT700 within 7 working days, seller bank issues 2% PB. Offer requires 2% direct payment if DLC not issued. Seller signs NCNDA/IMFPA with intermediaries. Loading and shipping after 2% confirmation. Vessel sails to nominated port with documents below. Buyer inspects onboard upon arrival and pays within 48 hours. Seller pays commissions within 24 hours thereafter.\nDocs|Fresh SGS report · Certificate of Origin · B/L · Commercial Invoice · CPA · Q88 · vessel documents"
+   },
+   "ar": {
+    "area": "كازاخستان",
+    "title": "كبريت محبب كازاخستاني USD 450/MT CIF",
+    "summary": "الناشر|Pomegranate Consulting Group ANAR · Pomegroups · info@pomegroups.com\nالشروط|نقاء 99.95% إلى ميناء يحدده المشتري CIF. يقدم المشتري ICPO مع ملف الشركة والتسجيل ونسخة الجواز والبيانات المصرفية وإجراءات البائع دون تعديل. يصدر البائع SPA للمراجعة والتوقيع ثم التزام التوريد وإقرار التوفر والعقد الموقع. يصدر المشتري DLC MT700 خلال 7 أيام عمل وبنك البائع ضمان أداء 2% PB. يشترط العرض دفع 2% مباشرة إن لم يصدر الاعتماد. يوقع البائع NCNDA/IMFPA مع الوسطاء. يبدأ الشحن بعد تأكيد 2% مع الوثائق أدناه إلى الميناء المحدد. يفحص المشتري على السفينة عند الوصول ويدفع خلال 48 ساعة ويسدد البائع العمولات خلال 24 ساعة بعدها.\nDocs|Fresh SGS report · Certificate of Origin · B/L · Commercial Invoice · CPA · Q88 · vessel documents"
+   },
+   "zh": {
+    "area": "哈萨克斯坦",
+    "title": "哈萨克斯坦颗粒硫磺 USD 450/MT CIF",
+    "summary": "发布者|Pomegranate Consulting Group ANAR · Pomegroups · info@pomegroups.com\n交易条件|纯度99.95%，CIF买方指定港。买方提交ICPO附公司简介、注册证、护照复印件、银行资料及未经修改的卖方流程。卖方出具SPA供审核签署，随后提供供货承诺、库存声明及已签SPA。买方在7个工作日内开DLC MT700，卖方银行出具2%履约保函PB。未开证须直接支付2%。卖方与中介签NCNDA/IMFPA。确认2%后装运，提供下列文件并驶向指定港。到港后买方登船检验并在48小时内付款，卖方随后24小时内结清佣金。\nDocs|Fresh SGS report · Certificate of Origin · B/L · Commercial Invoice · CPA · Q88 · vessel documents"
+   },
+   "ko": {
+    "area": "카자흐스탄",
+    "title": "카자흐스탄산 과립형 유황 USD 450/MT CIF 공급",
+    "summary": "게시자|Pomegranate Consulting Group ANAR · Pomegroups · info@pomegroups.com\n거래 조건|순도 99.95%, 구매자 지정항 CIF. 구매자가 ICPO와 회사 소개서·등록증·여권 사본·은행 정보·수정하지 않은 판매 절차 제출. 판매자가 검토·서명용 SPA 발행 후 공급확약서·물량확인서·서명된 SPA 제공. 구매자는 7영업일 내 DLC MT700 개설, 판매자 은행은 2% 이행보증서 PB 발급. 미개설 시 2% 직접 지급 요구. 판매자가 중개인과 NCNDA/IMFPA 체결. 2% 확인 후 선적, 아래 서류 제공 및 지정항 출항. 도착 시 구매자가 선상 검사하고 48시간 내 지급. 이후 판매자가 24시간 내 수수료 정산.\nDocs|Fresh SGS report · Certificate of Origin · B/L · Commercial Invoice · CPA · Q88 · vessel documents"
+   }
+  }
  }
 ]
