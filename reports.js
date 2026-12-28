@@ -1,6 +1,14 @@
 const reports = [
   {
     "date": "2026-12-28",
+    "topic": "China",
+    "media": "Mysteel / OilChem",
+    "title": "Chinese port sulphur stocks fall as granular prices rise",
+    "body": "OilChem reported that Chinese ports held 1,059,500 tonnes of sulphur on 28 December, down 0.51% from the previous reading. Granular sulphur at Zhenjiang rose by CNY 20 per tonne from 25 December to CNY 3,470 as lower-priced supplies became harder to find.",
+    "url": "https://nenghua.mysteel.com/a/26122817/8F76930E07AC09FC.html"
+  },
+  {
+    "date": "2026-12-28",
     "topic": "Indonesia",
     "media": "Mysteel / OilChem",
     "title": "Indonesia-bound sulphur cargo sold at USD 430 per tonne CFR",
