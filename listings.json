@@ -7066,5 +7066,43 @@
     "summary": "게시자|Sara Kayvan\n거래 조건|표시 물량은 현재 과립형 재고. 별도로 형태 미기재 유황은 요청 수량만큼 공급 가능하다고 설명. 해외 구매자, 비료·석유화학 업체, 산업용 수입사·유통사·무역회사 대상."
    }
   }
+ },
+ {
+  "id": 1163,
+  "source": "Tradewheel",
+  "title": "대만 구매자 과립형 유황 월 300,000 MT 견적 요청",
+  "area": "대만",
+  "summary": "게시자|Tradewheel RFQ #1040582\n거래 조건|공급사 회사 정보와 가격 견적 요청. 대만은 구매자 소재지이며 도착항과 인도 조건은 미기재.",
+  "side": 0,
+  "kind": "과립",
+  "term": "",
+  "quantity": "월 300,000",
+  "posted_on": "2026-12-28",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-28",
+  "keywords": "Taiwan",
+  "translations": {
+   "en": {
+    "area": "Taiwan",
+    "title": "Taiwan buyer seeks 300,000 MT of granular sulphur per month",
+    "summary": "Posted by|Tradewheel RFQ #1040582\nTerms|Buyer requests supplier company details and a price quotation. Taiwan is the buyer location. No destination port or delivery term stated."
+   },
+   "ar": {
+    "area": "تايوان",
+    "title": "مشترٍ في تايوان يطلب 300,000 MT من الكبريت المحبب شهرياً",
+    "summary": "الناشر|Tradewheel RFQ #1040582\nالشروط|يطلب المشتري بيانات الشركة الموردة وعرض سعر. تايوان مقر المشتري ولم يحدد ميناء الوصول أو شروط التسليم."
+   },
+   "zh": {
+    "area": "台湾",
+    "title": "台湾买家每月求购300,000 MT颗粒硫磺",
+    "summary": "发布者|Tradewheel RFQ #1040582\n条件|要求提供供应商公司资料和报价。台湾为买家所在地，未注明目的港或交货条件。"
+   },
+   "ko": {
+    "area": "대만",
+    "title": "대만 구매자 과립형 유황 월 300,000 MT 견적 요청",
+    "summary": "게시자|Tradewheel RFQ #1040582\n거래 조건|공급사 회사 정보와 가격 견적 요청. 대만은 구매자 소재지이며 도착항과 인도 조건은 미기재."
+   }
+  }
  }
 ]
