@@ -2,6 +2,14 @@ const reports = [
   {
     "date": "2026-12-28",
     "topic": "China",
+    "media": "Xinhua Index",
+    "title": "Shandong port sulphur benchmark falls 1.13% on 28 December",
+    "body": "The Xinhua spot benchmark for sulphur at Shandong ports closed at CNY 3,033.29 per tonne, down CNY 34.77 from 25 December. The benchmark tracks settlement prices on the Shandong commodity exchange.",
+    "url": "https://www.cnfin.com/dz-lb/detail/20261228/4514764_1.html"
+  },
+  {
+    "date": "2026-12-28",
+    "topic": "China",
     "media": "Mysteel / OilChem",
     "title": "Chinese port sulphur stocks fall as granular prices rise",
     "body": "OilChem reported that Chinese ports held 1,059,500 tonnes of sulphur on 28 December, down 0.51% from the previous reading. Granular sulphur at Zhenjiang rose by CNY 20 per tonne from 25 December to CNY 3,470 as lower-priced supplies became harder to find.",
