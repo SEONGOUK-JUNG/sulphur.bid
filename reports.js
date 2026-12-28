@@ -1,5 +1,13 @@
 const reports = [
   {
+    "date": "2026-12-28",
+    "topic": "Indonesia",
+    "media": "Mysteel / OilChem",
+    "title": "Indonesia-bound sulphur cargo sold at USD 430 per tonne CFR",
+    "body": "OilChem reported on 28 December that 15,000 tonnes of sulphur traded for delivery to Indonesia the previous week. The price includes freight and applies to this shipment.",
+    "url": "https://www.mysteel.com/oilchem/a/26122808/28A1D1CFD43EF63C.html"
+  },
+  {
     "date": "2026-12-25",
     "topic": "China",
     "media": "Mysteel / OilChem",
