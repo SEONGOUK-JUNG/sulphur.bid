@@ -1,5 +1,13 @@
 const reports = [
   {
+    "date": "2026-12-29",
+    "topic": "China",
+    "media": "Mysteel / OilChem",
+    "title": "Imported granular sulphur in China jumps 5.19% to CNY 3,650 per tonne",
+    "body": "OilChem raised its reference price by CNY 180 per tonne on 29 December. Low port stocks and sellers holding back cargoes in anticipation of higher prices left fewer tonnes available to buyers replenishing inventories.",
+    "url": "https://nenghua.mysteel.com/a/26122917/68E4278B57F2A7A7.html"
+  },
+  {
     "date": "2026-12-28",
     "topic": "China",
     "media": "Xinhua Index",
