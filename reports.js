@@ -32,6 +32,14 @@ const reports = [
     "url": "https://www.mysteel.com/oilchem/a/26122808/28A1D1CFD43EF63C.html"
   },
   {
+    "date": "2026-12-26",
+    "topic": "Middle East",
+    "media": "Chem Portal",
+    "title": "Middle East spot sulphur trades well below December Gulf postings",
+    "body": "Chem Portal estimated late-December FOB values outside Iran at USD 300\u2013350 per tonne, against official Gulf postings of USD 530\u2013570. In Brazil, CFR indications fell about USD 70 per tonne in a week to USD 420\u2013440.",
+    "url": "https://www.chemportal.com.tr/insights/market-brief-017-2026-12-26.html"
+  },
+  {
     "date": "2026-12-25",
     "topic": "China",
     "media": "Mysteel / OilChem",
