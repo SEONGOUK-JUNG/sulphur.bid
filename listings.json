@@ -7636,5 +7636,119 @@
     "summary": "게시자|Amiewin Group\n거래 조건|부두 물량 5,000 MT, USD 910/MT. 12월 26일 접안, 판매자에 따르면 서류 준비 완료. 별도 황색 창고 재고 최대 10,000 MT, USD 960/MT. 즉시 판매, 수량 협의 가능."
    }
   }
+ },
+ {
+  "id": 1178,
+  "source": "LinkedIn",
+  "title": "과립형 유황",
+  "area": "조지아 포티",
+  "summary": "게시자|Deepak\n거래 조건|FOB 포티 USD 480, 단위 미기재. 2영업일 내 RECAP/SPA/PI 서명 및 회사 서류 교환. 판매자는 검증 가능한 Intertek 증빙·영상·사진·소유권 서류 모두 제공. 구매자는 은행 간 SWIFT 사전통지 MT199/MT799로 자금력 확인. SPA 후 카자흐스탄에서 선택적 Q&Q 검사 가능. 검증 후 5영업일 내 운송서류 상환 조건의 양도 가능 DLC 발행과 동시에 선적 기간 지정용 Q88 제출. 판매자 은행의 DLC 방출 후 약 10일 내 인도. DLC/LC 발행 후 포티항 미인도 시 판매자가 은행 금융상품 비용의 1%를 위약금으로 보증.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "",
+  "posted_on": "2026-12-29",
+  "published_at": "2026-12-29T10:51:39.743Z",
+  "relative_label": null,
+  "collected": "2026-12-29",
+  "keywords": "Georgia Poti Kazakhstan",
+  "translations": {
+   "en": {
+    "area": "Poti, Georgia",
+    "title": "Granular sulphur",
+    "summary": "Posted by|Deepak\nTerms|FOB Poti USD 480, unit unstated. Sign RECAP/SPA/PI and exchange company documents in 2 business days. All seller evidence required and verifiable: Intertek, videos, photos and title. Buyer confirms funds via interbank SWIFT pre-advice MT199/MT799. Optional Q&Q in Kazakhstan after SPA. After verification, transferable DLC against carriage documents within 5 working days with Q88 for laycan. Delivery about 10 days after seller bank releases DLC. Seller guarantees 1% of bank instrument cost for non-delivery to Poti after DLC/LC issuance."
+   },
+   "ar": {
+    "area": "بوتي، جورجيا",
+    "title": "كبريت حبيبي",
+    "summary": "الناشر|Deepak\nالشروط|FOB بوتي USD 480 دون تحديد الوحدة. توقيع RECAP/SPA/PI وتبادل مستندات الشركتين خلال 2 يوم عمل. يلزم تقديم جميع أدلة البائع القابلة للتحقق من Intertek وفيديو وصور وسند ملكية. يؤكد المشتري الملاءة بإشعار مصرفي مسبق SWIFT MT199/MT799. فحص Q&Q اختياري بكازاخستان بعد SPA. بعد التحقق يصدر المشتري DLC قابلا للتحويل مقابل مستندات النقل خلال 5 أيام عمل مع Q88 لتحديد فترة التحميل. التسليم بعد نحو 10 أيام من تحرير بنك البائع DLC. ضمان البائع 1% من تكلفة الأداة المصرفية عند عدم التسليم لبوتي بعد إصدار DLC/LC."
+   },
+   "zh": {
+    "area": "格鲁吉亚波季",
+    "title": "颗粒硫磺",
+    "summary": "发布者|Deepak\n条件|FOB波季 USD 480，单位未注明。2个工作日内签署RECAP/SPA/PI并交换公司文件。卖方须提供可核验的Intertek证明、视频、照片和货权文件，缺一不可。买方通过银行间SWIFT预通知MT199/MT799确认资金能力。签SPA后可在哈萨克斯坦进行Q&Q。核验后5个工作日内开立凭运输单据付款的可转让DLC，同时提交Q88安排装期。卖方银行放出DLC后约10天交货。开立DLC/LC后未交至波季，卖方提供银行工具成本1%的违约担保。"
+   },
+   "ko": {
+    "area": "조지아 포티",
+    "title": "과립형 유황",
+    "summary": "게시자|Deepak\n거래 조건|FOB 포티 USD 480, 단위 미기재. 2영업일 내 RECAP/SPA/PI 서명 및 회사 서류 교환. 판매자는 검증 가능한 Intertek 증빙·영상·사진·소유권 서류 모두 제공. 구매자는 은행 간 SWIFT 사전통지 MT199/MT799로 자금력 확인. SPA 후 카자흐스탄에서 선택적 Q&Q 검사 가능. 검증 후 5영업일 내 운송서류 상환 조건의 양도 가능 DLC 발행과 동시에 선적 기간 지정용 Q88 제출. 판매자 은행의 DLC 방출 후 약 10일 내 인도. DLC/LC 발행 후 포티항 미인도 시 판매자가 은행 금융상품 비용의 1%를 위약금으로 보증."
+   }
+  }
+ },
+ {
+  "id": 1179,
+  "source": "LinkedIn",
+  "title": "과립형 유황",
+  "area": "지역 미기재",
+  "summary": "게시자|Soni Rishit\n거래 조건|FOB USD 430/MT 또는 CIF USD 450/MT. LC·DLC·SBLC 또는 안전 에스크로 결제. 구매자·위임 대리인·국제 무역업체는 FCO, 사양, 배정 물량 및 거래 조건 문의 가능.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB / CIF",
+  "quantity": "",
+  "posted_on": "2026-12-29",
+  "published_at": "2026-12-29T10:56:40.352Z",
+  "relative_label": null,
+  "collected": "2026-12-29",
+  "keywords": "",
+  "translations": {
+   "en": {
+    "area": "Not specified",
+    "title": "Granular sulphur",
+    "summary": "Posted by|Soni Rishit\nTerms|FOB USD 430/MT or CIF USD 450/MT. LC, DLC, SBLC or secure escrow. Buyers, mandates and international traders can request FCO, specs, allocations and commercial terms."
+   },
+   "ar": {
+    "area": "غير محدد",
+    "title": "كبريت حبيبي",
+    "summary": "الناشر|Soni Rishit\nالشروط|FOB USD 430/MT أو CIF USD 450/MT. الدفع LC أو DLC أو SBLC أو حساب ضمان آمن. للمشترين والمفوضين والتجار الدوليين طلب FCO والمواصفات والكميات المخصصة والشروط التجارية."
+   },
+   "zh": {
+    "area": "未注明",
+    "title": "颗粒硫磺",
+    "summary": "发布者|Soni Rishit\n条件|FOB USD 430/MT或CIF USD 450/MT。接受LC、DLC、SBLC或安全托管。买家、授权代表和国际贸易商可索取FCO、规格、配额及商务条款。"
+   },
+   "ko": {
+    "area": "지역 미기재",
+    "title": "과립형 유황",
+    "summary": "게시자|Soni Rishit\n거래 조건|FOB USD 430/MT 또는 CIF USD 450/MT. LC·DLC·SBLC 또는 안전 에스크로 결제. 구매자·위임 대리인·국제 무역업체는 FCO, 사양, 배정 물량 및 거래 조건 문의 가능."
+   }
+  }
+ },
+ {
+  "id": 1180,
+  "source": "Tradewheel",
+  "title": "농업용 과립형 유황",
+  "area": "캐나다",
+  "summary": "구매자|Nikhil Gajera\n요청|농업용 50,000 MT. MT당 FOB 견적 요청.",
+  "side": 0,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "50,000",
+  "posted_on": "2026-12-28",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-29",
+  "keywords": "Canada",
+  "translations": {
+   "en": {
+    "title": "Agricultural granular sulphur",
+    "area": "Canada",
+    "summary": "Buyer|Nikhil Gajera\nRequest|50,000 MT for agricultural use. Quote FOB per MT."
+   },
+   "ar": {
+    "title": "كبريت حبيبي زراعي",
+    "area": "كندا",
+    "summary": "المشتري|Nikhil Gajera\nالطلب|50,000 MT للاستخدام الزراعي. مطلوب سعر FOB لكل MT."
+   },
+   "zh": {
+    "title": "农用颗粒硫磺",
+    "area": "加拿大",
+    "summary": "买方|Nikhil Gajera\n需求|农用50,000 MT，请报每MT的FOB价。"
+   },
+   "ko": {
+    "title": "농업용 과립형 유황",
+    "area": "캐나다",
+    "summary": "구매자|Nikhil Gajera\n요청|농업용 50,000 MT. MT당 FOB 견적 요청."
+   }
+  }
  }
 ]
