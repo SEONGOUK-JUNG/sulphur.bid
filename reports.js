@@ -3,6 +3,14 @@ const reports = [
     "date": "2026-12-29",
     "topic": "China",
     "media": "Mysteel / OilChem",
+    "title": "Chinese phosphate fertilizer prices fall in December",
+    "body": "OilChem reported a 5.54% monthly drop in diammonium phosphate prices and a 1.9% decline in monoammonium phosphate. The report also noted weaker sulphuric acid prices in Shandong, where plants use sulphur to produce acid for industrial users.",
+    "url": "https://nenghua.mysteel.com/a/26122915/19580F100803F473.html"
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "China",
+    "media": "Mysteel / OilChem",
     "title": "Imported granular sulphur in China jumps 5.19% to CNY 3,650 per tonne",
     "body": "OilChem raised its reference price by CNY 180 per tonne on 29 December. Low port stocks and sellers holding back cargoes in anticipation of higher prices left fewer tonnes available to buyers replenishing inventories.",
     "url": "https://nenghua.mysteel.com/a/26122917/68E4278B57F2A7A7.html"
