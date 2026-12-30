@@ -8434,5 +8434,81 @@
     "summary": "게시 업체|Saleem Siddik\n거래 조건|제다 FOB 신규 공급분. 수량 미기재."
    }
   }
+ },
+ {
+  "id": 1199,
+  "source": "go4WorldBusiness",
+  "title": "과립형 유황",
+  "area": "아랍에미리트 · 인도",
+  "summary": "거래 조건|아랍에미리트 구매자가 전 세계 공급사에 농업용·산업용·벤토나이트 등급의 과립형 유황 1–25,000 MT 견적 요청. 인도 서해안 CIF, LC 결제, 가격 협의. HS 250300, 보조 HS 310210.",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "1–25,000",
+  "posted_on": "2026-12-23",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "UAE · India",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "UAE · India",
+    "summary": "Terms|UAE buyer seeks worldwide quotes for 1–25,000 MT of elemental sulphur granules in agricultural, industrial and bentonite grades. CIF west coast of India, LC, negotiable price. HS 250300, secondary HS 310210."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "الإمارات · الهند",
+    "summary": "الشروط|مشتر إماراتي يطلب عروضا عالمية لتوريد 1–25,000 MT من حبيبات الكبريت العنصري بالدرجات الزراعية والصناعية والبنتونيت. CIF الساحل الغربي للهند، LC والسعر قابل للتفاوض. HS 250300 والرمز الثانوي HS 310210."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "阿联酋 · 印度",
+    "summary": "条件|阿联酋买家面向全球询购1–25,000 MT农业级、工业级及膨润土型颗粒元素硫。CIF印度西海岸，LC付款，价格可议。HS 250300，次要编码HS 310210。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "아랍에미리트 · 인도",
+    "summary": "거래 조건|아랍에미리트 구매자가 전 세계 공급사에 농업용·산업용·벤토나이트 등급의 과립형 유황 1–25,000 MT 견적 요청. 인도 서해안 CIF, LC 결제, 가격 협의. HS 250300, 보조 HS 310210."
+   }
+  }
+ },
+ {
+  "id": 1200,
+  "source": "LinkedIn",
+  "title": "과립형 유황",
+  "area": "오만",
+  "summary": "거래 조건|Hamid Reza. 오만 항구에서 선적 준비 완료. 다양한 물량으로 공급 가능하며 가격은 문의 필요.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "",
+  "posted_on": "2026-12-30",
+  "published_at": "2026-12-30T05:43:16.694Z",
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "Oman",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Oman",
+    "summary": "Terms|Hamid Reza offers various lot sizes ready for loading at ports in Oman. Price on enquiry."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "عمان",
+    "summary": "الشروط|يعرض Hamid Reza كميات مختلفة جاهزة للتحميل من موانئ عمان. السعر عند الاستفسار."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "阿曼",
+    "summary": "条件|Hamid Reza供应多种吨位的货物，可在阿曼港口装船，价格需询。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "오만",
+    "summary": "거래 조건|Hamid Reza. 오만 항구에서 선적 준비 완료. 다양한 물량으로 공급 가능하며 가격은 문의 필요."
+   }
+  }
  }
 ]
