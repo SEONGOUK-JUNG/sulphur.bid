@@ -3,6 +3,14 @@ const reports = [
     "date": "2026-12-30",
     "topic": "China",
     "media": "Mysteel / OilChem",
+    "title": "China\u2019s port sulphur stocks remain 46% below year-earlier levels",
+    "body": "OilChem put sulphur inventories at Chinese ports at 1,055,200 tonnes on 30 December, up 0.13% from the previous reading but down 46.46% year on year. Granular sulphur prices held steady at Zhenjiang and Dafeng.",
+    "url": "https://nenghua.mysteel.com/a/26123017/C2E249620FE404E4.html"
+  },
+  {
+    "date": "2026-12-30",
+    "topic": "China",
+    "media": "Mysteel / OilChem",
     "title": "Shandong refiners sell out liquid sulphur at auction",
     "body": "Independent refineries in Shandong sold all listed liquid sulphur lots on 29 December at CNY 3,625\u20133,670 per tonne, OilChem reported. Low port inventories limited available supply as downstream buyers continued to replenish stocks.",
     "url": "https://nenghua.mysteel.com/a/26123008/A2E1941E41F9B649.html"
