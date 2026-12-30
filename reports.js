@@ -1,5 +1,13 @@
 const reports = [
   {
+    "date": "2026-12-30",
+    "topic": "China",
+    "media": "Mysteel / OilChem",
+    "title": "Shandong refiners sell out liquid sulphur at auction",
+    "body": "Independent refineries in Shandong sold all listed liquid sulphur lots on 29 December at CNY 3,625\u20133,670 per tonne, OilChem reported. Low port inventories limited available supply as downstream buyers continued to replenish stocks.",
+    "url": "https://nenghua.mysteel.com/a/26123008/A2E1941E41F9B649.html"
+  },
+  {
     "date": "2026-12-29",
     "topic": "China",
     "media": "Mysteel / OilChem",
