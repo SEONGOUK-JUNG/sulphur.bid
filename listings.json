@@ -8510,5 +8510,309 @@
     "summary": "거래 조건|Hamid Reza. 오만 항구에서 선적 준비 완료. 다양한 물량으로 공급 가능하며 가격은 문의 필요."
    }
   }
+ },
+ {
+  "id": 1201,
+  "source": "go4WorldBusiness",
+  "title": "과립형 유황",
+  "area": "태국 · 중국",
+  "summary": "거래 조건|태국 구매자, 전 세계 대상 산업용 벌크 400,000 MT 수입 요청. 상하이 CIF, LC, 가격 협의. 순도·입도 등 상세 사양 제출. HS 250300.",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "400,000",
+  "posted_on": "2026-12-24",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "Thailand · China",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Thailand · China",
+    "summary": "Terms|Thai buyer seeks industrial bulk imports from worldwide suppliers. 400,000 MT CIF Shanghai, LC, price negotiable. Send purity, particle size and full specs. HS 250300."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "تايلاند · الصين",
+    "summary": "الشروط|مشتر تايلاندي يطلب من الموردين عالميا 400,000 MT سائب للصناعة CIF شنغهاي، LC والسعر قابل للتفاوض. أرسل النقاء وحجم الحبيبات وكامل المواصفات. HS 250300."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "泰国 · 中国",
+    "summary": "条件|泰国买家全球采购工业散货400,000 MT，CIF上海，LC，价格可议。须报纯度、粒径和完整规格。HS 250300。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "태국 · 중국",
+    "summary": "거래 조건|태국 구매자, 전 세계 대상 산업용 벌크 400,000 MT 수입 요청. 상하이 CIF, LC, 가격 협의. 순도·입도 등 상세 사양 제출. HS 250300."
+   }
+  }
+ },
+ {
+  "id": 1202,
+  "source": "go4WorldBusiness",
+  "title": "과립형 유황",
+  "area": "베트남 하이퐁",
+  "summary": "거래 조건|베트남 구매자, 전 세계 대상 원소 유황 벌크 요청. 샘플 5,000온스 후 월 15,000 MT, 하이퐁 CIF, 일람불 LC. 목표 USD 400–650, 가격 단위 미기재. HS 250300.",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "월 15,000",
+  "posted_on": "2026-12-28",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "Hai Phong, Vietnam",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Hai Phong, Vietnam",
+    "summary": "Terms|Vietnamese buyer seeks bulk elemental sulphur worldwide. Sample 5,000 oz first, then 15,000 MT monthly CIF Hai Phong. Sight LC. Target USD 400–650, unit unstated. HS 250300."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "هاي فونغ، فيتنام",
+    "summary": "الشروط|مشتر فيتنامي يطلب كبريتا عنصريا سائبا عالميا. عينة 5,000 أونصة أولا ثم 15,000 MT شهريا CIF هاي فونغ. LC عند الاطلاع. المستهدف USD 400–650 دون تحديد الوحدة. HS 250300."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "越南海防",
+    "summary": "条件|越南买家全球采购散装元素硫。先要5,000盎司样品，之后每月15,000 MT，CIF海防，即期LC。目标USD 400–650，单位未注明。HS 250300。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "베트남 하이퐁",
+    "summary": "거래 조건|베트남 구매자, 전 세계 대상 원소 유황 벌크 요청. 샘플 5,000온스 후 월 15,000 MT, 하이퐁 CIF, 일람불 LC. 목표 USD 400–650, 가격 단위 미기재. HS 250300."
+   }
+  }
+ },
+ {
+  "id": 1203,
+  "source": "go4WorldBusiness",
+  "title": "과립형 유황",
+  "area": "대한민국 부산",
+  "summary": "거래 조건|한국 구매자, 전 세계 대상 100,000 MT 요청. 황 함량 99.8% 이상, 부산 CIF, LC, 가격 협의. 판매자·정유소·공급사 중 해당 업체의 CIS, 공식 웹사이트, 공인 위임 계약서 및 전체 SCO 등 검증 자료 일체 요청. HS 250300.",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "100,000",
+  "posted_on": "2026-12-30",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "Busan, South Korea",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Busan, South Korea",
+    "summary": "Terms|South Korean buyer seeks 100,000 MT worldwide, S ≥99.8%, CIF Busan, LC, price negotiable. Full verification package required: seller, refinery or supplier CIS, official website, authorized mandate agreement and complete SCO. HS 250300."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "بوسان، كوريا الجنوبية",
+    "summary": "الشروط|مشتر كوري جنوبي يطلب عالميا 100,000 MT بنقاء لا يقل عن 99.8%، CIF بوسان، LC والسعر قابل للتفاوض. يلزم تقديم CIS للبائع أو المصفاة أو المورد والموقع الرسمي واتفاق التفويض المعتمد وSCO كاملا للتحقق. HS 250300."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "韩国釜山",
+    "summary": "条件|韩国买家全球采购100,000 MT，硫含量至少99.8%，CIF釜山，LC，价格可议。须完整提供卖方、炼厂或供应商CIS、官网、授权委托协议及完整SCO供核验。HS 250300。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "대한민국 부산",
+    "summary": "거래 조건|한국 구매자, 전 세계 대상 100,000 MT 요청. 황 함량 99.8% 이상, 부산 CIF, LC, 가격 협의. 판매자·정유소·공급사 중 해당 업체의 CIS, 공식 웹사이트, 공인 위임 계약서 및 전체 SCO 등 검증 자료 일체 요청. HS 250300."
+   }
+  }
+ },
+ {
+  "id": 1204,
+  "source": "LinkedIn",
+  "title": "과립형 유황",
+  "area": "카자흐스탄",
+  "summary": "거래 조건|Barrel Trade LLP. 카자흐스탄산 FOB 또는 CIF. 직접 구매자·위임 대리인·무역사 대상. 공급 가능 여부, 사양, 가격, 선적 및 도착 조건 협의.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB / CIF",
+  "quantity": "",
+  "posted_on": "2026-12-30",
+  "published_at": "2026-12-30T12:53:49.590Z",
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "Kazakhstan",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Kazakhstan",
+    "summary": "Terms|Barrel Trade LLP offers Kazakhstan origin FOB or CIF to direct buyers, mandates and trading companies. Availability, specs, price, loading and destination by discussion."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "كازاخستان",
+    "summary": "الشروط|تعرض Barrel Trade LLP منشأ كازاخستانيا FOB أو CIF للمشترين المباشرين والمفوضين وشركات التجارة. التوفر والمواصفات والسعر والتحميل والوجهة بالتفاوض."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "哈萨克斯坦",
+    "summary": "条件|Barrel Trade LLP供应哈萨克斯坦货源，FOB或CIF，面向直接买家、授权代表和贸易公司。可供量、规格、价格、装运及目的地另议。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "카자흐스탄",
+    "summary": "거래 조건|Barrel Trade LLP. 카자흐스탄산 FOB 또는 CIF. 직접 구매자·위임 대리인·무역사 대상. 공급 가능 여부, 사양, 가격, 선적 및 도착 조건 협의."
+   }
+  }
+ },
+ {
+  "id": 1205,
+  "source": "LinkedIn",
+  "title": "과립형 유황",
+  "area": "오만",
+  "summary": "거래 조건|StrataWorld Exim Private Limited. 오만산 바르카 창고 재고 2,000–5,000 MT, 약 1 MT 점보백 컨테이너 선적. 소하르 FOB USD 570/MT, 2027-01-02까지. HS 2503.00. 건조 순도 최소 99.90%, 수분·회분·탄소·산도 상한 각각 0.50%, 0.03%, 0.03%, 0.01%, 입도 2–6 mm. 실수요자·비료사·수입유통사·무역사·검증된 대리인은 서명 LOI, 법인 KYC, 수량과 목적항 제출. 심사 후 창고에서 실물·수량·포장 확인. 구매자가 SGS·Intertek·Bureau Veritas 중 지정해 시료 검사. 방문 선불 비용 없고 여비와 검사비는 구매자 부담. 검사 합격 후 계약 및 30% T/T 선지급, 적재·검정 후 BL 초안·검사보고서·수출서류 상환으로 70% T/T.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "2,000–5,000",
+  "posted_on": "2026-12-30",
+  "published_at": "2026-12-30T07:13:15.516Z",
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "Oman",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Oman",
+    "summary": "Terms|StrataWorld Exim Private Limited. Oman origin, Barka warehouse, 2,000–5,000 MT in containerized jumbo bags of about 1 MT. FOB Sohar USD 570/MT through 2027-01-02. HS 2503.00. Dry purity ≥99.90%, maximum moisture 0.50%, ash 0.03%, carbon 0.03%, acidity 0.01%, size 2–6 mm. End users, fertilizer makers, importers, distributors, traders or verified mandates submit signed LOI, company KYC, quantity and port. After review inspect stock, quantity and packing in Barka. Buyer appoints SGS, Intertek or Bureau Veritas for sample tests. No upfront visit fee, buyer covers travel and tests. After lab approval sign contract and pay 30% T/T, load and inspect, then 70% T/T against draft BL, inspection report and export documents."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "عمان",
+    "summary": "الشروط|StrataWorld Exim Private Limited. منشأ عماني بمخزن بركاء 2,000–5,000 MT بأكياس نحو 1 MT في حاويات. FOB صحار USD 570/MT حتى 2027-01-02. HS 2503.00. نقاء جاف أدنى 99.90%، حدود قصوى للرطوبة 0.50% والرماد 0.03% والكربون 0.03% والحموضة 0.01%، الحجم 2–6 مم. يقدم المستهلكون ومصانع الأسمدة والمستوردون والموزعون والتجار والمفوضون المعتمدون LOI موقعا وKYC للشركة والكمية والميناء. بعد المراجعة تفحص البضاعة والكمية والتعبئة ببركاء ويعين المشتري SGS أو Intertek أو Bureau Veritas لفحص العينات. لا رسوم زيارة مسبقة والسفر والفحص على المشتري. بعد قبول المختبر يوقع العقد ويدفع 30% T/T ثم التحميل والتفتيش ودفع 70% T/T مقابل مسودة BL وتقرير التفتيش ووثائق التصدير."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "阿曼",
+    "summary": "条件|StrataWorld Exim Private Limited。阿曼产，巴尔卡仓库2,000–5,000 MT，约1 MT大袋装柜。FOB苏哈尔USD 570/MT，有效至2027-01-02。HS 2503.00。干基纯度至少99.90%，水分、灰分、碳、酸度上限依次为0.50%、0.03%、0.03%、0.01%，粒径2–6毫米。终端用户、化肥厂、进口分销商、贸易商及核实代理提交签署的LOI、公司KYC、数量及目的港。审核后到仓验货、数量及包装，买方委任SGS、Intertek或Bureau Veritas取样检测。无预付参观费，差旅检测自理。化验合格后签约付30% T/T，装货验货后凭BL草稿、检验报告和出口文件付70% T/T。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "오만",
+    "summary": "거래 조건|StrataWorld Exim Private Limited. 오만산 바르카 창고 재고 2,000–5,000 MT, 약 1 MT 점보백 컨테이너 선적. 소하르 FOB USD 570/MT, 2027-01-02까지. HS 2503.00. 건조 순도 최소 99.90%, 수분·회분·탄소·산도 상한 각각 0.50%, 0.03%, 0.03%, 0.01%, 입도 2–6 mm. 실수요자·비료사·수입유통사·무역사·검증된 대리인은 서명 LOI, 법인 KYC, 수량과 목적항 제출. 심사 후 창고에서 실물·수량·포장 확인. 구매자가 SGS·Intertek·Bureau Veritas 중 지정해 시료 검사. 방문 선불 비용 없고 여비와 검사비는 구매자 부담. 검사 합격 후 계약 및 30% T/T 선지급, 적재·검정 후 BL 초안·검사보고서·수출서류 상환으로 70% T/T."
+   }
+  }
+ },
+ {
+  "id": 1206,
+  "source": "LinkedIn",
+  "title": "과립형 유황·파스틸형 유황·괴상 유황·분말 유황",
+  "area": "이란",
+  "summary": "거래 조건|NERSI HOLDING. 이란산 대량·장기 수출, 벌크 또는 점보백. 비료·황산·화학·석유화학·고무·광업·광물가공용. 사양·분석 및 국제 물류 제공, 거래 조건 협의.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "",
+  "posted_on": "2026-12-30",
+  "published_at": "2026-12-30T06:49:31.313Z",
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "Iran",
+  "translations": {
+   "en": {
+    "title": "Granular, pastille, lump and powdered sulphur",
+    "area": "Iran",
+    "summary": "Terms|NERSI HOLDING offers Iranian bulk and long-term exports in loose bulk or jumbo bags for fertilizers, acid, chemicals, petrochemicals, rubber, mining and mineral processing. Specs, analysis, international logistics and flexible terms available."
+   },
+   "ar": {
+    "title": "كبريت حبيبي وأقراص وكتل ومسحوق",
+    "area": "إيران",
+    "summary": "الشروط|تعرض NERSI HOLDING صادرات إيرانية بالجملة وطويلة الأجل سائبة أو بأكياس كبيرة للأسمدة والأحماض والكيماويات والبتروكيماويات والمطاط والتعدين ومعالجة المعادن. تتاح المواصفات والتحليل والنقل الدولي وشروط مرنة."
+   },
+   "zh": {
+    "title": "颗粒、锭状、块状及粉末硫磺",
+    "area": "伊朗",
+    "summary": "条件|NERSI HOLDING供应伊朗货，可大批量长期出口，散装或大袋，适用于化肥、制酸、化工、石化、橡胶、矿业及选矿。提供规格、分析和国际物流，条款可议。"
+   },
+   "ko": {
+    "title": "과립형 유황·파스틸형 유황·괴상 유황·분말 유황",
+    "area": "이란",
+    "summary": "거래 조건|NERSI HOLDING. 이란산 대량·장기 수출, 벌크 또는 점보백. 비료·황산·화학·석유화학·고무·광업·광물가공용. 사양·분석 및 국제 물류 제공, 거래 조건 협의."
+   }
+  }
+ },
+ {
+  "id": 1207,
+  "source": "LinkedIn",
+  "title": "과립형 유황",
+  "area": "오만",
+  "summary": "게시 업체|Tahereh Najafi · ABAN PETRO\n거래 조건|벌크 30,000–60,000 MT, 소하르 CFR USD 410/MT. 판매자 설명상 원산지·화물·서류 모두 비제재 대상. 운항 가능하고 상호 합의 시 도착항 변경 가능. 협상 중 사양·COA·화물 서류 제공. 사전 조율한 검정사 또는 구매자 공인 대리인이 품질·수량 검사 가능. 최종 구매자 및 검증 가능한 공식 위임장 보유 대리인만 가능, 중개·소개인 제외. LC 가능, 판매자 BG는 계약 및 합의 조건. 은행 절차 별도 협의.",
+  "side": 1,
+  "kind": "과립",
+  "term": "CFR",
+  "quantity": "30,000–60,000",
+  "posted_on": "2026-12-30",
+  "published_at": "2026-12-30T06:30:52.291Z",
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "Oman",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Oman",
+    "summary": "Source account|Tahereh Najafi · ABAN PETRO\nTerms|Bulk 30,000–60,000 MT, USD 410/MT CFR Sohar. Seller states non-sanctioned origin, cargo and documents. Port switch by agreement if feasible. Specs, COA and cargo papers during negotiations. Q&Q by agreed inspector or authorized buyer representative with prior coordination. End buyers or representatives with verifiable mandate letter only, no brokers or introducers. LC possible, seller BG subject to agreement and contract. Banking details negotiable."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "عمان",
+    "summary": "الجهة|Tahereh Najafi · ABAN PETRO\nالشروط|سائب 30,000–60,000 MT بسعر USD 410/MT CFR صحار. يذكر البائع أن المنشأ والبضاعة والوثائق غير خاضعة للعقوبات. تغيير الميناء بالاتفاق إن أمكن. المواصفات وCOA والوثائق أثناء التفاوض. فحص الكمية والجودة بالتنسيق المسبق من جهة متفق عليها أو ممثل المشتري المعتمد. للمشتري النهائي أو مفوض بخطاب قابل للتحقق فقط دون وسطاء. يمكن الدفع عبر LC وضمان BG من البائع حسب الاتفاق والعقد والتفاصيل المصرفية للتفاوض."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "阿曼",
+    "summary": "发布方|Tahereh Najafi · ABAN PETRO\n条件|散装30,000–60,000 MT，CFR苏哈尔USD 410/MT。卖方称产地、货物及文件不涉制裁。操作可行且双方同意可改港。洽谈中提供规格、COA及货单。事先协调，由认可检验机构或买方授权代表检验质量及数量。仅限终端买家或持可核实授权书的代表，不接受中介或介绍人。可用LC，卖方BG依合同及协商，银行细节另议。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "오만",
+    "summary": "게시 업체|Tahereh Najafi · ABAN PETRO\n거래 조건|벌크 30,000–60,000 MT, 소하르 CFR USD 410/MT. 판매자 설명상 원산지·화물·서류 모두 비제재 대상. 운항 가능하고 상호 합의 시 도착항 변경 가능. 협상 중 사양·COA·화물 서류 제공. 사전 조율한 검정사 또는 구매자 공인 대리인이 품질·수량 검사 가능. 최종 구매자 및 검증 가능한 공식 위임장 보유 대리인만 가능, 중개·소개인 제외. LC 가능, 판매자 BG는 계약 및 합의 조건. 은행 절차 별도 협의."
+   }
+  }
+ },
+ {
+  "id": 1208,
+  "source": "LinkedIn",
+  "title": "과립형 유황",
+  "area": "이란 · 카자흐스탄 · 오만 · 사우디아라비아",
+  "summary": "거래 조건|Deepak. 이란·카자흐스탄·오만·사우디아라비아 및 원문 표기 Tukistman(국명 확인 필요). LC 또는 검사 후 결제.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "",
+  "posted_on": "2026-12-30",
+  "published_at": "2026-12-30T13:04:31.585Z",
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "Iran · Kazakhstan · Oman · Saudi Arabia",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Iran · Kazakhstan · Oman · Saudi Arabia",
+    "summary": "Terms|Deepak lists Iran, Kazakhstan, Oman, Saudi Arabia and an unclear origin written as “Tukistman”. LC or payment after inspection."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "إيران · كازاخستان · عمان · السعودية",
+    "summary": "الشروط|يذكر Deepak إيران وكازاخستان وعمان والسعودية ومنشأ غير واضح ورد باسم Tukistman. الدفع عبر LC أو بعد الفحص."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "伊朗 · 哈萨克斯坦 · 阿曼 · 沙特",
+    "summary": "条件|Deepak列出伊朗、哈萨克斯坦、阿曼、沙特及拼写待确认的Tukistman。LC或验货后付款。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "이란 · 카자흐스탄 · 오만 · 사우디아라비아",
+    "summary": "거래 조건|Deepak. 이란·카자흐스탄·오만·사우디아라비아 및 원문 표기 Tukistman(국명 확인 필요). LC 또는 검사 후 결제."
+   }
+  }
  }
 ]
