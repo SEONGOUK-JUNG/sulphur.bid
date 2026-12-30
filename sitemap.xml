@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://sulphur.bid/</loc></url>
+<url><loc>https://sulphur.bid/trade/en/1210/</loc></url>
+<url><loc>https://sulphur.bid/trade/en/1209/</loc></url>
 <url><loc>https://sulphur.bid/trade/en/1208/</loc></url>
 <url><loc>https://sulphur.bid/trade/en/1204/</loc></url>
 <url><loc>https://sulphur.bid/trade/en/1205/</loc></url>
@@ -235,6 +237,8 @@
 <url><loc>https://sulphur.bid/trade/en/1128/</loc></url>
 <url><loc>https://sulphur.bid/trade/en/</loc></url>
 <url><loc>https://sulphur.bid/ko/</loc></url>
+<url><loc>https://sulphur.bid/trade/ko/1210/</loc></url>
+<url><loc>https://sulphur.bid/trade/ko/1209/</loc></url>
 <url><loc>https://sulphur.bid/trade/ko/1208/</loc></url>
 <url><loc>https://sulphur.bid/trade/ko/1204/</loc></url>
 <url><loc>https://sulphur.bid/trade/ko/1205/</loc></url>
@@ -469,6 +473,8 @@
 <url><loc>https://sulphur.bid/trade/ko/1128/</loc></url>
 <url><loc>https://sulphur.bid/trade/ko/</loc></url>
 <url><loc>https://sulphur.bid/zh/</loc></url>
+<url><loc>https://sulphur.bid/trade/zh/1210/</loc></url>
+<url><loc>https://sulphur.bid/trade/zh/1209/</loc></url>
 <url><loc>https://sulphur.bid/trade/zh/1208/</loc></url>
 <url><loc>https://sulphur.bid/trade/zh/1204/</loc></url>
 <url><loc>https://sulphur.bid/trade/zh/1205/</loc></url>
@@ -703,6 +709,8 @@
 <url><loc>https://sulphur.bid/trade/zh/1128/</loc></url>
 <url><loc>https://sulphur.bid/trade/zh/</loc></url>
 <url><loc>https://sulphur.bid/ar/</loc></url>
+<url><loc>https://sulphur.bid/trade/ar/1210/</loc></url>
+<url><loc>https://sulphur.bid/trade/ar/1209/</loc></url>
 <url><loc>https://sulphur.bid/trade/ar/1208/</loc></url>
 <url><loc>https://sulphur.bid/trade/ar/1204/</loc></url>
 <url><loc>https://sulphur.bid/trade/ar/1205/</loc></url>

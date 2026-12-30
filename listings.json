@@ -8814,5 +8814,81 @@
     "summary": "거래 조건|Deepak. 이란·카자흐스탄·오만·사우디아라비아 및 원문 표기 Tukistman(국명 확인 필요). LC 또는 검사 후 결제."
    }
   }
+ },
+ {
+  "id": 1209,
+  "source": "LinkedIn",
+  "title": "과립형 유황",
+  "area": "국제",
+  "summary": "게시자|George Milic · Stablewood Financial Limited\n거래 조건|기관 구매자 대상, 안내문 기재일 2027-01-01. 최소 20,000 MT, 수량별 할인. 연간 선도 CIF 계약만 가능. Dip and Pay·FOB·현물 불가. 시험 거래는 요청 및 검증 후 조건부 가능. 은행 또는 금융기관이 구매자 SBLC 발행을 확인·보증하는 RWA 필요. 공급자는 SBLC 검증 후에만 자체 비용으로 물량 확보·조달·용선·적재·발송. 담보는 공급자가 보관하고 계약 이행 후 반환.",
+  "side": 1,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "최소 20,000",
+  "posted_on": "2026-12-30",
+  "published_at": "2026-12-30T14:26:25.170Z",
+  "relative_label": null,
+  "collected": "2026-12-31",
+  "keywords": "International",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "International",
+    "summary": "Posted by|George Milic · Stablewood Financial Limited\nTerms|Institutional buyers, sheet dated 2027-01-01. Minimum 20,000 MT with volume discounts. Annual forward CIF contracts only. No Dip and Pay, FOB or spot. Conditional trials by request after verification. Banker or financier RWA confirming or guaranteeing buyer SBLC issuance required. Only after validating the SBLC do suppliers reserve and procure cargo, charter vessels, load and dispatch at their expense. Supplier holds collateral until contract fulfilment and then returns it."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "دولي",
+    "summary": "الناشر|George Milic · Stablewood Financial Limited\nالشروط|للمشترين المؤسسيين، نشرة بتاريخ 2027-01-01. الحد الأدنى 20,000 MT وخصومات للكميات. عقود آجلة سنوية CIF فقط. لا Dip and Pay ولا FOB ولا بيع فوري. التجارب مشروطة بالطلب والتحقق. يلزم RWA من مصرفي أو ممول يؤكد أو يضمن إصدار SBLC للمشتري. بعد التحقق من SBLC فقط يحجز المورد البضاعة ويشتريها ويستأجر السفن ويحمل ويرسل على نفقته ويحتفظ بالضمان حتى تنفيذ العقد ثم يعيده."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "国际",
+    "summary": "发布者|George Milic · Stablewood Financial Limited\n条件|面向机构买家，资料日期2027-01-01。最低20,000 MT，量大有折扣。仅限年度远期CIF合同。不接受Dip and Pay、FOB或现货。试单须申请、核实并满足条件。银行或融资方须提供RWA确认或担保买方开立SBLC。供应商仅在核验SBLC后自费备货、采购、租船、装运和发货，持有担保至履约后返还。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "국제",
+    "summary": "게시자|George Milic · Stablewood Financial Limited\n거래 조건|기관 구매자 대상, 안내문 기재일 2027-01-01. 최소 20,000 MT, 수량별 할인. 연간 선도 CIF 계약만 가능. Dip and Pay·FOB·현물 불가. 시험 거래는 요청 및 검증 후 조건부 가능. 은행 또는 금융기관이 구매자 SBLC 발행을 확인·보증하는 RWA 필요. 공급자는 SBLC 검증 후에만 자체 비용으로 물량 확보·조달·용선·적재·발송. 담보는 공급자가 보관하고 계약 이행 후 반환."
+   }
+  }
+ },
+ {
+  "id": 1210,
+  "source": "LinkedIn",
+  "title": "과립형 유황",
+  "area": "튀르키예",
+  "summary": "게시자|Ivan Zavirov · SHUTAFUT\n거래 조건|튀르키예 항구 현물 15,000 MT, USD 610/MT, 총 USD 9,150,000. 최근 SGS 보고서 제공 가능. 계약 후 실물 검사, 요청 시 SGS 재검사. 검사 통과 및 적합성 확인 후 전액 지급, 지급 시 소유권 이전. 구매자 공식 LOI·법인 KYC 및 최근 은행 명세서 또는 은행 간 BCL 필요. 재고와 공급자 재확인 조건.",
+  "side": 1,
+  "kind": "과립",
+  "term": "",
+  "quantity": "15,000",
+  "posted_on": "2026-12-31",
+  "published_at": "2026-12-30T20:49:35.107Z",
+  "relative_label": null,
+  "collected": "2026-12-31",
+  "keywords": "Türkiye",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Türkiye",
+    "summary": "Posted by|Ivan Zavirov · SHUTAFUT\nTerms|Turkish port spot cargo 15,000 MT at USD 610/MT, total USD 9,150,000. Recent SGS report available. Physical inspection after signing, fresh SGS on request. Full payment after successful inspection and conformity confirmation, ownership transfers upon payment. Official buyer LOI, corporate KYC and recent bank statement or interbank BCL required. Subject to availability and supplier reconfirmation."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "تركيا",
+    "summary": "الناشر|Ivan Zavirov · SHUTAFUT\nالشروط|شحنة فورية بميناء تركي 15,000 MT بسعر USD 610/MT بإجمالي USD 9,150,000. تقرير SGS حديث متاح. فحص فعلي بعد التوقيع وفحص SGS جديد عند الطلب. السداد كاملا بعد نجاح الفحص وتأكيد المطابقة وتنتقل الملكية عند الدفع. يلزم LOI رسمي من المشتري وKYC للشركة وكشف حساب حديث أو BCL بين البنوك. رهن التوفر وإعادة تأكيد المورد."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "土耳其",
+    "summary": "发布者|Ivan Zavirov · SHUTAFUT\n条件|土耳其港口现货15,000 MT，USD 610/MT，总额USD 9,150,000。可提供近期SGS报告。签约后验货，可申请重新做SGS检验。验货合格并确认相符后全额付款，付款时转移所有权。须提交买家正式LOI、企业KYC及近期银行对账单或银行间BCL。以库存及供应商再次确认为准。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "튀르키예",
+    "summary": "게시자|Ivan Zavirov · SHUTAFUT\n거래 조건|튀르키예 항구 현물 15,000 MT, USD 610/MT, 총 USD 9,150,000. 최근 SGS 보고서 제공 가능. 계약 후 실물 검사, 요청 시 SGS 재검사. 검사 통과 및 적합성 확인 후 전액 지급, 지급 시 소유권 이전. 구매자 공식 LOI·법인 KYC 및 최근 은행 명세서 또는 은행 간 BCL 필요. 재고와 공급자 재확인 조건."
+   }
+  }
  }
 ]
