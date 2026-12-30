@@ -7750,5 +7750,385 @@
     "summary": "구매자|Nikhil Gajera\n요청|농업용 50,000 MT. MT당 FOB 견적 요청."
    }
   }
+ },
+ {
+  "id": 1181,
+  "source": "Tradewheel",
+  "title": "과립형 유황",
+  "area": "이집트",
+  "summary": "구매 요청|20 MT. 회사 정보와 견적 요청.",
+  "side": 0,
+  "kind": "과립",
+  "term": "",
+  "quantity": "20",
+  "posted_on": "2026-12-29",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "Egypt",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Egypt",
+    "summary": "Request|20 MT. Send company details and quotation."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "مصر",
+    "summary": "الطلب|20 MT. يرجى تقديم بيانات الشركة وعرض السعر."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "埃及",
+    "summary": "需求|20 MT，请提供公司资料及报价。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "이집트",
+    "summary": "구매 요청|20 MT. 회사 정보와 견적 요청."
+   }
+  }
+ },
+ {
+  "id": 1182,
+  "source": "Tradewheel",
+  "title": "과립형 유황",
+  "area": "남아프리카공화국 · 조지아",
+  "summary": "구매 요청|남아공 KERNAS HOLDINGS. 조지아 바투미 창고 FOB. 목표 USD 500, 가격 단위 미기재. 제목과 본문 끝은 100,000 MT, 양식 단위는 개수로 표기.",
+  "side": 0,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "100,000",
+  "posted_on": "2026-12-29",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "South Africa · Georgia",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "South Africa · Georgia",
+    "summary": "Request|KERNAS HOLDINGS, South Africa. FOB Batumi warehouse, Georgia. Target USD 500, unit unspecified. Title and final line say 100,000 MT, form lists pieces."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "جنوب أفريقيا · جورجيا",
+    "summary": "الطلب|KERNAS HOLDINGS من جنوب أفريقيا. FOB مستودع باتومي بجورجيا. المستهدف USD 500 دون تحديد الوحدة. العنوان وآخر سطر يذكران 100,000 MT والنموذج بالقطع."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "南非 · 格鲁吉亚",
+    "summary": "需求|南非KERNAS HOLDINGS，FOB格鲁吉亚巴统仓库，目标USD 500，计价单位未注明。标题及末行写100,000 MT，表单单位为件。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "남아프리카공화국 · 조지아",
+    "summary": "구매 요청|남아공 KERNAS HOLDINGS. 조지아 바투미 창고 FOB. 목표 USD 500, 가격 단위 미기재. 제목과 본문 끝은 100,000 MT, 양식 단위는 개수로 표기."
+   }
+  }
+ },
+ {
+  "id": 1183,
+  "source": "go4WorldBusiness",
+  "title": "과립형 유황",
+  "area": "아랍에미리트",
+  "summary": "구매 요청|비료 생산용 벌크 재고 10,000–15,000 MT. 도착지 원문은 부산 / 코르파칸, UAE로 항구 확인 필요.\n전 세계 공급사 대상, 가격 협의|FOB / CIF · LC · HS 250300",
+  "side": 0,
+  "kind": "과립",
+  "term": "FOB / CIF",
+  "quantity": "10,000–15,000",
+  "posted_on": "2026-12-29",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "UAE",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "UAE",
+    "summary": "Request|Fertilizer production, 10,000–15,000 MT bulk from available stock. Destination as posted: Busan / Khur Fukkan, UAE. Confirm port.\nWorldwide sourcing, price negotiable|FOB / CIF · LC · HS 250300"
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "الإمارات",
+    "summary": "الطلب|لصناعة الأسمدة 10,000–15,000 MT سائبة من المخزون. الوجهة كما وردت بوسان / خورفكان، الإمارات. يلزم تأكيد الميناء.\nتوريد عالمي والسعر قابل للتفاوض|FOB / CIF · LC · HS 250300"
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "阿联酋",
+    "summary": "需求|化肥生产用散装现货10,000–15,000 MT。原列目的地为釜山 / 豪尔费坎，阿联酋，港口待确认。\n全球采购，价格可议|FOB / CIF · LC · HS 250300"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "아랍에미리트",
+    "summary": "구매 요청|비료 생산용 벌크 재고 10,000–15,000 MT. 도착지 원문은 부산 / 코르파칸, UAE로 항구 확인 필요.\n전 세계 공급사 대상, 가격 협의|FOB / CIF · LC · HS 250300"
+   }
+  }
+ },
+ {
+  "id": 1184,
+  "source": "go4WorldBusiness",
+  "title": "과립형 유황",
+  "area": "아랍에미리트",
+  "summary": "구매 요청|고순도 산업용, 아랍에미리트행 이십 피트 컨테이너 최대 1개. 최적가 요청.\n전 세계 공급사 대상, 가격 협의|CIF · LC · HS 250300",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "1 × 20 ft",
+  "posted_on": "2026-12-29",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "UAE",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "UAE",
+    "summary": "Request|High-purity industrial grade, up to 1 twenty-foot container to UAE. Best quote requested.\nWorldwide sourcing, price negotiable|CIF · LC · HS 250300"
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "الإمارات",
+    "summary": "الطلب|صناعي عالي النقاء بحد أقصى 1 حاوية عشرين قدما إلى الإمارات. مطلوب أفضل سعر.\nتوريد عالمي والسعر قابل للتفاوض|CIF · LC · HS 250300"
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "阿联酋",
+    "summary": "需求|高纯工业级，最多1个二十英尺柜运至阿联酋，请报最优价。\n全球采购，价格可议|CIF · LC · HS 250300"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "아랍에미리트",
+    "summary": "구매 요청|고순도 산업용, 아랍에미리트행 이십 피트 컨테이너 최대 1개. 최적가 요청.\n전 세계 공급사 대상, 가격 협의|CIF · LC · HS 250300"
+   }
+  }
+ },
+ {
+  "id": 1185,
+  "source": "go4WorldBusiness",
+  "title": "과립형 유황",
+  "area": "아랍에미리트 · 오만 · 조지아",
+  "summary": "구매 요청|아랍에미리트 구매자. 산업용 벌크 50,000–100,000 MT, 소하르 또는 조지아 FOB 최적가 요청.\n전 세계 공급사 대상, 가격 협의|FOB · LC · HS 250300",
+  "side": 0,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "50,000–100,000",
+  "posted_on": "2026-12-29",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "UAE · Oman · Georgia",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "UAE · Oman · Georgia",
+    "summary": "Request|UAE buyer seeks best bulk industrial quote, 50,000–100,000 MT FOB Sohar or Georgia.\nWorldwide sourcing, price negotiable|FOB · LC · HS 250300"
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "الإمارات · عمان · جورجيا",
+    "summary": "الطلب|مشتر إماراتي يطلب أفضل عرض صناعي سائب 50,000–100,000 MT FOB صحار أو جورجيا.\nتوريد عالمي والسعر قابل للتفاوض|FOB · LC · HS 250300"
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "阿联酋 · 阿曼 · 格鲁吉亚",
+    "summary": "需求|阿联酋买家求工业级散装50,000–100,000 MT，FOB苏哈尔或格鲁吉亚最优报价。\n全球采购，价格可议|FOB · LC · HS 250300"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "아랍에미리트 · 오만 · 조지아",
+    "summary": "구매 요청|아랍에미리트 구매자. 산업용 벌크 50,000–100,000 MT, 소하르 또는 조지아 FOB 최적가 요청.\n전 세계 공급사 대상, 가격 협의|FOB · LC · HS 250300"
+   }
+  }
+ },
+ {
+  "id": 1186,
+  "source": "go4WorldBusiness",
+  "title": "과립형 유황",
+  "area": "아제르바이잔",
+  "summary": "구매 요청|초도 50,000 MT, 이후 연도에 1,200,000 MT까지 확대. 기준 순도 99.97% ±0.02%p, 최소 99.95%. 배송 및 통관 포함 견적 필수.\n전 세계 공급사 대상, 가격 협의|CIF · LC · HS 250300",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "50,000–1,200,000",
+  "posted_on": "2026-12-29",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "Azerbaijan",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Azerbaijan",
+    "summary": "Request|Initial 50,000 MT rising to 1,200,000 MT in subsequent years. Nominal 99.97% ±0.02 percentage points, minimum 99.95%. Include delivery and customs clearance.\nWorldwide sourcing, price negotiable|CIF · LC · HS 250300"
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "أذربيجان",
+    "summary": "الطلب|أولا 50,000 MT ثم حتى 1,200,000 MT في السنوات التالية. نقاء اسمي 99.97% ±0.02 نقطة مئوية بحد أدنى 99.95%. السعر يشمل التوصيل والتخليص الجمركي.\nتوريد عالمي والسعر قابل للتفاوض|CIF · LC · HS 250300"
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "阿塞拜疆",
+    "summary": "需求|首批50,000 MT，后续年度增至1,200,000 MT。标称99.97% ±0.02个百分点，最低99.95%。报价须含配送及清关。\n全球采购，价格可议|CIF · LC · HS 250300"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "아제르바이잔",
+    "summary": "구매 요청|초도 50,000 MT, 이후 연도에 1,200,000 MT까지 확대. 기준 순도 99.97% ±0.02%p, 최소 99.95%. 배송 및 통관 포함 견적 필수.\n전 세계 공급사 대상, 가격 협의|CIF · LC · HS 250300"
+   }
+  }
+ },
+ {
+  "id": 1187,
+  "source": "go4WorldBusiness",
+  "title": "과립형 유황",
+  "area": "필리핀 · 인도",
+  "summary": "구매 요청|필리핀 구매자, 인도행 산업용 벌크 월 10,000 MT.\n전 세계 공급사 대상, 가격 협의|CIF · LC / TT · HS 250300",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "월 10,000",
+  "posted_on": "2026-12-29",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "Philippines · India",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Philippines · India",
+    "summary": "Request|Philippine buyer seeks industrial bulk supply to India, 10,000 MT monthly.\nWorldwide sourcing, price negotiable|CIF · LC / TT · HS 250300"
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "الفلبين · الهند",
+    "summary": "الطلب|مشتر فلبيني يطلب توريدا صناعيا سائبا للهند 10,000 MT شهريا.\nتوريد عالمي والسعر قابل للتفاوض|CIF · LC / TT · HS 250300"
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "菲律宾 · 印度",
+    "summary": "需求|菲律宾买家求购工业级散货，每月10,000 MT运往印度。\n全球采购，价格可议|CIF · LC / TT · HS 250300"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "필리핀 · 인도",
+    "summary": "구매 요청|필리핀 구매자, 인도행 산업용 벌크 월 10,000 MT.\n전 세계 공급사 대상, 가격 협의|CIF · LC / TT · HS 250300"
+   }
+  }
+ },
+ {
+  "id": 1188,
+  "source": "go4WorldBusiness",
+  "title": "분말 유황",
+  "area": "네덜란드",
+  "summary": "구매 요청|제조사만 가능. 산업용·농업용·정제 등급, 이십 피트 컨테이너 1개. 추가 HS 280200. 본문은 네덜란드 인도, 도착지란에는 푸자이라·휴스턴·로테르담·메르신·루마니아 기재.\n전 세계 공급사 대상, 가격 협의|CIF · LC · HS 250300",
+  "side": 0,
+  "kind": "분말",
+  "term": "CIF",
+  "quantity": "1 × 20 ft",
+  "posted_on": "2026-12-29",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "Netherlands",
+  "translations": {
+   "en": {
+    "title": "Sulphur powder",
+    "area": "Netherlands",
+    "summary": "Request|Manufacturers only. Industrial, agricultural and refined grades, 1 twenty-foot container. Secondary HS 280200. Text specifies Netherlands, destination field lists Fujairah, Houston, Rotterdam, Mersin and Romania.\nWorldwide sourcing, price negotiable|CIF · LC · HS 250300"
+   },
+   "ar": {
+    "title": "مسحوق الكبريت",
+    "area": "هولندا",
+    "summary": "الطلب|مصنعون فقط. درجات صناعية وزراعية ومكررة، 1 حاوية عشرين قدما. رمز إضافي HS 280200. النص يحدد هولندا وحقل الوجهة يذكر الفجيرة وهيوستن وروتردام ومرسين ورومانيا.\nتوريد عالمي والسعر قابل للتفاوض|CIF · LC · HS 250300"
+   },
+   "zh": {
+    "title": "硫磺粉",
+    "area": "荷兰",
+    "summary": "需求|仅限制造商。工业、农业及精制级，1个二十英尺柜。附加HS 280200。正文要求荷兰交货，目的地栏列富查伊拉、休斯敦、鹿特丹、梅尔辛及罗马尼亚。\n全球采购，价格可议|CIF · LC · HS 250300"
+   },
+   "ko": {
+    "title": "분말 유황",
+    "area": "네덜란드",
+    "summary": "구매 요청|제조사만 가능. 산업용·농업용·정제 등급, 이십 피트 컨테이너 1개. 추가 HS 280200. 본문은 네덜란드 인도, 도착지란에는 푸자이라·휴스턴·로테르담·메르신·루마니아 기재.\n전 세계 공급사 대상, 가격 협의|CIF · LC · HS 250300"
+   }
+  }
+ },
+ {
+  "id": 1189,
+  "source": "go4WorldBusiness",
+  "title": "과립형 유황",
+  "area": "영국 · 브라질",
+  "summary": "구매 요청|영국 구매자, 브라질행 산업용 벌크 월 25,000 MT × 12개월.\n전 세계 공급사 대상, 가격 협의|CIF · 양도 불가 DLC · HS 250300",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "월 25,000",
+  "posted_on": "2026-12-29",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "UK · Brazil",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "UK · Brazil",
+    "summary": "Request|UK buyer, industrial bulk to Brazil, 25,000 MT monthly for 12 months.\nWorldwide sourcing, price negotiable|CIF · Non-transferable DLC · HS 250300"
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "بريطانيا · البرازيل",
+    "summary": "الطلب|مشتر بريطاني، صناعي سائب للبرازيل 25,000 MT شهريا لمدة 12 شهرا.\nتوريد عالمي والسعر قابل للتفاوض|CIF · DLC غير قابل للتحويل · HS 250300"
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "英国 · 巴西",
+    "summary": "需求|英国买家，工业级散装运至巴西，每月25,000 MT，共12个月。\n全球采购，价格可议|CIF · 不可转让DLC · HS 250300"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "영국 · 브라질",
+    "summary": "구매 요청|영국 구매자, 브라질행 산업용 벌크 월 25,000 MT × 12개월.\n전 세계 공급사 대상, 가격 협의|CIF · 양도 불가 DLC · HS 250300"
+   }
+  }
+ },
+ {
+  "id": 1190,
+  "source": "go4WorldBusiness",
+  "title": "과립형 유황",
+  "area": "오만 · 인도",
+  "summary": "구매 요청|오만 구매자. 인도 문드라항 도착 산업용 벌크 300 MT. 가격·공급 가능 여부·선적 세부 조건 요청.\n전 세계 공급사 대상, 가격 협의|FOB · LC · HS 250300",
+  "side": 0,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "300",
+  "posted_on": "2026-12-29",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-30",
+  "keywords": "Oman · India",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Oman · India",
+    "summary": "Request|Omani buyer. Industrial bulk 300 MT for Mundra, India. Send pricing, availability and shipping details.\nWorldwide sourcing, price negotiable|FOB · LC · HS 250300"
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "عمان · الهند",
+    "summary": "الطلب|مشتر عماني. صناعي سائب 300 MT لموندرا بالهند. مطلوب السعر والتوفر وتفاصيل الشحن.\nتوريد عالمي والسعر قابل للتفاوض|FOB · LC · HS 250300"
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "阿曼 · 印度",
+    "summary": "需求|阿曼买家，工业散货300 MT运往印度蒙德拉港，请提供价格、可供量及装运详情。\n全球采购，价格可议|FOB · LC · HS 250300"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "오만 · 인도",
+    "summary": "구매 요청|오만 구매자. 인도 문드라항 도착 산업용 벌크 300 MT. 가격·공급 가능 여부·선적 세부 조건 요청.\n전 세계 공급사 대상, 가격 협의|FOB · LC · HS 250300"
+   }
+  }
  }
 ]
