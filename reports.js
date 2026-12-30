@@ -48,6 +48,14 @@ const reports = [
     "url": "https://www.mysteel.com/oilchem/a/26122808/28A1D1CFD43EF63C.html"
   },
   {
+    "date": "2026-12-28",
+    "topic": "Asia",
+    "media": "S&P Global Energy",
+    "title": "Asian granular sulphur hits a 13-month low as buyers cut orders",
+    "body": "S&P Global Energy reported slower purchasing in India, China and Indonesia. Its assessment for cargoes delivered to India\u2019s east coast fell by USD 20 per tonne in the week to 24 December, reaching USD 430 per tonne CFR.",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/agriculture/122826-asian-sulfur-prices-slump-to-13-month-lows-on-weak-downstream-demand"
+  },
+  {
     "date": "2026-12-26",
     "topic": "Middle East",
     "media": "Chem Portal",
