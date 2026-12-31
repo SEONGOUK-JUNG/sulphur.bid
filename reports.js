@@ -1,5 +1,13 @@
 const reports = [
   {
+    "date": "2026-12-31",
+    "topic": "China",
+    "media": "Mysteel / OilChem",
+    "title": "Shandong liquid sulphur auction prices spread further apart",
+    "body": "Independent refiners in Shandong sold liquid sulphur at CNY 3,610\u20133,723 per tonne on 30 December. OilChem reported fewer cargo arrivals at Chinese ports, while the imported granular benchmark held at CNY 3,650 per tonne.",
+    "url": "https://nenghua.mysteel.com/a/26123108/795379BF01CB1019.html"
+  },
+  {
     "date": "2026-12-30",
     "topic": "China",
     "media": "Mysteel / OilChem",
