@@ -8890,5 +8890,81 @@
     "summary": "게시자|Ivan Zavirov · SHUTAFUT\n거래 조건|튀르키예 항구 현물 15,000 MT, USD 610/MT, 총 USD 9,150,000. 최근 SGS 보고서 제공 가능. 계약 후 실물 검사, 요청 시 SGS 재검사. 검사 통과 및 적합성 확인 후 전액 지급, 지급 시 소유권 이전. 구매자 공식 LOI·법인 KYC 및 최근 은행 명세서 또는 은행 간 BCL 필요. 재고와 공급자 재확인 조건."
    }
   }
+ },
+ {
+  "id": 1211,
+  "source": "go4WorldBusiness",
+  "title": "과립형 유황",
+  "area": "인도 · 조지아",
+  "summary": "구매 요청|인도 구매자. 조지아 바투미 또는 포티 즉시 공급 가능 재고 50,000 MT에 대해 전 세계 공급사에 최적가 요청. FOB, LC 결제, 가격 협의. HS 250300.",
+  "side": 0,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "50,000",
+  "posted_on": "2026-12-31",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-31",
+  "keywords": "India · Georgia",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "India · Georgia",
+    "summary": "Request|Indian buyer seeks best offers worldwide for 50,000 MT ready stock at Batumi or Poti, Georgia. FOB, LC, negotiable price. HS 250300."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "الهند · جورجيا",
+    "summary": "الطلب|مشتر هندي يطلب أفضل العروض عالميا لمخزون جاهز 50,000 MT في باتومي أو بوتي بجورجيا. FOB ودفع LC والسعر قابل للتفاوض. HS 250300."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "印度 · 格鲁吉亚",
+    "summary": "需求|印度买家全球询购格鲁吉亚巴统或波季现货50,000 MT，请报最优价。FOB，LC，价格可议。HS 250300。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "인도 · 조지아",
+    "summary": "구매 요청|인도 구매자. 조지아 바투미 또는 포티 즉시 공급 가능 재고 50,000 MT에 대해 전 세계 공급사에 최적가 요청. FOB, LC 결제, 가격 협의. HS 250300."
+   }
+  }
+ },
+ {
+  "id": 1212,
+  "source": "EximNext",
+  "title": "과립형 유황",
+  "area": "사우디아라비아",
+  "summary": "구매 요청|사우디아라비아 구매자. 25,000 MT, 사우디아라비아 CIF, L/C 결제. 게시 페이지는 전 세계 공급사에 FOB 또는 CIF 견적 요청.",
+  "side": 0,
+  "kind": "과립",
+  "term": "CIF",
+  "quantity": "25,000",
+  "posted_on": "2026-12-21",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2026-12-31",
+  "keywords": "Saudi Arabia",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Saudi Arabia",
+    "summary": "Request|Saudi buyer requests 25,000 MT, CIF Saudi Arabia, L/C. The listing invites suppliers worldwide to quote FOB or CIF."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "السعودية",
+    "summary": "الطلب|مشتر سعودي يطلب 25,000 MT بشروط CIF السعودية والدفع عبر L/C. الإعلان يدعو الموردين عالميا لتقديم سعر FOB أو CIF."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "沙特阿拉伯",
+    "summary": "需求|沙特买家求购25,000 MT，CIF沙特，L/C付款。页面邀请全球供应商提供FOB或CIF报价。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "사우디아라비아",
+    "summary": "구매 요청|사우디아라비아 구매자. 25,000 MT, 사우디아라비아 CIF, L/C 결제. 게시 페이지는 전 세계 공급사에 FOB 또는 CIF 견적 요청."
+   }
+  }
  }
 ]
