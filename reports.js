@@ -1,6 +1,14 @@
 const reports = [
   {
     "date": "2026-12-31",
+    "topic": "Qatar",
+    "media": "Argus",
+    "title": "QatarEnergy sets January sulphur price at USD 280 per tonne",
+    "body": "The January 2027 QSP for cargoes loaded FOB at Ras Laffan or Mesaieed is USD 290 per tonne below December\u2019s USD 570. The cut amounts to 50.9% in one month.",
+    "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2922979-qatarenergy-cuts-jan-sulphur-price-by-290-t"
+  },
+  {
+    "date": "2026-12-31",
     "topic": "China",
     "media": "Mysteel / OilChem",
     "title": "Shandong liquid sulphur auction prices spread further apart",
