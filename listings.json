@@ -8966,5 +8966,81 @@
     "summary": "구매 요청|사우디아라비아 구매자. 25,000 MT, 사우디아라비아 CIF, L/C 결제. 게시 페이지는 전 세계 공급사에 FOB 또는 CIF 견적 요청."
    }
   }
+ },
+ {
+  "id": 1213,
+  "source": "go4WorldBusiness",
+  "title": "과립형 유황",
+  "area": "미국",
+  "summary": "거래 조건|미국 구매자가 전 세계 공급사에 농업용 과립형 유황(원소 황) 견적 요청. 순도 최소 98.5%, 최소 1 × 20피트 컨테이너(FCL), 맞춤 포장. 미국 도착, FOB, LC 결제, 가격 협의. HS 250300.",
+  "side": 0,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "",
+  "posted_on": "2026-12-31",
+  "published_at": null,
+  "relative_label": null,
+  "collected": "2027-01-02",
+  "keywords": "United States",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "United States",
+    "summary": "Terms|US buyer seeks agricultural granular elemental sulphur, minimum purity 98.5%, minimum 1 × 20 ft FCL, custom packaging. Worldwide suppliers, FOB, US destination, LC, negotiable price. HS 250300."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "الولايات المتحدة",
+    "summary": "الشروط|مشتر أمريكي يطلب كبريتاً عنصرياً حبيبياً للزراعة بنقاوة لا تقل عن 98.5%، بحد أدنى 1 × 20 قدماً FCL وتعبئة مخصصة. الموردون من جميع الدول، FOB، الوجهة الولايات المتحدة، LC والسعر قابل للتفاوض. HS 250300."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "美国",
+    "summary": "条件|美国买家向全球采购农用颗粒单质硫，纯度至少98.5%，最低1 × 20英尺整柜，定制包装。FOB，目的地美国，LC付款，价格面议。HS 250300。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "미국",
+    "summary": "거래 조건|미국 구매자가 전 세계 공급사에 농업용 과립형 유황(원소 황) 견적 요청. 순도 최소 98.5%, 최소 1 × 20피트 컨테이너(FCL), 맞춤 포장. 미국 도착, FOB, LC 결제, 가격 협의. HS 250300."
+   }
+  }
+ },
+ {
+  "id": 1214,
+  "source": "LinkedIn",
+  "title": "과립형 유황",
+  "area": "오만 · 튀르키예",
+  "summary": "거래 조건|TAPI Overseas LLP가 튀르키예 메르신항에 보유한 오만산 과립형 유황 150,000 MT 공급. 메르신항 FOB 기준 USD 620/MT.",
+  "side": 1,
+  "kind": "과립",
+  "term": "FOB",
+  "quantity": "150,000",
+  "posted_on": "2027-01-02",
+  "published_at": "2027-01-02T08:05:53.862Z",
+  "relative_label": null,
+  "collected": "2027-01-02",
+  "keywords": "Oman · Türkiye",
+  "translations": {
+   "en": {
+    "title": "Granular sulphur",
+    "area": "Oman · Türkiye",
+    "summary": "Terms|TAPI Overseas LLP offers 150,000 MT of Omani granular sulphur at Mersin port, Türkiye, for USD 620/MT FOB Mersin."
+   },
+   "ar": {
+    "title": "كبريت حبيبي",
+    "area": "عُمان · تركيا",
+    "summary": "الشروط|تعرض TAPI Overseas LLP كمية 150,000 MT من الكبريت الحبيبي العُماني المتوفر في ميناء مرسين بتركيا بسعر USD 620/MT FOB مرسين."
+   },
+   "zh": {
+    "title": "颗粒硫磺",
+    "area": "阿曼 · 土耳其",
+    "summary": "条件|TAPI Overseas LLP供应阿曼产颗粒硫磺，土耳其梅尔辛港现货150,000 MT，FOB梅尔辛港 USD 620/MT。"
+   },
+   "ko": {
+    "title": "과립형 유황",
+    "area": "오만 · 튀르키예",
+    "summary": "거래 조건|TAPI Overseas LLP가 튀르키예 메르신항에 보유한 오만산 과립형 유황 150,000 MT 공급. 메르신항 FOB 기준 USD 620/MT."
+   }
+  }
  }
 ]
